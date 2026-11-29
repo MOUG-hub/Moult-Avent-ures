@@ -191,6 +191,7 @@ function chapitres() {
     // On regarde si la Date est ok pour Valider
     if (NbChapitreCree < ecartEnJours){
         buttonValider.innerText = "Valider"
+        buttonValider.style.backgroundColor = "#008a39"
     } else {
         const targetTime = dateCible + (NbChapitreCree * 86400000)
 
@@ -309,10 +310,10 @@ function init() {
     let divButtonDebut = document.createElement("div")
     divButtonDebut.classList.add("blocButton")
 
-    let buttonNewPartie = document.createElement("button")
+    let buttonNewPartie = document.createElement("div")
     buttonNewPartie.id = "newPartie"
     buttonNewPartie.innerText = "Nouvelle Aventure"
-    buttonNewPartie.classList.add("button")
+    // buttonNewPartie.classList.add("button")
 
     divButtonDebut.appendChild(buttonNewPartie)
     divGlobale.appendChild(divButtonDebut)
@@ -420,6 +421,7 @@ function initClicks() {
                 // console.log("choixLabel: ",choixLabel)
                 choixLabel.classList.add("choixCheck")
                 choixFait = true
+                valider.style.border = "none"
             } else {
                 let choixLabel = document.getElementById(`label${cheminNb - 1}${i}`)
                 // console.log("choixLabel: ",choixLabel)
