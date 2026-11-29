@@ -166,7 +166,7 @@ label {
 
 @media all and (orientation: portrait) {
     .text {          
-        max-width: 90%;
+        max-width: 95%;
         /* max-height: 90%; */
     }
 
