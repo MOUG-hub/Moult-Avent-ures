@@ -1,4 +1,4 @@
-const dateCible = new Date("2026-12-01T12:00:00").getTime()
+const dateCible = new Date("2026-11-25T12:00:00").getTime()
 let dateNow = new Date().getTime()
 let ecartMs // l'écart en milliseconde (màj à chaque secondes) avant le prochain Chapitre
 let ecartEnJours // l'écart en jour, pour limiter les Chapitres
