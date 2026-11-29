@@ -1,0 +1,196 @@
+button {
+    font-size: 3em;
+    color: black;
+    background-color: lightgrey ;
+    margin: 0.5em;
+}
+
+.colonne {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+}
+
+.button {
+    display: flex;
+    font-size: 1em;
+    /* display: none; */
+    z-index: 1;
+    margin-top: 5%;
+}
+
+.blocButton {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+}
+
+.nbErreur {
+    display: flex;
+    font-size: 4em;
+    display: none;
+    z-index: 1;
+}
+
+.recommencer {
+    display: flex;
+    font-size: 1em;
+    display: none;
+    z-index: 1;
+    margin-top: 20%;
+}
+
+.ligneImages {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+}
+
+.titreChapitre {
+    /* font-size: 2em; */
+    text-align: center;
+    /* margin: auto; */
+}
+
+h1 {
+    text-align: center;
+
+}
+
+h2 {
+    text-align: center;
+
+}
+
+form {
+    width: 90%;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+}
+
+.text {  
+    
+    max-width: 50%;
+    /* max-height: 90%; */
+}
+
+p {
+    text-indent: 5%; /* Alinéa de 20 pixels */
+    white-space: pre-line; /* Respecte les sauts de ligne, mais enveloppe le texte normalement au bout du conteneur */
+}
+
+
+.traitHorizontal {
+    border: none;             /* Supprime le style par défaut */
+    height: 2px;              /* Épaisseur du trait */
+    background-color: #000000;   /* Couleur du trait */
+    width: 60%;              /* Largeur */
+    margin: 3% auto;           /* Espacement au-dessus et en dessous */
+
+}
+
+.fin {
+    font-size: 2em;
+    text-align: center;
+}
+
+
+label {
+    margin-right: 2%;
+}
+
+.choixCheck {
+    border: 2px solid red; 
+    padding: 10px;
+}
+
+/* On cache le vrai bouton input moche par défaut */
+#charger {
+    display: none;
+    /* display: block; */
+}
+
+/* On stylise le label comme un joli bouton */
+.custom-btn {
+    display: inline-block;
+    padding: 10px 20px;
+    background-color: #007bff;
+    color: white;
+    border-radius: 5px;
+    cursor: pointer;
+    font-family: sans-serif;
+}
+
+
+.cases {
+    width: 100px;           /* Largeur de la boîte */
+    height: 100px;          /* Hauteur de la boîte */
+    /* background-color: #3498db; Couleur de fond */
+    border: 2px solid #9b0081; /* Bordure (épaisseur, style, couleur) */
+    /* padding: 20px;          Espace interne autour du texte */
+    margin: 3px;           /* Espace externe autour de la boîte */
+    border-radius: 8px;     /* Arrondi des angles */
+    /* width: 100%; */
+}
+
+.imageZIP {
+    border: 2px solid #0a009b; /* Bordure (épaisseur, style, couleur) */
+}
+
+.imageDollar {
+    border: 2px solid #007a14; /* Bordure (épaisseur, style, couleur) */
+}
+
+.imageTrophe {
+    border: 2px solid #cfbb00; /* Bordure (épaisseur, style, couleur) */
+}
+
+.imageFaux {
+    border: 2px solid #cf0000; /* Bordure (épaisseur, style, couleur) */
+}
+
+
+@keyframes wizzEffect {
+  0% { transform: translate(0, 0); }
+  20% { transform: translate(-10px, 5px); }
+  40% { transform: translate(10px, -5px); }
+  60% { transform: translate(-10px, -5px); }
+  80% { transform: translate(10px, 5px); }
+  100% { transform: translate(0, 0); }
+}
+
+.wizz {
+  animation: wizzEffect 0.3s ease-in-out;
+}
+
+
+@media all and (orientation: portrait) {
+    .defense, .cookie, .flexion {
+        filter: saturate(100%);
+        width: 20%;
+    }
+
+    .text {  
+        
+        max-width: 90%;
+        /* max-height: 90%; */
+    }
+
+    .traitHorizontal {
+        border: none;             /* Supprime le style par défaut */
+        height: 2px;              /* Épaisseur du trait */
+        background-color: #000000;   /* Couleur du trait */
+        width: 60%;              /* Largeur */
+        margin: 3% auto;           /* Espacement au-dessus et en dessous */
+
+    }
+
+
+}
