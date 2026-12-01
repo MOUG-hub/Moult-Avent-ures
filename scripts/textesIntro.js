@@ -1,12 +1,12 @@
 const preambule = [		// Texte de Préambule et Explications
 [`Bienvenue dans cette Aventure littéraire à choix, où VOUS décidez de la direction de votre aventure grâce aux choix que vous faites à la fin de chaque chapitre.`],
 [`Du 1er au 24 Décembre, tous les jours à 12h, vous pouvez découvrir un nouveau chapitre disponible (ex : le 5 décembre à 12h, les chapitres 1 à 5 sont disponibles). 
-Ensuite, le reste du temps, tous les chapitres sont débloqués.`],
-[`Tous les ans, en Décembre, une nouvelle “branche” de l'aventure devient accessible. C'est pourquoi certains choix ne sont pas possibles dans les deux premiers chapitres. Cependant, à partir du chapitre 3 vous avez accès à tous les choix.`],
-[`À la fin de chaque chapitre, en plus du bouton permettant de valider votre choix pour le chapitre suivant, vous avez la possibilité de sauvegarder votre progression. 
-Lorsque vous appuyez sur le bouton “Sauvegarder votre Aventure”, vous téléchargez automatiquement un fichier “MoultAventUres.json” à retrouver dans votre dossier de téléchargement habituel.`],
+Ensuite, le reste de l'année, tous les chapitres sont débloqués.`],
+[`Tous les ans, en Décembre, une nouvelle “branche” de l'aventure devient accessible, c'est pourquoi pour le moement certains choix ne sont pas possibles dans les deux premiers chapitres. Cependant, à partir du chapitre 3 vous avez accès à tous les choix.`],
+[`À la fin de chaque chapitre, à partir du Chapitre 2, en plus du bouton permettant de valider votre choix pour le chapitre suivant, vous avez la possibilité de sauvegarder votre progression. 
+Lorsque vous appuyez sur le bouton “Sauvegarder Aventure”, vous téléchargez automatiquement un fichier “MoultAventUres.json” à retrouver dans votre dossier de téléchargement habituel.`],
 [`En appuyant sur le bouton “Charger votre Aventure”, vous pouvez charger le fichier “.json” préalablement enregistré, et ainsi retrouver votre Aventure là où vous l'avez arrêtée.`],
-[`Notes [MàJ du 01/12/2026]: ce projet, qui s'étend sur plusieurs années, est évolutif de notre côté, et il est possible qu'interviennent des réécritures (bien que les histoires globales restent inchangées) et des changements de design. 
+[`Notes: ce projet, qui va être mis à jour pendant plusieurs années, est évolutif de notre côté, et il est possible qu'interviennent des réécritures (bien que les histoires globales restent inchangées) et des changements de design.
 N'hésitez pas à nous remonter d'éventuels problèmes, et à nous partager vos avis et idées, en envoyant un email à :`],
 [`moultunivers.game@gmail.com.`],
 [`En vous souhaitant une bonne Aventure !`],
