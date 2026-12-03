@@ -94,7 +94,7 @@ function chapitres() {
             divGlobale.appendChild(formChoix)
 
             let choixChapitreSuivant = story[i][choixChapitre][1]
-            console.log("choixChapitreSuivant: ",choixChapitreSuivant)
+            // console.log("choixChapitreSuivant: ",choixChapitreSuivant)
 
             let NbChoixChapitreSuivant = choixChapitreSuivant.length
             // console.log("NbChoixChapitreSuivant: ",NbChoixChapitreSuivant)
@@ -112,10 +112,13 @@ function chapitres() {
 
                 // index du Chapitre suivant 
                 if (story[i][choixChapitre][2][j].length > 1) { // Si on doit prendre en compte un choix enregistré dans Ressources
-                    let valeurRessources = Number(ressources.get(story[i][choixChapitre][2][j][1]))
-                    // console.log("valeurRessources: ",valeurRessources)
-                    input.value = story[i][choixChapitre][2][j][0] + valeurRessources
-                    // console.log("input.value: ",input.value)
+                    input.value = Number(story[i][choixChapitre][2][j][0])
+                    for (let l=1; l<story[i][choixChapitre][2][j].length; l++){
+                        let valeurRessources = Number(ressources.get(story[i][choixChapitre][2][j][l]))
+                        // console.log("valeurRessources: ",valeurRessources)
+                        input.value = Number(input.value) + Number(valeurRessources)
+                        // console.log("input.value ",j,": ",input.value)
+                    }
                 } else {
                     input.value = story[i][choixChapitre][2][j]    // la plupart du temps
                 }
@@ -126,7 +129,7 @@ function chapitres() {
                         input.checked = true    // ne semble pas fonctionner, mais osef
                         label.classList.add("choixCheck")
                     } else {
-                        label.style.opacity = "0.7"
+                        label.style.opacity = "0.6"
                     }
                         input.disabled = true
 
@@ -140,12 +143,12 @@ function chapitres() {
                 if (i == 0) {   // pour le moment, seulement "Grenier"
                     if ((j == 0) || (j == 2)) {
                         input.disabled = true; // Désactive le bouton
-                        label.style.opacity = "0.7"
+                        label.style.opacity = "0.5"
                     }
                 } else if (i == 1) {    // pour le moment, seulement "Épée"
                     if ((j == 0)) {
                         input.disabled = true; // Désactive le bouton
-                        label.style.opacity = "0.7"
+                        label.style.opacity = "0.5"
                     }
                 }
 
@@ -480,6 +483,11 @@ function saveRessources(value, key, map) {
 // MàJ des données de la map en fonction de celles de la liste du JSON
 function chargeRessources(value, key, map) {
     // console.log("value: ",value)
+    if (typeof ressourcesSave[k] != "number") {
+        ressourcesSave[k] = 0
+        // console.log("ressourceSave[k]: ","null")
+    }
+
     map.set(key, ressourcesSave[k])
     // console.log("ressourceSave[k]: ",ressourcesSave[k])
     k++
