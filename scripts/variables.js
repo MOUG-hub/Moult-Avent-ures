@@ -11,8 +11,11 @@ let choixValeur // Variable du choix pour le prochain Chapitre, possiblement Sav
 
 // tableau de choix du joueur utile + tard que le chapitre suivant. Variable save et chargé
 let ressources = new Map([
-    ["pense", 0],
-    ["autre", 0],
+	["pense", 0],
+	["papillons", 0],
+	["cheval", 0],
+	["boisson", 0],
+	["gobelinsElfes", 0],
 ]) 
 
 // variable pour la sauvegarde en JSON
