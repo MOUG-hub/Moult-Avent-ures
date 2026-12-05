@@ -15,7 +15,9 @@ let ressources = new Map([
 	["papillons", 0],
 	["cheval", 0],
 	["boisson", 0],
+	["poisson", 0],		// si poulet: 0; si poisson: 2
 	["gobelinsElfes", 0],
+	["bateau", 0],		// leger: 0; robuste: 2
 ]) 
 
 // variable pour la sauvegarde en JSON
