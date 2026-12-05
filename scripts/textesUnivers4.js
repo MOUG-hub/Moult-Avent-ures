@@ -229,7 +229,7 @@ Pour savoir où vous êtes, il va falloir investiguer un peu, et vous avez deux 
 [`Foramir acquiesce simplement, et continue sa route sans s'arrêter. Vous traversez la ville par ce qui semble être l'avenue principale, bordée d'échoppes et pleine de vie.`],
 [`Finalement, le voyage se termine devant l'entrée du château. Foramir vous demande de descendre, puis fait de même.`],
 [`"Je m'apprête à aller m'entretenir avec le Baron de Marzeff." vous dit Foramir. "Et je suis sûr qu'il serait enchanté de pouvoir rencontrer un étranger tel que vous."`],
-[`Vous pouvez encore une fois accepter l'invitation de Foromir, et aller rencontrer le Baron ; ou poliment refuser, et aller vous balader en ville.`],
+[`Vous pouvez encore une fois accepter l'invitation de Foramir, et aller rencontrer le Baron ; ou poliment refuser, et aller vous balader en ville.`],
 			],
 			[
 [`Rencontrer le Baron`],
@@ -269,9 +269,9 @@ Pour savoir où vous êtes, il va falloir investiguer un peu, et vous avez deux 
 		[	// C6 >4 : Accepter de laisser votre épée
 			[
 [`Vous ne voulez pas d'histoires avec les forces de l'ordre, vous décidez donc de donner volontairement votre épée au garde. Il l'examine rapidement et essaie de la dégainer : essaie, mais n'y arrive pas, car elle semble coincée.`],
-[`"L'est toute grippée ton épée." vous dit le garde, en vous la rendant. "Va donc chez Sanaron, mon pote forgeron, l'est sur l'port, à côté d'la boulange."`],
-[`Il vous prend par l'épaule et vous dirige vers l'entrée de la ville. Vous marchez un peu pour vous éloigner du poste de garde, avant d'essayer de dégainer l'épée : effectivement, elle est bien coincée.. Vous décidez donc d'aller voir le forgeron.`],
-[`Vous avancez sur ce que vous pensez être l'avenue principale, car elle est remplie d'échoppes, dont la plupart sont fermées à cette heure-ci. Il n'y a plus beaucoup de monde se baladant non plus.`],
+[`"L'est toute grippée ton épée." vous dit le garde, en vous la rendant. "Va donc chez Sanaron, mon pote forgeron, l'est sur l'port, à côté d'la boulange. Et prend donc ça, c'sera mieux qu'de trimballer ton épée à la main."`],
+[`Il vous donne une ceinture, puis vous prend par l'épaule et vous dirige vers l'entrée de la ville. Vous marchez un peu pour vous éloigner du poste de garde, avant d'essayer de dégainer l'épée : effectivement, elle est bien coincée.. Vous décidez donc d'aller voir le forgeron.`],
+[`Vous équipez votre ceinture et avancez sur ce que vous pensez être l'avenue principale, car elle est remplie d'échoppes, dont la plupart sont fermées à cette heure-ci. Il n'y a plus beaucoup de monde se baladant non plus.`],
 [`Après avoir marché un petit moment dans ce que vous espérez être la direction du port, vous entendez quelqu'un vous héler discrètement depuis une ruelle.`],
 [`Vous pouvez décider d'aller voir cet inconnu ; ou de faire comme si vous n'aviez rien entendu et continuer d'avancer.`],
 			],
@@ -311,23 +311,21 @@ Pour savoir où vous êtes, il va falloir investiguer un peu, et vous avez deux 
 	],	// Fin Chapitre 6
 
 	[	// Chapitre 7
-		[	// C7 >0 : Marais 1
+		[	// C7 >0 : Marais 1 (même)
 			[
-[`
-Vous vous réveillez avec un gros mal de crâne, sur un sol qui paraît herbeux et spongieux. Cependant, le plus désagréable est cette puissante odeur âcre et nauséabonde.
-Vous ouvrez les yeux, et vous vous relevez avec difficulté. En tournant sur vous-même, tout ce que vous voyez à l'horizon est une épaisse brume. Autour de vous, les elfes semblent, comme vous, être sur la seul bande de terre solide au milieu de ce marécage.
-Un elfe près de vous, couvert de boue, semble vouloir s'excuser. Bien que vous ne compreniez pas sa langue, vous le devinez à ses gestes.
-"Il demande pardon pour vous avoir fait chuter." vous dit Galijal, en arrivant derrière vous. "Mais ne lui en voulez pas, il vous a traîné sans relâche toute la nuit sur cette plateforme de fortune, et sûrement à cause de la fatigue il a fait quelque chose qui ne nous arrive que très rarement : il a trébuché."
-En apprenant ça, vous ne souhaitez pas seulement lui pardonner, mais le remercier. Galijal vous explique comme le dire dans sa langue.
-Après cela, la troupe a repris la route, alors que vous continuez à reprendre vos esprits en marchant aux côtéx de Galijal. Vous remarquez alors que vous avez l'Épée dans votre main gauche.
-"Comme promis, je vous l'ai rendu après nous avoir mené hors du danger, car ce n'est pas à moi qu'incombe la quête de transporter ce fardeau." dit Galijal.
-Vous lui demandez : "Et où est-ce que je dois la transporter ?"
-"Au seul endroit qui compte." répond-il, mettant fin à la discussion.
-La journée passe dans le silence, et vous marchez inlassablement, ne vous arrêtant que quelques minutes pour déjeuner.
-Le crépuscule tombe, alors que chacun de vos pas devient plus difficile que le précédent. Les elfes ont pris de l'avance devant vous et ne semblent pas faiblir, donc vous prenez sur vous et essayer de ne pas trop vous laisser distancer.
-Les yeux fixés sur le sol, vous avancez de plus en plus lentement, et soudain une lumière bleu vous passe sous les yeux. Vous relevez la tête pour essayer de voir où elle a pu aller, et dans l'obscurité vous vous rendez compte que vous ne voyez plus vos compagnons. Un peu plus loin sur le chemin, une intersection partant à gauche mène à une sorte d'essaim de papillons aux ailes illuminées aux teintes allant du bleu au violet.
-Vous vous demandez si vous pouvez aller les voir de plus près, ou si vous devriez plutôt continuer votre route tout droit.
-.`],
+[`Vous vous réveillez avec un gros mal de crâne, sur un sol qui paraît herbeux et spongieux. Cependant, le plus désagréable est cette puissante odeur âcre et nauséabonde.`],
+[`Vous ouvrez les yeux et vous vous relevez avec difficulté. En tournant sur vous-même, tout ce que vous voyez à l'horizon est une épaisse brume. Autour de vous, les elfes semblent, comme vous, être sur la seule bande de terre solide au milieu de ce marécage.`],
+[`Un elfe près de vous, couvert de boue, semble vouloir s'excuser. Bien que vous ne compreniez pas sa langue, vous le devinez à ses gestes.`],
+[`"Il demande pardon de vous avoir emporté dans sa chute." vous dit Galijal, en arrivant derrière vous. "Mais ne lui en voulez pas, il vous a traîné sans relâche toute la nuit sur cette plateforme de fortune et, sûrement à cause de la fatigue, il a fait quelque chose qui ne nous arrive que très rarement : il a trébuché."`],
+[`En apprenant ça, vous ne souhaitez pas seulement lui pardonner, mais le remercier. Galijal vous explique comment le dire dans sa langue.`],
+[`Après cela, la troupe reprend la route, alors que vous continuez à reprendre vos esprits en marchant aux côtés de Galijal. Vous remarquez alors que vous avez l'Épée dans votre main gauche.`],
+[`"Comme promis, je vous l'ai rendue après nous avoir menés hors de danger, car ce n'est pas à moi qu'incombe la quête de transporter ce fardeau." dit Galijal, et vous lui demandez alors :`],
+[`"Et où est-ce que je dois la transporter ?"`],
+[`"Au seul endroit qui compte." vous répond-il, en mettant fin à la discussion.`],
+[`La journée passe dans le silence, et vous marchez inlassablement. `],
+[`Le crépuscule tombe, alors que chacun de vos pas devient plus difficile que le précédent. Les elfes ont pris de l'avance devant vous et ne semblent pas faiblir, donc vous puisez au plus profond de vous et essayez de ne pas trop vous laisser distancer.`],
+[`Les yeux fixés sur le sol, vous avancez de plus en plus lentement, et soudain une lumière bleu vous passe sous les yeux. Vous relevez la tête pour essayer de voir où elle a pu aller, et dans l'obscurité vous vous rendez compte que vous ne voyez plus vos compagnons. Un peu plus loin sur le chemin, une intersection partant à gauche mène à une sorte d'essaim de papillons aux ailes illuminées, colorées de teintes allant du bleu au violet.`],
+[`Vous vous demandez si vous pouvez aller les voir de plus près ; ou si vous devriez plutôt continuer votre route tout droit.`],
 			],
 			[
 [`Aller voir les papillons`],
@@ -336,26 +334,29 @@ Vous vous demandez si vous pouvez aller les voir de plus près, ou si vous devri
 			[
 [0],
 [1],
+			],
+			[	// index 3 (qu'en cas de besoin)
+["papillons"],
+[2],
+[0],
 			],
 
 		],	// Fin C7 >0
-		[	// C7 >1 : Marais 1
+		[	// C7 >1 : Marais 1 (même)
 			[
-[`
-Vous vous réveillez avec un gros mal de crâne, sur un sol qui paraît herbeux et spongieux. Cependant, le plus désagréable est cette puissante odeur âcre et nauséabonde.
-Vous ouvrez les yeux, et vous vous relevez avec difficulté. En tournant sur vous-même, tout ce que vous voyez à l'horizon est une épaisse brume. Autour de vous, les elfes semblent, comme vous, être sur la seul bande de terre solide au milieu de ce marécage.
-Un elfe près de vous, couvert de boue, semble vouloir s'excuser. Bien que vous ne compreniez pas sa langue, vous le devinez à ses gestes.
-"Il demande pardon pour vous avoir fait chuter." vous dit Galijal, en arrivant derrière vous. "Mais ne lui en voulez pas, il vous a traîné sans relâche toute la nuit sur cette plateforme de fortune, et sûrement à cause de la fatigue il a fait quelque chose qui ne nous arrive que très rarement : il a trébuché."
-En apprenant ça, vous ne souhaitez pas seulement lui pardonner, mais le remercier. Galijal vous explique comme le dire dans sa langue.
-Après cela, la troupe a repris la route, alors que vous continuez à reprendre vos esprits en marchant aux côtéx de Galijal. Vous remarquez alors que vous avez l'Épée dans votre main gauche.
-"Comme promis, je vous l'ai rendu après nous avoir mené hors du danger, car ce n'est pas à moi qu'incombe la quête de transporter ce fardeau." dit Galijal.
-Vous lui demandez : "Et où est-ce que je dois la transporter ?"
-"Au seul endroit qui compte." répond-il, mettant fin à la discussion.
-La journée passe dans le silence, et vous marchez inlassablement, ne vous arrêtant que quelques minutes pour déjeuner.
-Le crépuscule tombe, alors que chacun de vos pas devient plus difficile que le précédent. Les elfes ont pris de l'avance devant vous et ne semblent pas faiblir, donc vous prenez sur vous et essayer de ne pas trop vous laisser distancer.
-Les yeux fixés sur le sol, vous avancez de plus en plus lentement, et soudain une lumière bleu vous passe sous les yeux. Vous relevez la tête pour essayer de voir où elle a pu aller, et dans l'obscurité vous vous rendez compte que vous ne voyez plus vos compagnons. Un peu plus loin sur le chemin, une intersection partant à gauche mène à une sorte d'essaim de papillons aux ailes illuminées aux teintes allant du bleu au violet.
-Vous vous demandez si vous pouvez aller les voir de plus près, ou si vous devriez plutôt continuer votre route tout droit.
-.`],
+[`Vous vous réveillez avec un gros mal de crâne, sur un sol qui paraît herbeux et spongieux. Cependant, le plus désagréable est cette puissante odeur âcre et nauséabonde.`],
+[`Vous ouvrez les yeux et vous vous relevez avec difficulté. En tournant sur vous-même, tout ce que vous voyez à l'horizon est une épaisse brume. Autour de vous, les elfes semblent, comme vous, être sur la seule bande de terre solide au milieu de ce marécage.`],
+[`Un elfe près de vous, couvert de boue, semble vouloir s'excuser. Bien que vous ne compreniez pas sa langue, vous le devinez à ses gestes.`],
+[`"Il demande pardon de vous avoir emporté dans sa chute." vous dit Galijal, en arrivant derrière vous. "Mais ne lui en voulez pas, il vous a traîné sans relâche toute la nuit sur cette plateforme de fortune et, sûrement à cause de la fatigue, il a fait quelque chose qui ne nous arrive que très rarement : il a trébuché."`],
+[`En apprenant ça, vous ne souhaitez pas seulement lui pardonner, mais le remercier. Galijal vous explique comment le dire dans sa langue.`],
+[`Après cela, la troupe reprend la route, alors que vous continuez à reprendre vos esprits en marchant aux côtés de Galijal. Vous remarquez alors que vous avez l'Épée dans votre main gauche.`],
+[`"Comme promis, je vous l'ai rendue après nous avoir menés hors de danger, car ce n'est pas à moi qu'incombe la quête de transporter ce fardeau." dit Galijal, et vous lui demandez alors :`],
+[`"Et où est-ce que je dois la transporter ?"`],
+[`"Au seul endroit qui compte." vous répond-il, en mettant fin à la discussion.`],
+[`La journée passe dans le silence, et vous marchez inlassablement. `],
+[`Le crépuscule tombe, alors que chacun de vos pas devient plus difficile que le précédent. Les elfes ont pris de l'avance devant vous et ne semblent pas faiblir, donc vous puisez au plus profond de vous et essayez de ne pas trop vous laisser distancer.`],
+[`Les yeux fixés sur le sol, vous avancez de plus en plus lentement, et soudain une lumière bleu vous passe sous les yeux. Vous relevez la tête pour essayer de voir où elle a pu aller, et dans l'obscurité vous vous rendez compte que vous ne voyez plus vos compagnons. Un peu plus loin sur le chemin, une intersection partant à gauche mène à une sorte d'essaim de papillons aux ailes illuminées, colorées de teintes allant du bleu au violet.`],
+[`Vous vous demandez si vous pouvez aller les voir de plus près ; ou si vous devriez plutôt continuer votre route tout droit.`],
 			],
 			[
 [`Aller voir les papillons`],
@@ -365,52 +366,262 @@ Vous vous demandez si vous pouvez aller les voir de plus près, ou si vous devri
 [0],
 [1],
 			],
+			[	// index 3 (qu'en cas de besoin)
+["papillons"],
+[2],
+[0],
+			],
 
 		],	// Fin C7 >1
-		[	// C7 >2 : Elfes>Prison
+		[	// C7 >2 : Elfes>Prison (même)
 			[
-[`
-" (Réveil en prison)
-.`],
+[`Vous vous réveillez avec un terrible mal de crâne. Vous ouvrez les yeux, et vous voyez que vous avez la main gauche toujours crispée sur l'Épée. En vous asseyant sur la paillasse posée au sol où vous dormiez, et vous appuyant le dos contre le mur, vous voyez que vous êtes dans une cellule de prison, seul. Puis vous entendez derrière vous la voix de Galijal :`],
+[`"Porteur d'épée, je suis ravi que vous soyez sain et sauf. Nous voilà en bien mauvaise posture, et je regrette que vous ne m'ayez pas fait assez confiance pour me laisser utiliser l'Épée. Néanmoins, n'ayez crainte, tant que vous avez l'épée, que Mikha-Ïddou en soit témoin, nous sortirons de cette prison, et nous vous aiderons à mener à bien votre quête. Telle est la mission, telle est notre vie."`],
+[`"Alüriy aj Mikha-Ïddou." disent les elfes à l'unisson.`],
+[`Un cliquetis se fait entendre avant que la porte menant aux cellules ne s'ouvre. Un homme en tenue médiévale, accompagné de deux gardes, entre et s'approche de votre cellule. Il vous dit :`],
+[`"Porteur d'épée, c'est une terrible méprise, veuillez nous excuser."`],
+[`Un des gardes ouvre votre cellule, et l'homme qui vient de s'excuser vous fait signe de le suivre.`],
+[`Vous arrivez dans une salle où vous êtes seul avec lui. Il vous donne une ceinture :`],
+[`"Veuillez accepter ce présent en guise de réparation."`],
+[`Il vous demande ensuite de vous asseoir avant de faire de même, face à vous.`],
+[`"Je me nomme Foramir, et je vous présente une fois encore toutes nos excuses, au nom du baron de Marzeff. Celui-ci attend de pouvoir vous rencontrer, si vous acceptez de nous suivre pour l'accomplissement de la prophétie."`],
+[`À la base, Galijal vous a parlé d'une quête, et maintenant on vous parle d'une prophétie, et vous vous sentez un peu perdu. Vous demandez :`],
+[`"J'allais partir dans une quête avec les elfes, est-ce que la prophétie a quelque chose à voir avec ça ?"`],
+[`"Non, pas du tout, je ne sais quels mensonges ont pu vous raconter les elfes, mais c'est le Roi-Sorcier lui-même qui a énoncé la prophétie annonçant votre arrivée, Porteur d'épée. Et maintenant que vous êtes apparu, nous vous guiderons, l'épée et vous-même, pour rencontrer le Roi-Sorcier en personne. La dernière chose qu'il nous faut pour continuer est votre accord, car la prophétie ne peut être forcée."`],
+[`Maintenant c'est à vous de choisir : souhaitez-vous suivre Foramir et la prophétie du Roi-Sorcier ; ou rester en prison avec les elfes ?`],
 			],
 			[
-[` ?`],
-[` ?`],
+[`Suivre Foramir`],
+[`Rester en prison`],
 			],
 			[
-[0],
-[1],
+[2],
+[3],
 			],
 
 		],	// Fin C7 >2
-		[	// C7 >3 : Elfes>Prison
+		[	// C7 >3 : Elfes>Prison (même)
 			[
-[`
-" (Réveil en prison)
-.`],
+[`Vous vous réveillez avec un terrible mal de crâne. Vous ouvrez les yeux, et vous voyez que vous avez la main gauche toujours crispée sur l'Épée. En vous asseyant sur la paillasse posée au sol où vous dormiez, et vous appuyant le dos contre le mur, vous voyez que vous êtes dans une cellule de prison, seul. Puis vous entendez derrière vous la voix de Galijal :`],
+[`"Porteur d'épée, je suis ravi que vous soyez sain et sauf. Nous voilà en bien mauvaise posture, et je regrette que vous ne m'ayez pas fait assez confiance pour me laisser utiliser l'Épée. Néanmoins, n'ayez crainte, tant que vous avez l'épée, que Mikha-Ïddou en soit témoin, nous sortirons de cette prison, et nous vous aiderons à mener à bien votre quête. Telle est la mission, telle est notre vie."`],
+[`"Alüriy aj Mikha-Ïddou." disent les elfes à l'unisson.`],
+[`Un cliquetis se fait entendre avant que la porte menant aux cellules ne s'ouvre. Un homme en tenue médiévale, accompagné de deux gardes, entre et s'approche de votre cellule. Il vous dit :`],
+[`"Porteur d'épée, c'est une terrible méprise, veuillez nous excuser."`],
+[`Un des gardes ouvre votre cellule, et l'homme qui vient de s'excuser vous fait signe de le suivre.`],
+[`Vous arrivez dans une salle où vous êtes seul avec lui. Il vous donne une ceinture :`],
+[`"Veuillez accepter ce présent en guise de réparation."`],
+[`Il vous demande ensuite de vous asseoir avant de faire de même, face à vous.`],
+[`"Je me nomme Foramir, et je vous présente une fois encore toutes nos excuses, au nom du baron de Marzeff. Celui-ci attend de pouvoir vous rencontrer, si vous acceptez de nous suivre pour l'accomplissement de la prophétie."`],
+[`À la base, Galijal vous a parlé d'une quête, et maintenant on vous parle d'une prophétie, et vous vous sentez un peu perdu. Vous demandez :`],
+[`"J'allais partir dans une quête avec les elfes, est-ce que la prophétie a quelque chose à voir avec ça ?"`],
+[`"Non, pas du tout, je ne sais quels mensonges ont pu vous raconter les elfes, mais c'est le Roi-Sorcier lui-même qui a énoncé la prophétie annonçant votre arrivée, Porteur d'épée. Et maintenant que vous êtes apparu, nous vous guiderons, l'épée et vous-même, pour rencontrer le Roi-Sorcier en personne. La dernière chose qu'il nous faut pour continuer est votre accord, car la prophétie ne peut être forcée."`],
+[`Maintenant c'est à vous de choisir : souhaitez-vous suivre Foramir et la prophétie du Roi-Sorcier ; ou rester en prison avec les elfes ?`],
 			],
 			[
-[` ?`],
-[` ?`],
+[`Suivre Foramir`],
+[`Rester en prison`],
 			],
 			[
-[0],
-[1],
+[2],
+[3],
 			],
 
 		],	// Fin C7 >3
+		[	// C7 >4 : Rencontrer le Baron
+			[
+[`Aller voir le Baron, qui semble être la haute autorité du coin, vous semble intéressant, et en l'annonçant à Foramir celui-ci semble ravi. Il vous indique de le suivre, ce que vous faites à travers plusieurs salles du château, et plusieurs escaliers, avant de finalement arriver dans le petit salon du baron. Celui-ci est assis dans un fauteuil, en train de lire devant la cheminée.`],
+[`Pendant tout votre trajet, vous avez été ébahi devant la beauté et la qualité des décors du château, et cette pièce ne déroge pas à la règle.`],
+[`Le baron lève les yeux de son livre et sourit en voyant Foramir. Il se lève en disant :`],
+[`"Ah, Foramir, mon ami, je ne vous attendais pas si tôt. Et qui me ramenez-vous donc ?"`],
+[`"Ni plus ni moins que le Porteur d'épée, mon seigneur." répond Foramir, en vous présentant.`],
+[`Vous êtes étonné de la présentation mais vous jouez le jeu et, en vous inclinant légèrement, vous dites :`],
+[`"Bien mes hommages, monsieur le baron."`],
+[`Le baron, qui semble encore plus surpris que vous, retombe dans son siège en disant :`],
+[`"Cela fait si longtemps que nous vous attendons... Que le Roi-Sorcier me pardonne, je commençais à douter de votre venue."`],
+[`Foramir se tourne vers vous et dit :`],
+[`"Maintenant que nous vous avons trouvé, la prophétie peut suivre son cours et nous vous guiderons, l'Épée et vous-même, pour rencontrer le Roi-Sorcier en personne. La dernière chose qu'il nous faut pour continuer est votre accord, car la prophétie ne peut être forcée."`],
+[`Alors, qu'en sera-t-il : acceptez-vous de suivre la prophétie, et d'aller voir le Roi-Sorcier ; ou refusez-vous simplement la proposition ?`],
+			],
+			[
+[`Suivre la prophétie`],
+[`Refuser la prophétie`], // créer votre propre destin
+			],
+			[
+[4],
+[6],
+			],
+
+		],	// Fin C7 >4
+		[	// C7 >5 : Se balader en ville
+			[
+[`Vous remerciez chaleureusement Foramir de vous avoir amené jusqu'ici, et vous l'informez que vous aimeriez explorer un peu la cité. Il accepte vos remerciements, et vous dit que si vous changez d'avis, il sera toujours disponible pour vous présenter au baron.`],
+[`Vous vous baladez dans les rues et vous êtes fascinez par le fait que tout paraisse si authentique. Vous en arrivez à vous demander comment c'est possible que vous n'ayez jamais entendu parler de ce lieu avant.`],
+[`En passant près d'une ruelle, vous y voyez au fond des enfants qui discutent à la lumière d'une torche. Vous vous arrêtez un instant pour les observer, et vous voyez qu'ils trinquent avec des chopes.`],
+[`Vous êtes intrigué parce qu'ils peuvent bien boire, et vous vous demandez si vous devriez aller leur poser la question ; ou plutôt continuer votre balade.`],
+			],
+			[
+[`Allez voir les enfants`],
+[`Continuer votre balade`],
+			],
+			[
+[7],
+[8],
+			],
+
+		],	// Fin C7 >5
+		[	// C7 >6 : Aller voir l'inconnu (Ville)
+			[
+[`Intrigué, vous allez dans la ruelle pour rencontrer cette mystérieuse personne, plutôt petite et encapuchonnée, qui souhaite apparemment vous parler. Vous la suivez alors qu'elle s'enfonce un peu plus dans l'obscurité. Une fois que vous êtes à l'abri des regards, et rejoint par deux autres figures de la même carrure et portant des torches, elle se tourne vers vous et se découvre.`],
+[`L'inconnu et ses deux compagnons sont exactement à l'image que vous vous faites de nains d'heroic fantasy, et quand l'un d'eux se met à vous parler, il en a aussi l'accent.`],
+[`"Enchanté de vous rencontrer, Porteur d'épée, c'est un honneur pour nous." Tous les trois mettent alors le poing droit sur la poitrine, et s'inclinent respectueusement.`],
+[`Vous ne comprenez pas trop cette appellation, mais ça ne l'empêche pas de continuer :`],
+[`"Des alliés ont été capturés plus tôt dans la soirée, et nous craignions que cela mette en péril la Mission. Sans votre aide, et celle de l'Épée, nous ne sommes pas sûrs de pouvoir les libérer."`],
+[`Ils posent un genou à terre, et le nain continue :`],
+[`"Porteur d'épée, acceptez-vous de nous aider ?"`],
+[`Alors, acceptez-vous d'aider les nains dans leur plan d'évasion ; ou préférez-vous ne pas vous embarquer dans cette histoire et reprendre votre balade en ville ?`],
+			],
+			[
+[`Aider les nains`],
+[`Reprendre votre balade`],
+			],
+			[
+[9],
+[10],
+			],
+
+		],	// Fin C7 >6
+		[	// C7 >7 : Continuer d'avancer 1 (Ville-Château)
+			[
+[`Vous ne savez pas trop ce que vous veut cette personne, et vous préférez faire comme si de rien n'était. Vous continuez à marcher, mais vous vous sentez suivi. Vous forcez le pas, espérant vite arriver au château où apparemment on vous attend.`],
+[`Vous voyez Foramir sur le point de quitter le château, et courrez dans sa direction. Vous lui expliquez que vous ne vous sentez pas trop en sécurité, et il comprend. S'adressant aux gardes autour de lui, il leur dit :`],
+[`"Dites à la prison que je ne peux pas m'y rendre pour le moment, une affaire urgente s'est présentée." puis, se tournant vers vous, il vous demande de le suivre.`],
+[`Alors que vous lui emboîtez le pas, vous êtes surpris qu'il vous considère avec autant d'importance, et vous vous demandez pourquoi. Puis, ébahi par les décors du château dont vous traversez différentes salles, vous oubliez totalement vos questionnements.`],
+[`Après quelques volées d'escaliers, vous arrivez dans une salle de dîner, le baron se trouve en bout de table, en train de déguster un poulet rôti.`],
+[`Le baron lève les yeux et sourit en voyant Foramir. Il lui indique de se rapprocher, et demande :`],
+[`"Foramir, que faites vous là, je pensais que vous alliez à la prison ? Et qui donc est cette personne ?"`],
+[`"Ni plus ni moins que le Porteur d'épée, mon seigneur." répond Foramir, en vous présentant.`],
+[`Vous êtes étonné de la présentation, mais vous préférez jouer le jeu et, en vous inclinant légèrement, vous dites :`],
+[`"Bien mes hommages, Monsieur le Baron."`],
+[`Le baron, qui semble encore plus surpris que vous, se retrouve bouche bée et laisse tomber son morceau de poulet :`],
+[`"Cela fait si longtemps que nous vous attendons... Que le Roi-Sorcier me pardonne, je commençais à douter de votre venue."`],
+[`Foramir se tourne vers vous et dit :`],
+[`"Maintenant que vous êtes ici, la prophétie peut suivre son cours et nous vous guiderons, l'épée et vous-même, pour rencontrer le Roi-Sorcier en personne. La dernière chose qu'il nous faut pour continuer est votre accord, car la prophétie ne peut être forcée."`],
+[`Alors, qu'en sera-t-il : acceptez-vous de suivre la prophétie, et d'aller voir le Roi-Sorcier ; ou refusez-vous simplement la proposition ?`],
+			],
+			[
+[`Aller voir le Roi-Sorcier`],
+[`Créer votre propre destin`], // créer votre propre destin
+			],
+			[
+[5],
+[6],
+			],
+
+		],	// Fin C7 >7
+		[	// C7 >8 : Continuer d'avancer 2 (Ville-Forgeron)
+			[
+[`Vous ne savez pas trop ce que vous veut cette personne, et vous préférez faire comme si de rien n'était. Vous continuez à marcher, mais vous vous sentez suivi. Vous forcez le pas, espérant vite trouver le forgeron. Avoir une épée fonctionnelle, cela vous rassurerez un minimum.`],
+[`Vous passez devant le château, et alors que vous continuez d'avancer en regardant derrière vous pour voir si vous êtes toujours suivi, vous percutez quelqu'un.`],
+[`Alors que vous tombez en lâchant votre épée, l'autre personne ne semble pas avoir bougé. Elle vous regarde sans grande considération, puis son regard change quand elle aperçoit votre épée au sol. Vous reconnaissez cette personne, c'est le cavalier que vous avez vu plus tôt, pendant que vous étiez caché dans un buisson.`],
+[`Vous récupérez votre épée et, quand le cavalier vous aide à vous relever, il vous demande ce qui vous arrive. Vous lui expliquez que vous pensez être suivi et ne vous sentez pas trop en sécurité. S'adressant aux gardes autour de lui, le cavalier leur dit :`],
+[`"Dites à la prison que je ne peux pas m'y rendre pour le moment, une affaire urgente s'est présentée." puis, se tournant vers vous, il vous demande de le suivre.`],
+[`Alors que vous lui emboîtez le pas, vous êtes surpris qu'il vous considère avec autant d'importance, et vous vous demandez pourquoi. Puis, ébahi par les décors du château dont vous traversez différentes salles, vous oubliez totalement vos questionnements.`],
+[`Après quelques volées d'escaliers, vous arrivez dans une salle de dîner, le baron se trouve en bout de table, en train de déguster un poulet rôti.`],
+[`Le baron lève les yeux et sourit en voyant Foramir. Il lui indique de se rapprocher, et demande :`],
+[`"Foramir, que faites vous là, je pensais que vous alliez à la prison ? Et qui donc est cette personne ?"`],
+[`"Ni plus ni moins que le Porteur d'épée, mon seigneur." répond Foramir, en vous présentant.`],
+[`Vous êtes étonné de la présentation, mais vous préférez jouer le jeu et, en vous inclinant légèrement, vous dites :`],
+[`"Bien mes hommages, Monsieur le Baron."`],
+[`Le baron, qui semble encore plus surpris que vous, se retrouve bouche bée et laisse tomber son morceau de poulet :`],
+[`"Cela fait si longtemps que nous vous attendons... Que le Roi-Sorcier me pardonne, je commençais à douter de votre venue."`],
+[`Foramir se tourne vers vous et dit :`],
+[`"Maintenant que vous êtes ici, la prophétie peut suivre son cours et nous vous guiderons, l'épée et vous-même, pour rencontrer le Roi-Sorcier en personne. La dernière chose qu'il nous faut pour continuer est votre accord, car la prophétie ne peut être forcée."`],
+[`Alors, qu'en sera-t-il : acceptez-vous de suivre la prophétie, et d'aller voir le Roi-Sorcier ; ou refusez-vous simplement la proposition ?`],
+			],
+			[
+[`Aller voir le Roi-Sorcier`],
+[`Créer votre propre destin`], // créer votre propre destin
+			],
+			[
+[5],
+[6],
+			],
+
+		],	// Fin C7 >8
+		[	// C7 >9 : Ville>Prison 1 (Ville > Prison) (même)
+			[
+[`Vous vous réveillez avec un terrible mal de crâne. Vous ouvrez les yeux, et vous voyez que vous avez la main gauche toujours crispée sur l'épée. En vous asseyant sur la paillasse posée au sol où vous dormiez, vous voyez que vous êtes dans une cellule de prison, seul.`],
+[`Vous vous dites que vous auriez peut-être juste dû laisser le garde prendre votre épée, même si au moins vous êtes fixé sur le fait que tout est trop “réel” pour que ce soit un jeu de rôle. Surtout avec les pouvoirs que semblent avoir votre épée.`],
+[`Un cliquetis se fait entendre avant que la porte menant aux cellules ne s'ouvre. Un homme en tenue médiévale, accompagné de deux gardes, entre et s'approche de votre cellule. Il vous dit :`],
+[`"Porteur d'épée, c'est une terrible méprise, veuillez nous excuser."`],
+[`Un des gardes ouvre votre cellule, et l'homme qui vient de s'excuser vous fait signe de le suivre. Vous le reconnaissez, c'est le cavalier que vous avez vu passer quand vous étiez caché dans un buisson.`],
+[`Vous arrivez dans une salle où vous êtes seul avec lui. Il vous donne une ceinture :`],
+[`"Veuillez accepter ce présent en guise de réparation."`],
+[`Il vous demande ensuite de vous asseoir avant de faire de même, face à vous.`],
+[`"Je me nomme Foramir, et je vous présente une fois encore toutes nos excuses, au nom du baron de Marzeff. Celui-ci attend impatiemment de pouvoir vous rencontrer, si vous acceptez de nous suivre pour l'accomplissement de la prophétie."`],
+[`"De quelle prophétie vous parlez ?" demandez-vous.`],
+[`"La prophétie annonçant votre arrivée, Porteur d'épée, énoncée par le Roi-Sorcier lui-même. Elle indique d'ailleurs que le Porteur d'épée n'en aurait pas connaissance, c'est pourquoi nous devons vous guider, l'épée et vous-même, pour rencontrer le Roi-Sorcier en personne. La dernière chose qu'il nous faut pour continuer est votre accord, car la prophétie ne peut être forcée."`],
+[`Que choisissez-vous donc ? Souhaitez-vous suivre Foramir et la prophétie du Roi-Sorcier ; ou rester en prison ?`],
+			],
+			[
+[`Suivre Foramir`],
+[`Rester en prison`],
+			],
+			[
+[11],
+[12],
+			],
+
+		],	// Fin C7 >9
+		[	// C7 >10 : Ville>Prison 1 (Ville > Prison) (même)
+			[
+[`Vous vous réveillez avec un terrible mal de crâne. Vous ouvrez les yeux, et vous voyez que vous avez la main gauche toujours crispée sur l'épée. En vous asseyant sur la paillasse posée au sol où vous dormiez, vous voyez que vous êtes dans une cellule de prison, seul.`],
+[`Vous vous dites que vous auriez peut-être juste dû laisser le garde prendre votre épée, même si au moins vous êtes fixé sur le fait que tout est trop “réel” pour que ce soit un jeu de rôle. Surtout avec les pouvoirs que semblent avoir votre épée.`],
+[`Un cliquetis se fait entendre avant que la porte menant aux cellules ne s'ouvre. Un homme en tenue médiévale, accompagné de deux gardes, entre et s'approche de votre cellule. Il vous dit :`],
+[`"Porteur d'épée, c'est une terrible méprise, veuillez nous excuser."`],
+[`Un des gardes ouvre votre cellule, et l'homme qui vient de s'excuser vous fait signe de le suivre. Vous le reconnaissez, c'est le cavalier que vous avez vu passer quand vous étiez caché dans un buisson.`],
+[`Vous arrivez dans une salle où vous êtes seul avec lui. Il vous donne une ceinture :`],
+[`"Veuillez accepter ce présent en guise de réparation."`],
+[`Il vous demande ensuite de vous asseoir avant de faire de même, face à vous.`],
+[`"Je me nomme Foramir, et je vous présente une fois encore toutes nos excuses, au nom du baron de Marzeff. Celui-ci attend impatiemment de pouvoir vous rencontrer, si vous acceptez de nous suivre pour l'accomplissement de la prophétie."`],
+[`"De quelle prophétie vous parlez ?" demandez-vous.`],
+[`"La prophétie annonçant votre arrivée, Porteur d'épée, énoncée par le Roi-Sorcier lui-même. Elle indique d'ailleurs que le Porteur d'épée n'en aurait pas connaissance, c'est pourquoi nous devons vous guider, l'épée et vous-même, pour rencontrer le Roi-Sorcier en personne. La dernière chose qu'il nous faut pour continuer est votre accord, car la prophétie ne peut être forcée."`],
+[`Que choisissez-vous donc ? Souhaitez-vous suivre Foramir et la prophétie du Roi-Sorcier ; ou rester en prison ?`],
+			],
+			[
+[`Suivre Foramir`],
+[`Rester en prison`],
+			],
+			[
+[11],
+[12],
+			],
+
+		],	// Fin C7 >10
 
 	],	// Fin Chapitre 7
+
 	[	// Chapitre 8
 		[	// C8 >0 :  Aller voir les papillons
 			[
-[`"
-(Vous approchez des papillons, ceux-ci sont des sortes de fées, qui vous attaquent et vous font tomber à l'eau. Elles essaient de vous noyer. Utilisant l'Épée en réflèxe, vous faite une onde de choc qui non seulement repousse vos assaillant, mais également l'eau autour de vous, ce qui vous permet de reprendre votre respiration. Les elfes, attirés par le bruit, viennent vous secourir.
-Galijal vous explique que ce lieu ne s'appelle pas le Marais des Malices pour rien. Il faut faire très attention, car tout ici peut vous vouloir du mal.
-Il voit que vous êtes erinté par la fatigue, mais il vous dit qu'il n'est pas sûr de s'arrêter trop longtemps ici, mais qu'il ne reste plus trop long de marche, donc vous repartez.
-Encore une fois, vous vous faites distancer, et sur votre route un cheval apparaît :
-souhaitez vous vous approcher, ou le laisser tranquille et continer votre chemin ?)
-
+[`
+(Vous commencez à vous approcher doucement des papillons, et alors que la distance se réduit leur forme se défini de plus en plus nettement, jusqu'à ce que vous vous rendiez compte qu'il s'agit en réalité de sortes de fées.
+Vous continuez d'avancer vers l'essaim, et lorsque vous n'êtes plus qu'à quelques mètres, vous vous arrêtez net. Sous l'essaim de fées se trouve un cadavre d'animal, peut-être une sorte de ragondin, et vous remarquez que les fées se posent dessus pour croquer un morceau, avant de retourner dans l'essaim. 
+L'une des fées qui passe un peu plus près de vous s'arrête en vol stationnaire, dos à vous. Très lentement, elle tourne la tête pour vous regardez, et vous sourir avec ses dents acérées et son visage couvert de sang.
+Vous commencez à reculer, mais laa fées pousse un cri strident avant de vous foncer dessus, suivi du reste de l'essaim. Elle vous font tomber à l'eau et essaient de vous noyer.
+Vous vous débatez, en sombrant dans cette marre bien plus profonde que ce à quoi vous vous attendiez, et vous commencer à manquer d'air. Vous tenez toujours l'Épée dans votre main gauche, et vous essayez de l'utiliser pour vous protéger. 
+Juste avant que vous ne perdiez connaissance, l'Épée crée une onde de choc qui non seulement repousse vos assaillants, mais également l'eau autour de vous, ce qui vous permet de reprendre votre souffle avant que l'eau ne revienne. 
+Vous arrivez à nager à la surface, et vous voyez les elfes arriver.
+Galijal vous aide à sortir de l'eau, et vous explique :
+"Porteur d'épée, ce lieu ne s'appelle pas le “Marais des Malices” pour rien. Il faut faire très attention, car tout ici peut vous vouloir du mal."
+Assis sur le sol, vous faites redescendre la pression. Vous êtes totalement crevé, mais Galijal vous dit :
+"Je suis désolé, mais il est trop dangereux de nous arrêter trop longtemps ici."
+Il vous aide à vous relever, et ajoute :
+"Gardez espoir, il ne reste plus très longtemps à marcher."
+Les elfes se remettent en marche, et vous les suivez, tant bien que mal.
+Au bout d'un moment, vous relevez la tête, et vous vous rendez compte qu'encore une fois, vous vous êtes fait distancer. 
+Devant vous, vous ne voyez plus les elfes, par contre il y a un cheval sur le bord de la route :
+souhaitez vous vous approcher ; ou le laisser tranquille et continer votre chemin ?
 .`],
 			],
 			[
@@ -421,24 +632,917 @@ souhaitez vous vous approcher, ou le laisser tranquille et continer votre chemin
 [0],
 [1],
 			],
+			[	// index 3 (qu'en cas de besoin)
+["cheval"],
+[4],
+[0],
+			],
 
 		],	// Fin C8 >0
 		[	// C8 >1 : Continuer votre route
 			[
 [`"
+(Vous préférez continuer d'avancer, vous êtes bien fatigué et ne savez déjà pas où sont passés les elfes, en tut cas, vous n'avez pas de temps à perdre.
+Cette interaction a tout de même eu le résultat de vous réveillez un peu.
+Plus loin, sur le bord du chemin, vous voyez un cheval. Vous ne savez pas trop ce qu'il fait là, et vous demandez même si ce n'est pas une halucination dû à la fatigue.
+Dans tous les cas vous avez le choix : voulez-vous aller voir le cheval ; ou encore une fois continuer votre route ?
 `],
 			],
 			[
-[` ?`],
-[` ?`],
+[`Aller voir le cheval`],
+[`Continuer votre route`],
+			],
+			[
+[2],
+[3],
+			],
+			[	// index 3 (qu'en cas de besoin)
+["cheval"],
+[4],
+[0],
+			],
+
+		],	// Fin C8 >1
+		[	// C8 >2 : Suivre Foramir (Elfe A > Prison)
+			[
+[`
+(L'idée d'une prophétie vous plait, et ce Foramir vous semble de confiance. De plus, vous ne souhaitez pas rester en prison, vous répondez donc :
+"Je vous donne mon accord, ce sera un plaisir de vous suivre pour rencontrer ce Roi-Sorcier."
+Foramir semble ravi, et vous dit :
+"Superbe ! Allons de ce pas avertir le baron, suivez-moi."
+Vous le suivez en traversant une partie de la ville, déserte à cette heure de la nuit, et vous observez tout autours les super décors de cette cité médiévale. Vous arrivez devant un château, et les gardes vous laissent entrer. Vous traversez moultes salles jusqu'à arriver dans celle où se trouve le baron : la salle de dîner.
+Le baron se trouve en bout de table, en train de déguster un poulet roti.
+Le baron lève les yeux et souris en voyant le cavalier. Il lui indique de se rapprocher, et demande :
+"Foramir, que faites vous là, je pensais que vous étiez à la prison ? Et qui donc est cette personne ?"
+"Ni plus ni moins que le Porteur d'épée, mon seigneur." répond Foramir, en vous présentant.
+Vous jouez le jeu, et en vous inclinant légèrement vous dites :
+"Bien mes hommages, monsieur le baron."
+Le baron, qui semble encore plus surpris que vous, se retrouve bouche bée et laisse tomber son morceau de poulet :
+"Cela fait si longtemps que nous vous attendons... Que le Roi-Sorcier me pardonne, je commençais à douter de votre venu."
+Foramir continue en disant :
+"Et vous serez heureux d'apprendre que le Porteur d'épée a dores et déjà donné son consentement vis à vis de la prophétie, en acceptant que nous soyons son guide."
+Le visage du baron s'illumine, et il s'exclamme :
+"Ah, quel plaisir, quel plaisir ! Mais venez donc me rejoindre, je me sens terriblement malpoli de manger seul face à vous."
+Vous êtes ravi de la proposition, vous commenciez en effet à avoir un petit creux. Très vite, des serviteurs du château ajoutent des couverts sur la table et vous vous y installez. Foramir prend alors la parole :
+"Nous pouvons nous mettre en route dès demain, Porteur d'épée. Cela ne nous prendra que quelques jours de voile."
+"Ah, mais ne nous embêtez pas déjà avec les préparatifs alors que nous mangeons, parler de bâteau va me donner le mal de mer." dit le baron en s'exclafant.
+"Monsieur ?" vous dit un des serviteurs. "Prendrez-vous du poulet ou du poisson ?"
+`],
+			],
+			[
+[`Prendre du poulet`],
+[`Prendre du poisson`],
+			],
+			[
+[4],
+[5],
+			],
+			[	// index 3 (qu'en cas de besoin)
+["poisson"],
+[0],
+[2],
+			],
+
+		],	// Fin C8 >2
+		[	// C8 >3 : Rester en prison (Elfe A > Prison)
+			[
+[`
+(Vous avez vu des elfes se faire massacrer par ces hommes, ce qui ne vous met pas en confiance pour les suivre. Vous répondez donc à Foramir :
+"Je préfère rester, merci, mais si vous aviez du paracétamol ce ne serait pas de refus."
+"Je suis navré de votre manque de jugement, Porteur d'épée. Cependant, comme je l'ai dit, la prophétie ne peut être forcée. Nous allons donc vous faire patienter jusqu'à ce que vous preniez la bonne décision."
+Après cela, Foramir se lève et vous raccompagne à votre cellule, avant de repartir, sans dire un mot de plus.
+Vous reprenez votre place sur la paillasse, et Galijal s'empresse de vous parler :
+"Je n'avais aucun doute que vous feriez le bon choix, Porteur d'épée. Sachez que le plan d'évasion est en place, des alliés présents en ville ont tout préparé à l'extérieur, il ne nous reste plus qu'à faire le nécessaire ici."
+Galijal marque une pause, avant de continuer :
+"Je sais que ce qui nous a mené ici est votre manque de confiance envers ma personne, mais je vous en prie, notre seule chance de sortir est que vous me laissiez contrôler l'épée."
+Vous laissant dans le silence, vous devez maintenant choisir : laisserez-vous l'épée à Galijal ; ou refusez-vous pour finalement appeler Foramir et lui dire que vous avez changé d'avis concernant la prophétie ?
+`],
+			],
+			[
+[`Laissez l'épée à Galijal`],
+[`Appeler Foramir`],
+			],
+			[
+[7],
+[8],
+			],
+
+		],	// Fin C8 >3
+		[	// C8 >4 : Suivre la prophétie (petit Salon > Dîner)
+			[
+[`
+(L'idée d'une prophétie vous plait, et partir en voyage aussi, vous répondez donc :
+"Je vous donne mon accord, ce sera un plaisir de vous suivre pour rencontrer ce Roi-Sorcier."
+Le visage du baron s'illumine, et il s'exclamme :
+"Ah, quel plaisir, quel plaisir ! Cela me met en appetit, suivez-moi."
+Vous êtes ravi d'entendre ça, vous commenciez en efet à avoir un petit creux. Le temps que vous fassiez le chemin jusqu'à la salle de dîner, la table était dressée pour vous trois. Vous vous y installé, et Foramir prend la parole :
+"Nous pouvons nous mettre en route dès demain, Porteur d'épée. Cela ne nous prendra que quelques jours de voile."
+"Ah, mais ne nous embêtez pas déjà avec les préparatifs alors que nous allons manger, parler de bâteau va me donner le mal de mer." dit le baron en s'exclafant.
+"Monsieur ?" vous dit un des serviteurs du château. "Prendrez-vous du poulet ou du poisson ?"
+`],
+			],
+			[
+[`Prendre du poulet`],
+[`Prendre du poisson`],
+			],
+			[
+[4],
+[5],
+			],
+			[	// index 3 (qu'en cas de besoin)
+["poisson"],
+[0],
+[2],
+			],
+
+		],	// Fin C8 >4
+		[	// C8 >5 : Suivre la prophétie (déjà Dîner)
+			[
+(L'idée d'une prophétie vous plait, et partir en voyage aussi, vous répondez donc :
+"Je vous donne mon accord, ce sera un plaisir de vous suivre pour rencontrer ce Roi-Sorcier."
+Le visage du baron s'illumine, et il s'exclamme :
+"Ah, quel plaisir, quel plaisir ! Mais venez donc me rejoindre, je me sens terriblement malpoli de manger seul face à vous."
+Vous êtes ravi de la proposition, vous commenciez en effet à avoir un petit creux. Très vite, des serviteurs du château ajoutent des couverts sur la table et vous vous y installez. Foramir prend alors la parole :
+"Nous pouvons nous mettre en route dès demain, Porteur d'épée. Cela ne nous prendra que quelques jours de voile."
+"Ah, mais ne nous embêtez pas déjà avec les préparatifs alors que nous mangeons, parler de bâteau va me donner le mal de mer." dit le baron en s'exclafant.
+"Monsieur ?" vous dit un des serviteurs. "Prendrez-vous du poulet ou du poisson ?"
+`],
+			],
+			[
+[`Prendre du poulet`],
+[`Prendre du poisson`],
+			],
+			[
+[4],
+[5],
+			],
+			[	// index 3 (qu'en cas de besoin)
+["poisson"],
+[0],
+[2],
+			],
+
+		],	// Fin C8 >5
+		[	// C8 >6 : Refuser la prophétie (> Prison)
+			[
+[`
+(Suivre aveuglément une prophétie ne vous dit pas trop, vous préférez créer votre propre destinée.
+"Si vous me le permettez, je préfère suivre mon propre chemin." répondez-vous à Foramir et au baron.
+Vous pensiez que la question vous demandant votre avis en était vraiment une, mais en voyant le visage du baron s'empourprer et se déformer de colère, vous vous dites finalement que ça ne devait pas être le cas.
+"Comment osez-vous me refuser !" s'emporte le baron, en se levant pour rapprocher très près son visage du votre. "Vous êtes affiloché avec d'autres, c'est ça ? Pas avec ce fils de racolleuse qu'est le compte de Nin-nëpie'tro quand-même ?"
+Le baron se retourne et marche vers la fenêtre, semblant se calmer il dit :
+"Mettez le Porteur d'épée en prison, j'ai à penser"
+Les gardes vous mettent la main sur l'épaule pour vous guider hors de la pièce, et du château. Ils vous amènent ainsi jusqu'en prison, tandis que vous êtes toujours en état de choc tout du long.
+Vous sortez de votre torpeur quand le garde vous enferme dans la cellule. Foramir, qui vous a accompagné sans dire un mot, se met à parler :
+"Je suis navré que la discussion se soit passée ainsi, Porteur d'épée. Je suis cependant persuadé qu'après une bonne nuit de sommeil, le baron se sera calmé, et vous aurez enfin pris la bonne décision."
+Sur ces paroles, Foramir vous souris avant de quitter la pièce.
+Vous vous asseyez sur une paillase au sol, et reposez votre tête en arrière contre le mur. Regardant le plafond, vous vous dites que ce n'est pas comme ça que vous imaginiez passer votre journée.
+"Ne désespérez pas, Porteur d'épée, car la providence nous a réuni." dit une voix de l'autre côté du mur.
+"Je me nomme Galijal. Sachez que vous n'avez été amené ici par hasard, l'épée ne vous a pas mené à nous par hasard : mes compagnons et moi-même sommes les Disciples de Mikha-Ïddou, dont la mission est d'aider le porteur de l'Épée dans sa quête."
+Vous ne comprenez pas tout ce que vous dit ce Galijal, mais vous n'avez pas le temps de poser de question car il continue : 
+"Nous sommes malheureusement enfermés dans cette prison avec vous présentement, mais des alliés sont en ce moment même en train de préparer notre évasion. Le plan d'origine était plus que risqué, avec de faibles chances de réussites, mais maintenant que l'épée est à nos côtés nous ne pouvons échouer."
+Vous entendez dans la pièce d'autres personnes dirent en cœur : 
+"Alüriy aj Mikha-Ïddou."
+Puis Galijal reprend :
+"Je vous en prie, Porteur d'épée, laissez moi le contrôle de votre épée, que je puisse nous sortir d'ici. L'épée a des pouvoirs que vous ne pouvez imaginer, mais vous ne savez pas encore les contrôler vous-même. Elle est cependant liée à vous, et vous ne pouvez vous en séparer que de votre plein gré, c'est pour cela que les gardes n'ont pas risquez de vous la retirer."
+Galijal se tait, vous laissant réfléchir : souhaitez-vous lui faire confiance et vous échapper ensemble ; ou préférez-vous avertir Foramir que vous avez finalement changé d'avis concernant la prophétie ?
+`],
+			],
+			[
+[`Faire confiance à Galijal`],
+[`Appeler Foramir`],
+			],
+			[
+[6],
+[8],
+			],
+
+		],	// Fin C8 >6
+		[	// C8 >7 :  Allez voir les enfants
+			[
+[`
+(En vous approchant, vous vous rendez compte que ce ne sont pas des enfants, mais des nains. Avec de grosses barbes et en armure.
+En vous voyant approcher, l'un d'eux fait signe aux deux autres de s'arrêter de parler, et vous dit :
+"Que nous veux-tu ?" avec un fort accent de nain d'heroic fantasy.
+"Je m'excuse, je ne voulais pas vous déranger. Je vous ai aperçu et j'étais juste intrigué parce que vous étiez en train de boire." répondez-vous.
+L'un des nains donne un coup de coude à celui qui semble être le porte parole, et désigne votre épée. Ses yeux changent d'expression, et il vous dit :
+"Je veux bien partager une choppe avec toi, si tu me laisses regarder ton épée."
+Que décidez-vous ?
+`],
+			],
+			[
+[`Accepter l'offre`],
+[`Refuser l'offre`],
+			],
+			[
+[9],
+[10],
+			],
+
+		],	// Fin C8 >7
+		[	// C8 >8 : Continuer votre balade
+			[
+[`
+(La vue de ces chopines vous a donné un peu soif, et vous partez donc en quête d'une taverne quelconque, imaginant sans problème qu'un tel établissement doit exister dans le coin.
+Après effectivement assez peu de temps, vous arrivez devant une taverne sobrement nommé : “Le Cul-Sec”. 
+Vous y rentrez et trouvez une ambiance animée et bon enfant. Des gens dansent devant un orchestre médiéval, et vous arrivez à vous faufiler pour vous mettre à une table libre. D'ici, vous observez le décors, et au dessus du bar vous voyez une sculpture en bois d'une paire de fesses sortant du mur, un panneau de direction pointe son centre en indiquant “vous êtes ici”.
+Une serveuse vient prendre votre commande, et revient peu de temps après avec une choppe de bière artisanale. Vous la dégustez, en profitant de la musique et du moment. 
+La serveuse revient en vous demandant 3 pièces de cuivre. Vous n'avez pas de monnaie mais sortez votre carte en demandant si ils ont un TPE. En voyant le visage de la serveuse vous comprenez que non. Elle part et revient avec le patron :
+"Alors, c'est quoi les histoires ? Il paraît que t'as dégusté, que t'as profité, et maintenant que tu voudrais pas payer ?"
+"Je suis désolé." vous balbutiez. "Je.. y'a t'il un endroit où je peux échanger de la monnaie du jeu ?"
+Vos deux interlocuteurs se regardent, incrédules.
+"De quoi tu parles ?" répond le patron, en remontant ses manches. "Y'a que d'honnêtes travailleurs ici, tu crois qu'on joue ? Je vais t'appeler les gardes et tu vas te retrouver dans un endroit bien  moins plaisant, tu vas voir."
+À la fin de sa phrase, la porte s'ouvre et des gardes rentrent, suivi de Foramir. 
+Il se rapproche de votre table, et s'adresse au patron :
+"Veuillez excusez mon irruption, brave homme, mais j'aurais besoin de m'entretenir en privé avec se saccripant. Pouvez-vous m'accordez quelques minutes, et m'indiquez un lieu propice ?"
+Le patron, qui s'est calmé d'un coup, lui répond :
+"Mais bien sûr, m'sieur Foramir, par ici, derrière cette porte."
+Foramir vous fait signe de le suivre, et vous suivez. Une fois seul avec lui, il vous dit :
+"Je vous retrouve en bien mauvaise posture, Porteur d'épée. Cependant, je peux vous aider, encore une fois, si vous acceptez de nous suivre pour l'accomplissement de la prophétie."
+"De quelle prophétie parlez-vous ?" demandez-vous.
+"La prophétie anonçant votre arrivée, Porteur d'épée, énoncée par le Roi-Sorcier lui-même. Elle indique d'ailleurs que le Porteur d'épée n'en aurait pas connaissance, c'est pourquoi nous devons vous guider, l'épée et vous-même, pour rencontrer le Roi-Sorcier en personne. La dernière chose qu'il nous faut pour continuer est votre accord, car la prophétie ne peut être forcée. Mais j'imagine que ce ne sera pas un problème, à moins que vous ne préfériez la prison ?"
+Que choisissez-vous donc, souhaitez-vous suivre Foramir et la prophétie du Roi-Sorcier ; ou passer en prison ?
+`],
+			],
+			[
+[`Suivre Foramir`],
+[`Aller en prison`],
+			],
+			[
+[13],
+[14],
+			],
+
+		],	// Fin C8 >8
+		[	// C8 >9 : Aider les nains (Nains)
+			[
+[`
+(Comment ne pas succomber à l'appel de l'héroisme ! En imitant les nains, vous mettez votre poing droit sur la poitrine, hochez la tête, et dites :
+"Ce sera avec honneur que je vous aiderai." puis, avec un peu moins d'entrain, vous continuez : "Même si je ne sais pas exactement comment."
+"Un grand merci, Porteur d'épée." dit le nain en se relevant. "Permettez-moi de nous présenter : je suis Lagorad, et voici mes compagnons Gordaz et Kruto. Et n'ayez crainte quant à ce que vous aurez à faire, nous vous guiderons. C'est en quelque sorte notre Mission, en tant que Disciples de Mikha-Ïddou. Allez suivez-nous, nous avons un dernier préparatif à faire avant d'aller à la prison."
+Et sur ce, les trois nains repartent et vous les suivez à travers les petites ruelles sombres de Marzeff. Les nains s'arrêtent derrière une sorte d'entrepôt, Lagorad vous fait signe de ne pas faire de bruit et de rester là où vous êtes. Les trois nains s'approchent de l'entrepôt, et Lagorad tente d'ouvrir la porte, sans succès. Gordaz monte alors sur les mains de Lagorad et de kruto, comme si ils allaient lui faire la courte échelle. Pendant que vous vous demandez ce qu'ils font, parce que que même comme ça ils ne peuvent atteindre l'ouverture du deuxième étage, les nains balancent Gordaz si haut qu'il passe par l'ouverture sans même toucher les bords.
+Après une petite minute, celui-ci ressort par la porte en portant un tonneau. Il vous passe devant, suivi des deux autres nains, donc vous décidez de faire de même.
+Au bout d'un moment, les nains s'arrêtent, et Gordaz pose le tonneau au sol, et une gourde en peau dessus. Lagorad sort 4 choppes de son sacs, et alors qu'il voit votre visage interrogateur il vous dit :
+"On ne peut quand-même partir sans une dernière bière, surtout quand elle vient de la réserve du “Cul-Sec”. Ah moins que vous ne préfériez du vin ?"
+Préférez-vous du vin ; ou de la bière ?
+`],
+			],
+			[
+[`Du vin`],
+[`De la bière`],
+			],
+			[
+[11],
+[12],
+			],
+			[	// index 3 (qu'en cas de besoin)
+["boisson"],
+[2],
+[4],
+			],
+
+		],	// Fin C8 >9
+		[	// C8 >10 : Reprendre votre balade (Ville)
+			[
+[`"
+(Vous reprenez votre marche, et vos pas vous mènent devant une taverne sobrement nommée : “Le Cul-Sec”. 
+Vous décidez d'y rentrez et trouvez une ambiance animée et bon enfant. Des gens dansent devant un orchestre médiéval, et vous arrivez à vous faufiler pour vous mettre à une table libre. D'ici, vous observez le décors, et au dessus du bar vous voyez une sculpture en bois d'une paire de fesses sortant du mur, un panneau de direction pointe son centre en indiquant “vous êtes ici”.
+Une serveuse vient prendre votre commande, et revient peu de temps après avec une choppe de bière artisanale. Vous la dégustez, en profitant de la musique et du moment. 
+La serveuse revient en vous demandant 3 pièces de cuivre. Vous n'avez pas de monnaie mais sortez votre carte en demandant si ils ont un TPE. En voyant le visage de la serveuse vous comprenez que non. Elle part et revient avec le patron :
+"Alors, c'est quoi les histoires ? Il paraît que t'as dégusté, que t'as profité, et maintenant que tu voudrais pas payer ?"
+"Je suis désolé." vous balbutiez. "Je.. y'a t'il un endroit où je peux échanger de la monnaie du jeu ?"
+Vos deux interlocuteurs se regardent, incrédules.
+"De quoi tu parles ?" répond le patron, en remontant ses manches. "Y'a que d'honnêtes travailleurs ici, tu crois qu'on joue ? Je vais t'appeler les gardes et tu vas te retrouver dans un endroit bien  moins plaisant, tu vas voir."
+À la fin de sa phrase, la porte s'ouvre et des gardes rentrent, suivi d'un homme qui a l'air important. Alors qu'il se rapproche de votre table vous le reconnaissez, il s'agit du cavalier que vous avez vu plus tôt dans la journée. Il s'adresse au patron :
+"Veuillez excusez mon irruption, brave homme, mais j'aurais besoin de m'entretenir en privé avec se saccripant. Pouvez-vous m'accordez quelques minutes, et m'indiquez un lieu propice ?"
+Le patron, qui s'est calmé d'un coup, lui répond :
+"Mais bien sûr, m'sieur Foramir, par ici, derrière cette porte."
+Foramir vous fait signe de le suivre, et vous le suivez. Une fois seul avec lui, il vous dit :
+"Je vous retrouve en bien mauvaise posture, Porteur d'épée. Cependant, je peux vous aider, si vous acceptez de nous suivre pour l'accomplissement de la prophétie."
+"De quelle prophétie vous parlez ?" demandez-vous.
+"La prophétie anonçant votre arrivée, Porteur d'épée, énoncée par le Roi-Sorcier lui-même. Elle indique d'ailleurs que le Porteur d'épée n'en aurait pas connaissance, c'est pourquoi nous devons vous guider, l'épée et vous-même, pour rencontrer le Roi-Sorcier en personne. La dernière chose qu'il nous faut pour continuer est votre accord, car la prophétie ne peut être forcée. Mais j'imagine que ce ne sera pas un problème, à moins que vous ne préfériez la prison ?"
+Que choisissez-vous donc, souhaitez-vous suivre Foramir et la prophétie du Roi-Sorcier ; ou passer en prison ?
+`],
+			],
+			[
+[`Suivre Foramir`],
+[`Aller en prison`],
+			],
+			[
+[13],
+[14],
+			],
+
+		],	// Fin C8 >10
+		[	// C8 >11 : Suivre Foramir (Ville > Prison)
+			[
+[`"
+(L'idée d'une prophétie vous plait, et vous ne souhaitez pas rester en prison. De plus, ce Foramir vous semble de confiance. Vous vous dites que votre rencontre aurait pu se passer différemment si vous ne vous étiez pas caché dans ce buisson. Vous répondez donc :
+"Je vous donne mon accord, ce sera un plaisir de vous suivre pour rencontrer ce Roi-Sorcier."
+Foramir semble ravi, et vous dit :
+"Superbe ! Allons de ce pas avertir le baron, suivez-moi."
+Vous le suivez en traversant une partie de la ville, déserte à cette heure de la nuit, et vous observez tout autours les super décors de cette cité médiévale. Vous arrivez devant un château, et les gardes vous laissent entrer. Vous traversez moultes salles jusqu'à arriver dans celle où se trouve le baron : la salle de dîner.
+Le baron se trouve en bout de table, en train de déguster un poulet roti.
+Le baron lève les yeux et souris en voyant le cavalier. Il lui indique de se rapprocher, et demande :
+"Foramir, que faites vous là, je pensais que vous étiez à la prison ? Et qui donc est cette personne ?"
+"Ni plus ni moins que le Porteur d'épée, mon seigneur." répond Foramir, en vous présentant.
+Vous jouez le jeu, et en vous inclinant légèrement vous dites :
+"Bien mes hommages, monsieur le baron."
+Le baron, qui semble encore plus surpris que vous, se retrouve bouche bée et laisse tomber son morceau de poulet :
+"Cela fait si longtemps que nous vous attendons... Que le Roi-Sorcier me pardonne, je commençais à douter de votre venu."
+Foramir continue en disant :
+"Et vous serez heureux d'apprendre que le Porteur d'épée a dores et déjà donné son consentement vis à vis de la prophétie, en acceptant que nous soyons son guide."
+Le visage du baron s'illumine, et il s'exclamme :
+"Ah, quel plaisir, quel plaisir ! Mais venez donc me rejoindre, je me sens terriblement malpoli de manger seul face à vous."
+Vous êtes ravi de la proposition, vous commenciez en effet à avoir un petit creux. Très vite, des serviteurs du château ajoutent des couverts sur la table et vous vous y installez. Foramir prend alors la parole :
+"Nous pouvons nous mettre en route dès demain, Porteur d'épée. Cela ne nous prendra que quelques jours de voile."
+"Ah, mais ne nous embêtez pas déjà avec les préparatifs alors que nous mangeons, parler de bâteau va me donner le mal de mer." dit le baron en s'exclafant.
+"Monsieur ?" vous dit un des serviteurs. "Prendrez-vous du poulet ou du poisson ?"
+`],
+			],
+			[
+[`Prendre du poulet`],
+[`Prendre du poisson`],
+			],
+			[
+[4],
+[5],
+			],
+			[	// index 3 (qu'en cas de besoin)
+["poisson"],
+[0],
+[2],
+			],
+
+		],	// Fin C8 >11
+		[	// C8 >12 : Rester en prison (Ville > Prison)
+			[
+[`"
+(Quelque chose dans ce que vous a dit Foramir ne vous met pas en confiance pour suivre cette “prophétie”, vous lui répondez donc :
+"Je préfère rester, merci, mais si vous aviez du paracétamol ce ne serait pas de refus."
+"Je suis navré de votre manque de jugement, Porteur d'épée. Cependant, comme je l'ai dit, la prophétie ne peut être forcée. Nous allons donc vous faire patienter jusqu'à ce que vous preniez la bonne décision."
+Après cela, Foramir se lève et vous raccompagne à votre cellule, avant de repartir, sans dire un mot de plus.
+Vous reprenez votre place sur la paillasse au sol, et reposez votre tête en arrière contre le mur. Regardant le plafond, vous vous dites que ce n'est pas comme ça que vous imaginiez passer votre journée.
+"Ne désespérez pas, Porteur d'épée, car la providence nous a réuni." dit une voix de l'autre côté du mur.
+"Je me nomme Galijal. Sachez que vous n'avez été amené ici par hasard, l'épée ne vous a pas mené à nous par hasard : mes compagnons et moi-même sommes les Disciples de Mikha-Ïddou, dont la mission est d'aider le porteur de l'Épée dans sa quête."
+Vous ne comprenez pas tout ce que vous dit ce Galijal, mais vous n'avez pas le temps de poser de question car il continue : 
+"Nous sommes malheureusement enfermés dans cette prison avec vous présentement, mais des alliés sont en ce moment même en train de préparer notre évasion. Le plan d'origine était plus que risqué, avec de faibles chances de réussites, mais maintenant que l'épée est à nos côté nous ne pouvons échouer."
+Vous entendez dans la pièce d'autres personnes dirent en cœur : 
+"Alüriy aj Mikha-Ïddou."
+Puis Galijal reprend :
+"Je vous en prie, Porteur d'épée, laissez moi le contrôle de votre épée, que je puisse nous sortir d'ici. L'épée a des pouvoirs que vous ne pouvez imaginer, mais vous ne savez pas encore les contrôler vous-même. Elle est cependant liée à vous, et vous ne pouvez vous en séparer que de votre plein gré, c'est pour cela que les gardes n'ont pas risquez de vous la retirer."
+Galijal se tait, vous laissant réfléchir : souhaitez-vous lui faire confiance et vous échapper ensemble ; ou préférez-vous avertir Foramir que vous avez finalement changé d'avis concernant la prophétie ?
+`],
+			],
+			[
+[`Laissez l'épée à Galijal`],
+[`Appeler Foramir`],
+			],
+			[
+[6],
+[8],
+			],
+
+		],	// Fin C8 >12
+
+	],	// Fin Chapitre 8
+	[	// Chapitre 9
+		[	// C9 >0 : Aller voir le cheval (ap papillons)
+			[
+[`"
+( Vous approchez le cheval, qui n'a pas l'air farouche. Vous le caressez, et il semble vouloir que vous montiez sur lui. Il doit voir à quel point vous êtes éreinté.
+Au moment où il sent que vous êtes bien installé, il se met à partir au galop et saute dans une profonde marre. Là, il fait tout pour vous garder sous l'eau et vous noyer.
+Utilisant l'Épée par réflèxe, vous faite une onde de choc qui non seulement repousse votre assaillant, mais également l'eau autour de vous, ce qui vous permet de reprendre votre respiration. 
+Les elfes, attirés par le bruit, viennent vous secourir, encore une fois. Cette fois, des elfes sont préposés à votre surveillance pour ne pas vous laisser vadrouiller.
+Quand vous sortez des marais, vous n'en pouvez plus, il vous faut vous reposer car vous tombez de fatigue.
+Galijal le remarque. Il annonce :
+"Nous avons tous besoin d'un peu de repos. Il nous reste encore de la route, et des épreuves à traverser. Où souhaitez-vous pouvoir dormir, porteur d'Épée ?"
+En regardant les alentours, et dans l'optique de vous éloigner du marais, vous avez le choix entre une butte rocheuse ; ou une bouillie de jeunes arbres. Les deux offrant un abris du soleil plutôt similaire.
+
+Choix du lieu de bivouac, amenant à une interaction différentes avec des gobelins des plaines (les 2 Chapitres Plaines amènent au même choix avant la Forêt de l'Oubli)
+
+)
+
+.`],
+			],
+			[
+[`Les arbres`],
+[`La butte rocheuse`],
+			],
+			[
+[0],
+[1],
+			],
+			[	// choix enregistré dans un tableau parallèle, pour plus tard
+["gobelinsElfes"],	// utile pour une prochaine interaction (et la fin), car moins d'elfes.
+[0],
+[1],
+			],
+
+		],	// Fin C9 >0
+
+		[	// C9 >1 : Continuer votre route, p2 (ap papillons)
+			[
+[`"
+(Vous n'allez pas vous faire avoir deux fois : Galijal vous a dit de vous méfier de tout ici. Bien que ce cheval ait l'air sympathique, et que le fait de pouvoir le monter pour le laisser marcher à votre place est une pensée qui pourrait vous faire changer d'avis, vous résistez.
+Finalement, au bout d'un temps que vous ne sauriez définir tant votre esprit embrumé, vous retrouvez enfin les elfes et sortez du brouillard. Ils vous attendent à la sortie du marais, devant une grande plaine.
+Vous êtes mort de fatigue, et Galijal le remarque. Il annonce :
+"Nous avons tous besoin d'un peu de repos. Il nous reste encore de la route, et des épreuves à traverser. Où souhaitez-vous pouvoir dormir, porteur d'Épée ?"
+En regardant les alentours, et dans l'optique de vous éloigner du marais, vous avez le choix entre une butte rocheuse ; ou une bouillie de jeunes arbres. Les deux offrant un abris du soleil plutôt similaire.
+`],
+			],
+			[
+[`Les arbres`],
+[`La butte rocheuse`],
+			],
+			[
+[0],
+[1],
+			],
+			[	// choix enregistré dans un tableau parallèle, pour plus tard
+["gobelinsElfes"],	// utile pour une prochaine interaction (et la fin), car moins d'elfes.
+[0],
+[1],
+			],
+
+		],	// Fin C9 >1
+		[	// C9 >2 : Aller voir le cheval (ss papillons)
+			[
+[`"
+( Vous approchez le cheval, qui n'a pas l'air farouche. Vous le caressez, et il semble vouloir que vous montiez sur lui, car il doit voir à quel point vous êtes éreinté.
+Au moment où il sent que vous êtes bien installé, il se met à partir au galop et saute dans une profonde marre. Là, il fait tout pour vous garder sous l'eau et vous noyer.
+Utilisant l'Épée en réflèxe, vous faite une onde de choc qui non seulement repousse votre assaillant, mais également l'eau autour de vous, ce qui vous permet de reprendre votre respiration. 
+Les elfes, attirés par le bruit, viennent vous secourir du kelpie. Galijal vous explique que ce lieu ne s'appelle pas le Marais des Malices pour rien. Il faut faire très attention, car tout ici peut vous vouloir du mal.
+Il voit que vous êtes erinté par la fatigue, mais il vous dit qu'il n'est pas sûr de s'arrêter trop longtemps ici, mais qu'il ne reste plus trop long de marche, donc vous repartez.
+Quand vous sortez des marais, vous n'en pouvez plus, il vous faut vous reposer car vous tombez de fatigue.
+Galijal le remarque. Il annonce :
+"Nous avons tous besoin d'un peu de repos. Il nous reste encore de la route, et des épreuves à traverser. Où souhaitez-vous pouvoir dormir, porteur d'Épée ?"
+En regardant les alentours, et dans l'optique de vous éloigner du marais, vous avez le choix entre une butte rocheuse ; ou une bouillie de jeunes arbres. Les deux offrant un abris du soleil plutôt similaire.
+
+Choix du lieu de bivouac, amenant à une interaction différentes avec des gobelins des plaines (les 2 Chapitres Plaines amènent au même choix avant la Forêt de l'Oubli)
+
+)
+.`],
+			],
+			[
+[`Les arbres`],
+[`La butte rocheuse`],
+			],
+			[
+[0],
+[1],
+			],
+			[	// choix enregistré dans un tableau parallèle, pour plus tard
+["gobelinsElfes"],	// utile pour une prochaine interaction (et la fin), car moins d'elfes.
+[0],
+[1],
+			],
+
+		],	// Fin C9 >2
+
+		[	// C9 >3 : Continuer votre route, p2 (ss papillons)
+			[
+[`"
+(Pour une raison quelconque, vous ne préférez pas aller voir ce cheval. Peut-être que malgré votre fatigue, vous sentez qu'il n'a pas l'air d'un cheval normal.
+C'est vrai que le fait de pouvoir le monter, et le laisser marcher à votre place, est une pensée qui pourrait vous faire changer d'avis, mais non, le risque n'en vaut pas la peine.
+Vous continuez à marcher, et finalement, au bout d'un temps que vous ne sauriez définir tant votre esprit est embrumé, vous retrouvez enfin les elfes et sortez du brouillard. Ils vous attendent à l'entrée d'une grande plaine.
+Vous êtes mort de fatigue, et tenez à peine debout. Galijal le remarque, et il annonce :
+"Nous avons tous besoin d'un peu de repos. Il nous reste encore de la route, et des épreuves à traverser."
+En se tournant vers vous il demande : "Où souhaitez-vous pouvoir dormir, porteur d'Épée ?"
+Vous regardez les alentours, et dans l'optique de vous éloigner du marais, vous avez le choix entre une butte rocheuse ; ou une bouillie de jeunes arbres. Les deux offrant un abris du soleil plutôt similaire.
+`],
+			],
+			[
+[`Les arbres`],
+[`La butte rocheuse`],
+			],
+			[
+[0],
+[1],
+			],
+			[	// choix enregistré dans un tableau parallèle, pour plus tard
+["gobelinsElfes"],	// utile pour une prochaine interaction (et la fin), car moins d'elfes.
+[0],
+[1],
+			],
+
+		],	// Fin C9 >3
+		[	// C9 >4 : Prendre du poulet (Hommes)
+			[
+[`
+(Peut-être est-ce le fait d'avoir entendu que vous seriez en bateau pendant plusieurs jours, à potentiellement n'avoir que du poisson à manger, qui vous donne plutôt envie de prendre du poulet, ce dont vous informez le serviteur.
+Pendant le repas, vous écoutez Foramir et le baron parler de quelques affaires quelconques. Le repas se poursuit ainsi, et alors que vous dégustez une succulente tarte aux pommes, un garde entre et se dirige vers Foramir.
+Il lui parle à l'oreille, mais vous arrivez à comprendre qu'il l'informe d'une tentative d'évasion de prisonniers qui vient d'avoir lieu, et du fait qu'ils ont dû les abattre ainsi que les personnes qui étaient venus les libérer.
+Vous n'avez plus très faim, et le baron vous invite à venir vous assoir près du feu avec Foramir et lui-même.
+"Bien, je pense que nos pouvons maintenant reprendre notre discussion sur les préparatifs du périple." dit Foramir. "L'équipage peut être prêt à partir dès demain en fin de matinée, il ne nous reste qu'à choisir le navire que nous allons prendre. Nous pouvons affreter un bateau léger et rapide, avec peu d'équipage et plutôt fragile, mais qui nous permettra d'arriver rapidement à Anck-Maär pour rencontrer le Roi-Sorcier. Sinon, en choisissant un bateau plus robuste, nous irons moins vite mais pourrons affronter plus sereinement les adversités."
+"C'est à moi que vous demandez ça ?" demande la baron. "Adressez plutôt cette question au Porteur d'épée, après tout, c'est lui qui voguera à vos côtés."
+Les deux hommes vous regardent en attendant votre réponse.
+`],
+			],
+			[
+[`Bateau léger`],
+[`Bateau robuste`],
+			],
+			[	// index 2
+[4],
+[5],
+			],
+			[	// index 3 (qu'en cas de besoin)
+["bateau"],
+[0],
+[2],
+			],
+
+
+		],	// Fin C9 >4
+		[	// C9 >5 : Prendre du poisson (Hommes)
+			[
+[`"
+(Peut-être est-ce l'air marin qui flotte en ville, ou le fait d'avoir entendu parler de bateau, toujours est-il que vous pendhez plus pour le poisson, ce dont vous informez le serviteur.
+Pendant le repas, vous écoutez Foramir et le baron parler de quelques affaires quelconques. Le repas se poursuit ainsi, et alors que vous dégustez une succulente tarte aux pommes, un garde entre et se dirige vers Foramir.
+Il lui parle à l'oreille, mais vous arrivez à comprendre qu'il parle d'une tentative d'évasion de prisonniers qui vient d'avoir lieu, et du fait qu'ils ont dû les abattre ainsi que les personnes qui étaient venus les libérer.
+Vous n'avez plus très faim, et le baron vous invite à venir vous assoir près du feu avec Foramir et lui-même.
+"Bien, je pense que nos pouvons maintenant reprendre notre discussion sur les préparatifs du périple." dit Foramir. "L'équipage peut être prêt à partir dès demain en fin de matinée, il ne nous reste qu'à choisir le navire que nous allons prendre. Nous pouvons affreter un bateau léger et rapide, avec peu d'équipage et plutôt fragile, mais qui nous permettra d'arriver rapidement à Anck-Maär pour rencontrer le Roi-Sorcier. Sinon, en choisissant un bateau plus robuste, nous irons moins vite mais pourrons affronter plus sereinement les adversités."
+"C'est à moi que vous demandez ça ?" demande la baron. "Adressez plutôt cette question au Prteur d'épée, après tout, c'est lui qui voguera à vos côtés."
+Les deux hommes vous regardent en attendant votre réponse.
+`],
+			],
+			[
+[`Bateau léger`],
+[`Bateau robuste`],
+			],
+			[	// index 2
+[4],
+[5],
+			],
+			[	// index 3 (qu'en cas de besoin)
+["bateau"],
+[0],
+[2],
+			],
+
+		],	// Fin C9 >5
+		[	// C9 >6 : Faire confiance à Galijal (Ville)
+			[
+[`"
+(Vous avez déjà refusé de suivre Foramir et le baron, et ça ne vous dit pas trop de rester moisir dans cette prison, donc vous décidez de faire confiance à Galijal, ce que vous lui annoncez.
+"Merci, Porteur d'épée. Maintenant, si vous voulez bien vous diriger jusqu'à la grille de votre cellule, vous pourrez passer l'épée de l'autre côté, et la faire glisser jusqu'à notre cellule." vous dit Galijal.
+Vous faites exactement ce qu'il vous dit, et vous entendez tous les elfes redirent à l'unisson : 
+"Alüriy aj Mikha-Ïddou."
+Vous ne savez pas trop ce qu'il se passe de l'autre côté du mur, mais vous entendez comme une discussion entre Galijal et un autre homme au fort accent. Puis, Galijal vous dit : 
+"Écartez-vous du mur."
+Sans trop comprendre ce qu'il se passe, vous reculez jusqu'à la grille, et d'un coup, une explosion retenti à l'angle entre le mur extérieur et le mur mitoyen.
+À travers le nuage de poussière vous voyez un homme sortir et venir vers vous. Enfin, un homme, c'était plutôt un elfe !
+"Enchanté de pouvoir enfin vous rencontrer." vous dit Galijal, dont vous reconnaissez la voix. "Je vous rend votre fardeau. Sortons à présent."
+Il vous redonne l'épée, et vous le regardez s'éloigner, encore sous le choc de cette rencontre. D'autres elfes s'échappent également par l'ouverture.
+Vous les rejoignez dehors, et en plus des elfes vous tombez maintenant sur des nains, qui sont à l'image que vous vous faites des nains d'heroic fantasy. Galijal vous les présente :
+"Porteur d'épée, voici d'autres Disciples de Mikha-Ïddou. Gordaz, Kruto, et leur chef : Lagorad."
+Le nain nommé Lagorad prend la parole, avec un très fort lui aussi comme vous l'imaginiez :
+"C'est un honneur de vous rencontrer, Porteur d'épée, mais il ne faut pas traîner ici, des gardes ne vont pas tarder à arriver."
+Galijal acquiesce :
+"Oui, il est plus sûr de nous séparer pour quitter la ville, et nous avons chacun nos passages de prédilection, mais qu'en est-il du Porteur d'épée ?"
+"Demandons lui son avis." répond Lagorad.
+Préférez-vous donc vous échapper avec les elfes ; ou avec les nains ?
+`],
+			],
+			[
+[`S'échapper avec les elfes`],
+[`S'échapper avec les nains`],
+			],
+			[
+[2],
+[3],
+			],
+
+		],	// Fin C9 >6
+		[	// C9 >7 : Laissez l'épée à Galijal (Elfes A)
+			[
+[`
+(Vous ne souhaitez pas refaire la même erreur qui vous amené ici, et répondez à Galijal que cette fois vous acceptez.
+"Merci, Porteur d'épée. Maintenant, si vous voulez bien vous diriger jusqu'à la grille de votre cellule, vous pourrez passer l'épée de l'autre côté, et la faire glisser jusqu'à notre cellule." vous dit Galijal.
+Vous faites exactement ce qu'il vous dit, et vous entendez tous les elfes dirent à l'unisson : 
+"Alüriy aj Mikha-Ïddou."
+Vous ne savez pas trop ce qu'il se passe de l'autre côté du mur, mais vous entendez comme une discussion entre Galijal et un autre homme au fort accent. Puis, Galijal vous dit : 
+"Écartez-vous du mur."
+Sans trop comprendre ce qu'il se passe, vous reculez jusqu'à la grille, et d'un coup, une explosion retenti à l'angle entre le mur extérieur et le mur mitoyen.
+À travers le nuage de poussière vous voyez Galijal s'approcher de vous et vous tendre l'épée :
+"Je vous rend votre fardeau. Sortons à présent."
+Après avoir fixé votre épée à la ceinture de Foramir, vous le rejoignez dehors, et en plus des elfes vous tombez sur des nains, qui sont à l'image que vous vous faites des nains d'heroic fantasy. Galijal vous les présente :
+"Porteur d'épée, voici d'autres Disciples de Mikha-Ïddou. Gordaz, Kruto, et leur chef : Lagorad."
+Le nain nommé Lagorad prend la parole, avec un très fort accent lui aussi comme vous l'imaginiez :
+"C'est un honneur de vous rencontrer, Porteur d'épée, mais il ne faut pas traîner ici, des gardes ne vont pas tarder à arriver."
+Galijal acquiesce :
+"Oui, il est plus sûr de nous séparer pour quitter la ville, et nous avons chacun nos passages de prédilection, mais qu'en est-il du Porteur d'épée ?"
+"Demandons lui son avis." répond Lagorad.
+Préférez-vous donc vous échapper avec les elfes ; ou avec les nains ?
+`],
+			],
+			[
+[`S'échapper avec les elfes`],
+[`S'échapper avec les nains`],
+			],
+			[
+[2],
+[3],
+			],
+
+		],	// Fin C9 >7
+		[	// C9 >8 : Appeler Foramir (Hommes)
+			[
+[`
+(Le risque de partir avec Galijal vous paraît trop grand, et finalement rester avec les personnes qui ont l'air d'être en charge dans le coin vous semble une meilleure idée. Vous vous levez et criez :
+"Garde ! Pouvez rattraper Foramir, et lui dire que j'ai changé d'avis ?"
+"Que faites vous, Porteur d'épée ?" vous demande Galijal.
+"Désolé Galijal, mais je préfère tenter ma chance avec les autorités du coin. En plus, leur histoire de prophétie me parait finalement pas mal."
+"En le suivant, vous signez notre perte à tous, et la votre aussi."
+Vous n'avez pas le temps de demander plus de précision à Galijal, car Foramir entre dans la pièce en vous demandant :
+"Porteur d'épée, est-ce bien vrai ? Vous acceptez que nous vous guidions au Roi-Sorcier ?"
+"Tout à fait, “je le veux”, comme on dit."
+Foramir semble ravi, et vous dit :
+"Superbe ! Allons de ce pas avertir le baron, suivez-moi."
+On vous libère de la cellule, et vous suivez Foramir à travers une partie de la ville, déserte à cette heure de la nuit. Vous arrivez au château, puis traversez moultes salles jusqu'à arriver dans celle où se trouve le baron. Celui-ci est assis devant la cheminée, sirotant une boisson que vous ne sauriez identifier.
+"Mon seigneur, j'apporte de superbes nouvelles." dit Foramir, ce qui attira le regard du baron. "Le Porteur d'épée vient de nous donner son consentement vis à vis de la prophétie, en acceptant que nous soyons son guide."
+Le visage du baron s'illumine, et il s'exclamme :
+"Ah, quel plaisir, quel plaisir ! Mais venez donc me rejoindre, et goûtez moi cet excellent spiritueux à la pomme, pour les vrais hommes."
+Vous vous installez à côté du baron, goûez le breuvage, et effectivement, c'est pour les vrais hommes.
+"Bien, je pense que nos pouvons maintenant parler des préparatifs du périple." dit Foramir. "L'équipage peut être prêt à partir dès demain en fin de matinée, il ne nous reste qu'à choisir le navire que nous allons prendre. Nous pouvons affreter un bateau léger et rapide, avec peu d'équipage et plutôt fragile, mais qui nous permettra d'arriver rapidement à Anck-Maär pour rencontrer le Roi-Sorcier. Sinon, en choisissant un bateau plus robuste, nous irons moins vite mais pourrons affronter plus sereinement les adversités."
+"C'est à moi que vous demandez ça ?" demande la baron. "Adressez plutôt cette question au Porteur d'épée, après tout, c'est lui qui voguera à vos côtés."
+Les deux hommes vous regardent en attendant votre réponse.
+`],
+			],
+			[
+[`Bateau léger`],
+[`Bateau robuste`],
+			],
+			[	// index 2
+[4],
+[5],
+			],
+			[	// index 3 (qu'en cas de besoin)
+["bateau"],
+[0],
+[2],
+			],
+
+		],	// Fin C9 >8
+		[	// C9 > 9 : Accepter l'offre (Nains)
+			[
+[`
+(Après un hochement de tête mutuel, vous détachez votre épée de la ceinture, pendant que les nains vous servent une bière, directement tiré d'un tonnelet de voyage, porté en sac à dos par l'un des nains.
+Vous échangez la choppe et laissez l'épée, puis buvez une gorgée tout en gardant un œil sur le nain. Celui-ci a l'air émerveillé, tenant l'épée comme une relique, et de votre côté vous êtes également étonnament surpris de la qualité de la bière.
+"Mûriz kar Mikha-Ïddou." dit le nain, et les deux autres le répétent également à l'unisson. Il se tourne ensuite vers vous, alors en pleine deuxième gorgée.
+"C'est la providence qui t'amène, Porteur d'épée. Grâce à toi, le plan est infaillible. Allez cul-sec, et en avant !"
+Les nains vident alors leur choppe, reprennent leurs équipements puis, toujours en possession de l'épée, se mettent en route.
+Vous faites de votre mieux pour faire de même, sans vous rendre malade, et partez à leur poursuite.
+Quand vous lez rattrapez enfin, les nains sont arrêtés derrière un bâtiment. Ils ont grimpés les uns sur les autres. Le porte parole parle à travers une ouverture avec des barreaux, puis redescend.
+"Écarte-toi, Porteur d'épée." vous dit-il, avant de commencer à chuchoter des choses à l'épée, pendant que les deux autres nains vous prennent avec eux pour s'éloigner. Vous le regardez alors appuyer l'épée contre le mur, le bras tendu et le visage crispé tourné à l'opposé, puis une déflagration semble sortir de l'épée et exploser le mur.
+Au milieu du nuage de poussière, vous voyez le nain tomber à vos pieds après un vol plané, et des elfes sortir du trou fait dans le mur. L'un d'eux se rapproche et aide le nain à se relever. Lagorad fait les présentation :
+"Porteur d'épée, voici d'autres Disciples de Mikha-Ïddou, et Galijal qui est le plus ancien d'entre nous."
+Celui-ci baisse légèrement la tête vers vous, ce que vous imaginez être une salutation, puis dit :
+"Il est plus sûr de nous séparer pour quitter la ville, et nous avons chacun nos passages de prédilection, mais qu'en est-il du Porteur d'épée ?"
+"Demandons lui son avis." répond Lagorad.
+Préférez-vous donc vous échapper avec les elfes ; ou avec les nains ?
+`],
+			],
+			[
+[`S'échapper avec les elfes`],
+[`S'échapper avec les nains`],
+			],
+			[
+[2],
+[3],
+			],
+
+		],	// Fin C9 > 9
+		[	// C9 >10 : Refuser l'offre (Hommes)
+			[
+[`
+(Laissez votre épée à ces nains, dont vous ne savez rien, en échange d'une bière sûrement dégueulasse, ça ne vous dit vraiment pas.
+Vous leur répondez donc par la négative, avant de tourner les talons et de les laisser planter là, avant de rejoindre l'avenue principale.
+Vous déambulez pendant longtemps dans les rues de la cité, si bien que vous vous sentez perdu, et fatigué. Heureusement, vous voyez Foramir au loin, visible grâce à sa compagnie de gardes en armures. Vous accélérez le pas pour le rejoindre, et celui-ci à l'air ravi de vous revoir et vous dit :
+"Je pense que vous êtes enfin prêt à rencontrer le baron, venez."
+Vous le suivez jusqu'au château, puis à travers moultes salles jusqu'à arriver dans celle où se trouve le baron. Celui-ci est assis devant la cheminée, sirotant une boisson que vous ne sauriez identifier.
+"Mon seigneur, permettez-moi de vous présenter une personne de haute importance." dit Foramir, ce qui attira le regard du baron. "Voici ni plus ni moins que le Porteur d'épée, mon seigneur." répond Foramir, en vous présentant.
+Vous êtes étonné de la présentation, mais vous préférez jouer le jeu, en vous inclinant légèrement vous dites :
+"Bien mes hommages, monsieur le baron."
+Le baron, qui semble encore plus surpris que vous, se retrouve bouche bée, stoppant son verre à mi-course :
+"Cela fait si longtemps que nous vous attendons... Que le Roi-Sorcier me pardonne, je commençais à douter de votre venu."
+Foramir se tourne vers vous et dit :
+"Maintenant que vous êtes ici, la prophétie peut suivre son cours et nous vous guiderons. La dernière chose qu'il nous faut pour continuer est votre accord, car la prophétie ne peut être forcée."
+"Excusez-moi mais, de quelle prophétie vous parlez ?" demandez-vous.
+"La prophétie anonçant votre arrivée, Porteur d'épée, énoncée par le Roi-Sorcier lui-même. Elle indique d'ailleurs que le Porteur d'épée n'en aurait pas connaissance, c'est pourquoi nous devons vous guider, l'épée et vous-même, pour rencontrer le Roi-Sorcier en personne."
+Vous vous sentez un peu submergé par toutes ces informations, mais ne sachant pas trop quoi faire d'autres, vous acceptez la proposition. 
+À cette nouvelle, le visage du baron s'illumine, et il s'exclamme :
+"Ah, quel plaisir, quel plaisir ! Mais venez donc me rejoindre, et goûtez moi cet excellent spiritueux à la pomme, pour les vrais hommes."
+Vous vous installez à côté du baron, goûtez le breuvage, et effectivement, c'est pour les vrais hommes.
+"Bien, je pense que nous pouvons maintenant parler des préparatifs du périple." dit Foramir. "L'équipage peut être prêt à partir dès demain en fin de matinée, il ne nous reste qu'à choisir le navire que nous allons prendre. Nous pouvons choisir d'affreter un bateau léger et rapide, avec peu d'équipage et plutôt fragile, mais qui nous permettra d'arriver rapidement à Anck-Maär pour rencontrer le Roi-Sorcier. Sinon, en choisissant un bateau plus robuste, nous irons moins vite mais pourrons affronter plus sereinement les adversités."
+"C'est à moi que vous demandez de choisir ?" demande la baron. "Adressez plutôt cette question au Porteur d'épée, après tout, c'est lui qui voguera à vos côtés."
+Les deux hommes se trournent vers vous, et attendent votre réponse.
+`],
+			],
+			[
+[`Bateau léger`],
+[`Bateau robuste`],
+			],
+			[	// index 2
+[4],
+[5],
+			],
+			[	// index 3 (qu'en cas de besoin)
+["bateau"],
+[0],
+[2],
+			],
+
+		],	// Fin C9 >10
+		[	// C9 >11 : Du vin (Nains)
+			[
+[`
+("Je ne suis pas contre un peu de vin." répondez-vous à Lagorad, qui grimace.
+"Après tout, je vous ai laissé le choix."dit-il en vous servant depuis la gourde en peau, après avoir servi trois choppes de bière.
+Au moment de trinquer les nains disent : 
+"Mûriz kar Mikha-Ïddou !" 
+Vous “dégustez” ce vin, qui pique un peu la gorge, et Lagorad vous dit :
+"Porteur d'épée, il nous reste une dernière chose avant de pouvoir aller délivrer nos alliés, il me faudrait emprunter votre épée." 
+Vous réfléchissez un peu, mais vous trouvez les nains dignent de confiance, donc vous acceptez et donnez l'épée à Lagorad.
+Celui-ci a l'air émerveillé, tenant l'épée comme une relique,
+"Merci, c'est un tel honneur." dit Lagorad, avec émotion. Puis, regagnant un ton énergique, poursuit : "Maintenant, allons-y compagnons, nous ne pouvons faillir. Allez cul-sec, et en avant !"
+Les nains vident alors leur choppe, Gordaz prend le tonneau de bière en sac à dos puis, toujours en possession de l'épée, se mettent en route en courant.
+Vous faites de votre mieux pour faire de même, sans vous rendre malade, et partez à leur poursuite.
+Quand vous les rattrapez enfin, les nains sont arrêtés derrière un bâtiment. Ils ont grimpés les uns sur les autres. Le porte parole parle à travers une ouverture avec des barreaux, puis redescend.
+"Écarte-toi, Porteur d'épée." vous dit-il, avant de commencer à chuchoter des choses à l'épée, pendant que les deux autres nains vous prennent avec eux pour s'éloigner. Vous le regardez alors appuyer l'épée contre le mur, le bras tendu et le visage crispé tourné à l'opposé, puis une déflagration semble sortir de l'épée et exploser le mur.
+Au milieu du nuage de poussière, vous voyez le nain tomber à vos pieds après un vol plané, et des elfes sortir du trou fait dans le mur. L'un d'eux se rapproche et aide le nain à se relever.
+"Il est plus sûr de nous séparer pour quitter la ville, et nous avons chacun nos passages de prédilection, mais qu'en est-il du Porteur d'épée ?" demande l'elfe au nain en le tirant.
+"Demandons lui son avis." répond-il.
+Préférez-vous donc vous échapper avec les elfes ; ou avec les nains ?
+`],
+			],
+			[
+[`S'échapper avec les elfes`],
+[`S'échapper avec les nains`],
+			],
+			[
+[2],
+[3],
+			],
+
+		],	// Fin C9 >11
+		[	// C9 >12 : De la bière (Nains)
+			[
+[`
+("Sert moi donc une bonne bière !" dites-vous à Lagorad, qui en paraît ravi. 
+Il sert les quatre choppes de bière du “Cul-Sec”, et au moment de trinquer les nains disent : 
+"Mûriz kar Mikha-Ïddou !" 
+Vous dégustez cette petite bière artisanale vraiment très bonne, et Lagorad vous dit :
+"Porteur d'épée, il nous reste une dernière chose avant de pouvoir aller délivrer nos alliés, il me faudrait emprunter votre épée." 
+Vous n'avez pas à réfléchir longtemps, les nains se sont révélés d'excelents compagnons, et vous ont servi une non moins excelente bière, donc vous acceptez et donnez l'épée à Lagorad.
+Celui-ci a l'air émerveillé, tenant l'épée comme une relique,
+"Merci, c'est un tel honneur." dit Lagorad, avec émotion. Puis, regagnant un ton énergique, poursuit : "Maintenant, allons-y compagnons, nous ne pouvons faillir. Allez cul-sec, et en avant !"
+Les nains vident alors leur choppe, Gordaz prend le tonneau de bière en sac à dos puis, toujours en possession de l'épée, se mettent en route en courant.
+Vous faites de votre mieux pour faire de même, sans vous rendre malade, et partez à leur poursuite.
+Quand vous les rattrapez enfin, les nains sont arrêtés derrière un bâtiment. Ils ont grimpés les uns sur les autres. Le porte parole parle à travers une ouverture avec des barreaux, puis redescend.
+"Écarte-toi, Porteur d'épée." vous dit-il, avant de commencer à chuchoter des choses à l'épée, pendant que les deux autres nains vous prennent avec eux pour s'éloigner. Vous le regardez alors appuyer l'épée contre le mur, le bras tendu et le visage crispé tourné à l'opposé, puis une déflagration semble sortir de l'épée et exploser le mur.
+Au milieu du nuage de poussière, vous voyez le nain tomber à vos pieds après un vol plané, et des elfes sortir du trou fait dans le mur. L'un d'eux se rapproche et aide le nain à se relever.
+"Il est plus sûr de nous séparer pour quitter la ville, et nous avons chacun nos passages de prédilection, mais qu'en est-il du Porteur d'épée ?" demande l'elfe au nain en le tirant.
+"Demandons lui son avis." répond-il.
+Préférez-vous donc vous échapper avec les elfes ; ou avec les nains ?
+`],
+			],
+			[
+[`S'échapper avec les elfes`],
+[`S'échapper avec les nains`],
+			],
+			[
+[2],
+[3],
+			],
+
+		],	// Fin C9 >12
+		[	// C9 >13 : Suivre Foramir (Hommes)
+			[
+[`"
+(Vous ne considérez pas que vous ayez vraiment le choix.. vous informez donc Foramir que vous donnez votre accord pour la prophétie.
+Foramir semble ravi, et vous dit :
+"Superbe ! Allons de ce pas avertir le baron, suivez-moi."
+Vous suivez Foramir, qui sur le chemin vers la sortie s'arrête pour donner une pièce argentée au patron :
+"Tenez mon brave, pour le dérangement." et avant même d'attendre une réponse, il reprend sa marche.
+Vous traversez une partie de la ville, déserte à cette heure de la nuit, et vous arrivez au château. Puis vous traversez moultes salles jusqu'à arriver dans celle où se trouve le baron. Celui-ci est assis devant la cheminée, sirotant une boisson que vous ne sauriez identifier.
+"Mon seigneur, j'apporte de superbes nouvelles." dit Foramir, ce qui attira le regard du baron. "Le Porteur d'épée vient de nous donner son consentement vis à vis de la prophétie, en acceptant que nous soyons son guide."
+Le visage du baron s'illumine, et il s'exclamme :
+"Ah, quel plaisir, quel plaisir ! Mais venez donc me rejoindre, et goûtez moi cet excellent spiritueux à la pomme, pour les vrais hommes."
+Vous vous installez à côté du baron, goûtez le breuvage, et effectivement, c'est pour les vrais hommes.
+"Bien, je pense que nous pouvons maintenant parler des préparatifs du périple." dit Foramir. "L'équipage peut être prêt à partir dès demain en fin de matinée, il ne nous reste qu'à choisir le navire que nous allons prendre. Nous pouvons choisir d'affreter un bateau léger et rapide, avec peu d'équipage et plutôt fragile, mais qui nous permettra d'arriver rapidement à Anck-Maär pour rencontrer le Roi-Sorcier. Sinon, en choisissant un bateau plus robuste, nous irons moins vite mais pourrons affronter plus sereinement les adversités."
+"C'est à moi que vous demandez de choisir ?" demande la baron. "Adressez plutôt cette question au Porteur d'épée, après tout, c'est lui qui voguera à vos côtés."
+Les deux hommes se trournent vers vous, et attendent votre réponse.
+`],
+			],
+			[
+[`Bateau léger`],
+[`Bateau robuste`],
+			],
+			[	// index 2
+[4],
+[5],
+			],
+			[	// index 3 (qu'en cas de besoin)
+["bateau"],
+[0],
+[2],
+			],
+
+		],	// Fin C9 >13
+		[	// C9 >14 : Aller en prison (Ville)
+			[
+[`"
+Cette histoire de prophétie ne vous va pas du tout, donc vous défiez Foramir de vous mettre en prison, ce qu'il accepte sans sourciller. Il appelle les gardes, ceux-ci arrivent et vous mettent la main sur l'épaule pour vous guider hors de la pièce, et de la taverne. Ils vous amènent ainsi jusqu'en prison, tandis que vous êtes toujours en état de choc tout du long.
+Vous sortez de votre torpeur quand le garde vous enferme dans la cellule. Foramir, qui vous a accompagné sans dire un mot, se met à parler :
+"Je suis navré de votre choix, Porteur d'épée. Je suis cependant persuadé qu'après une bonne nuit de sommeil, vous aurez enfin pris la bonne décision."
+Sur ces paroles, Foramir vous souris avant de quitter la pièce.
+Vous vous asseyez sur une paillase au sol, et reposez votre tête en arrière contre le mur. Regardant le plafond, vous vous dites que ce n'est pas comme ça que vous imaginiez passer votre journée.
+"Ne désespérez pas, Porteur d'épée, car la providence nous a réuni." dit une voix de l'autre côté du mur.
+"Je me nomme Galijal. Sachez que vous n'avez été amené ici par hasard, l'épée ne vous a pas mené à nous par hasard : mes compagnons et moi-même sommes les Disciples de Mikha-Ïddou, dont la mission est d'aider le porteur de l'Épée dans sa quête."
+Vous ne comprenez pas tout ce que vous dit ce Galijal, mais vous n'avez pas le temps de poser de question car il continue : 
+"Nous sommes malheureusement enfermés dans cette prison avec vous présentement, mais des alliés sont en ce moment même en train de préparer notre évasion. Le plan d'origine était plus que risqué, avec de faibles chances de réussites, mais maintenant que l'épée est à nos côtés nous ne pouvons échouer."
+Vous entendez dans la pièce d'autres personnes dirent en cœur : 
+"Alüriy aj Mikha-Ïddou."
+Puis Galijal reprend :
+"Je vous en prie, Porteur d'épée, laissez moi le contrôle de votre épée, que je puisse nous sortir d'ici. L'épée a des pouvoirs que vous ne pouvez imaginer, mais vous ne savez pas encore les contrôler vous-même. Elle est cependant liée à vous, et vous ne pouvez vous en séparer que de votre plein gré, c'est pour cela que les gardes n'ont pas risquez de vous la retirer."
+Vous ne voulez pas moisir en prison, donc si ce Galijal peut vous aider à en sortir, vous êtes prêt à lui préter votre épée, ce que vous lui répondez.
+"Merci, Porteur d'épée. Maintenant, si vous voulez bien vous diriger jusqu'à la grille de votre cellule, vous pourrez passer l'épée de l'autre côté, et la faire glisser jusqu'à notre cellule." vous dit Galijal.
+Vous faites exactement ce qu'il vous dit, et vous entendez tous les elfes redirent à l'unisson : 
+"Alüriy aj Mikha-Ïddou."
+Vous ne savez pas trop ce qu'il se passe de l'autre côté du mur, mais vous entendez comme une discussion entre Galijal et un autre homme au fort accent. Puis, Galijal vous dit : 
+"Écartez-vous du mur."
+Sans trop comprendre ce qu'il se passe, vous reculez jusqu'à la grille, et d'un coup, une explosion retenti à l'angle entre le mur extérieur et le mur mitoyen.
+À travers le nuage de poussière vous voyez un homme sortir et venir vers vous. Enfin, un homme, c'était plutôt un elfe !
+"Enchanté de pouvoir enfin vous rencontrer." vous dit Galijal, dont vous reconnaissez la voix. "Je vous rend votre fardeau. Sortons à présent."
+Il vous redonne l'épée, et vous le regardez s'éloigner, encore sous le choc de cette rencontre. D'autres elfes s'échappent également par l'ouverture.
+Vous les rejoignez dehors, et en plus des elfes vous tombez maintenant sur des nains, qui sont à l'image que vous vous faites des nains d'heroic fantasy. Galijal vous les présente :
+"Porteur d'épée, voici d'autres Disciples de Mikha-Ïddou. Gordaz, Kruto, et leur chef : Lagorad."
+Le nain nommé Lagorad prend la parole, avec un très fort lui aussi comme vous l'imaginiez :
+"C'est un honneur de vous rencontrer, Porteur d'épée, mais il ne faut pas traîner ici, des gardes ne vont pas tarder à arriver."
+Galijal acquiesce :
+"Oui, il est plus sûr de nous séparer pour quitter la ville, et nous avons chacun nos passages de prédilection, mais qu'en est-il du Porteur d'épée ?"
+"Demandons lui son avis." répond Lagorad.
+Préférez-vous donc vous échapper avec les elfes ; ou avec les nains ?
+`],
+			],
+			[
+[`S'échapper avec les elfes`],
+[`S'échapper avec les nains`],
+			],
+			[
+[2],
+[3],
+			],
+
+		],	// Fin C9 >14
+
+	],	// Fin Chapitre 9
+	[	// Chapitre 10
+		[	// C10 >0 : Les arbres
+			[
+[`"
+(Les arbres //
+
+`],
+			],
+			[
+[`test, vers Elfes`],
+[`test, vers Nains`],
+			],
+			[
+[0, "papillons", "cheval"],
+[1, "papillons", "cheval"],
+			],
+
+		],	// Fin C10 >0
+		[	// C10 >1 : La butte rocheuse
+			[
+[`"
+(Que ce soit parce que vous craignez que le vent se lève, ou pour tout autre raison, la butte rocheuse vous inspire plus. Vous vous y installez, dans un duvet que vous prête Galijal. Vous voyez certains elfes se préparer pour une sieste également, pendant que d'autres se mettent en position pour surveiller le périmètre.
+Vous vous allongez, et vous vous endormez avant même de fermer les yeux.
+Vous êtes soudain réveillé en sursaut par des cris. L'adrénaline vous réveille très vite, bien que vous vous sentiez encore fatigué. Vous êtes dans la pénombre, mais vous entendez des combats tout proche de vous : du métal qui s'entrechoque, de la chair taillée, des sons guturaux, et des cris inhumains.
+Vous vous faites tout petit, recroquevillé contre la paroi, et après de longues minutes, le camp est de nouveau silencieux. Vous entendez enfin Galijal parler : 
+"Nous avons encore subi de lourdes pertes, mais ni ces infames gobelins ni aucun autre péril ne réussiront à faire chavirer nos convictions. Nos frères ont perdu leur vies pour notre mission sacré, et que cette bataille soit un nouveau rappel que rien n'importe plus que de guider le Porteur d'Épée, pour qu'il nous sauve en retour."
+"Alüriy aj Mikha-Ïddou." répondirent les elfes à l'unisson.
+Vous entendez des pas se rapprocher de vous, et Galijal vous dire :
+"Porteur d'Épée, êtes-vous assez reposé ? Êtes-vous prêt à reprendre la route ?"
+Vous vous sentez toujours assez fatigué, et vous ne seriez pas contre quelques heures de sommeil en plus, d'autant que marcher dans cette nuit noire ne vous inspire pas trop. Puis vous repensez à cette attaque de gobelins, dont les cris vous hanteront toutes votre vie, et vous ne savez plus si vous avez vraiment envie de dormir ici.
+Galijal attend votre réponse : décidez-vous de partir de suite ; ou préférez-vous dormir un peu plus ?
+`],
+			],
+			[
+[`Partir`],
+[`Dormir`],
 			],
 			[
 [0],
 [1],
 			],
 
-		],	// Fin C8 >1
-		[	// C8 >2 :  Elfes>Prison 1
+		],	// Fin C10 >1
+		[	// C10 >2 : S'échapper avec les elfes (Elfe)
 			[
 [`"
 (
@@ -449,15 +1553,66 @@ souhaitez vous vous approcher, ou le laisser tranquille et continer votre chemin
 [` ?`],
 			],
 			[
-[0],
-[1],
+[0, "papillons", "cheval"],
+[1, "papillons", "cheval"],
 			],
 
-		],	// Fin C8 >2
-		[	// C8 >3 :  Elfes>Prison 1
+		],	// Fin C10 >2
+		[	// C10 >3 : S'échapper avec les nains (Nains)
 			[
 [`"
-(identique à C8 >3)
+(
+`],
+			],
+			[
+[` ?`],
+[` ?`],
+			],
+			[
+[0, "papillons", "cheval"],
+[1, "papillons", "cheval"],
+			],
+
+		],	// Fin C10 >3
+		[	// C10 >4 : Bateau léger (Mer)
+			[
+[`"
+(
+`],
+			],
+			[
+[` ?`],
+[` ?`],
+			],
+			[
+[0, "papillons", "cheval"],
+[1, "papillons", "cheval"],
+			],
+
+		],	// Fin C10 >4
+		[	// C10 >5 : Bateau robuste (Mer)
+			[
+[`"
+(
+`],
+			],
+			[
+[` ?`],
+[` ?`],
+			],
+			[
+[0, "papillons", "cheval"],
+[1, "papillons", "cheval"],
+			],
+
+		],	// Fin C10 >5
+
+	],	// Fin Chapitre 10
+	[	// Chapitre 11/ test ressources multiples
+		[	// C? >0 : ?
+			[
+[`"
+(résultat test : elfes
 `],
 			],
 			[
@@ -469,11 +1624,11 @@ souhaitez vous vous approcher, ou le laisser tranquille et continer votre chemin
 [1],
 			],
 
-		],	// Fin C8 >3
-		[	// C8 >4 : test Papillon + Famille
+		],	// Fin C? >0
+		[	// C? >1 : ?
 			[
 [`"
-test Papillon + Famille
+(résultat test : nain
 `],
 			],
 			[
@@ -485,11 +1640,11 @@ test Papillon + Famille
 [1],
 			],
 
-		],	// Fin C8 >4
-		[	// C8 >5 : test Continuer votre route + Famille
+		],	// Fin C? >1
+		[	// C? >2 : ?
 			[
 [`"
-test Continuer votre route + Famille
+(résultat test : elfes + papillons
 `],
 			],
 			[
@@ -501,26 +1656,12 @@ test Continuer votre route + Famille
 [1],
 			],
 
-		],	// Fin C8 >5
-
-	],	// Fin Chapitre 8
-	[	// Chapitre 9
-		[	// C9 >0 :   Aller voir le cheval
+		],	// Fin C? >2
+		[	// C? >3 : ?
 			[
 [`"
-( Vous approchez le cheval, qui n'a pas l'air farouche. Vous le caressez, et il semble vouloir que vous montiez sur lui, car il doit voir à quel point vous êtes éreinté.
-Au moment où il sent que vous êtes bien installé, il se met à partir au galop et saute dans une profonde marre. Là, il fait tout pour vous garder sous l'eau et vous noyer.
-Utilisant l'Épée en réflèxe, vous faite une onde de choc qui non seulement repousse votre assaillant, mais également l'eau autour de vous, ce qui vous permet de reprendre votre respiration. 
-Les elfes, attirés par le bruit, viennent vous secourir. Galijal vous explique que ce lieu ne s'appelle pas le Marais des Malices pour rien. Il faut faire très attention, car tout ici peut vous vouloir du mal.
-Il voit que vous êtes erinté par la fatigue, mais il vous dit qu'il n'est pas sûr de s'arrêter trop longtemps ici, mais qu'il ne reste plus trop long de marche, donc vous repartez.
-
-(Variante> Aller voir les Papillons : Les elfes, attirés par le bruit, viennent vous secourir, encore une fois. Cette fois, des elfes sont préposés à votre surveillance pour ne pas vous laisser vadrouiller)
-Sortie des marais au petit matin. Vous n'en pouvez plus, il vous faut vous reposer car vous tombez de fatigue.
-Choix du lieu de bivouac, amenant à une interaction différentes avec des gobelins des plaines (les 2 Chapitres Plaines amènent au même choix avant la Forêt de l'Oubli)
-
-)
-
-.`],
+(résultat test : nain + papillons
+`],
 			],
 			[
 [` ?`],
@@ -531,9 +1672,73 @@ Choix du lieu de bivouac, amenant à une interaction différentes avec des gobel
 [1],
 			],
 
-		],	// Fin C9 >0
+		],	// Fin C? >3
+		[	// C? >4 : ?
+			[
+[`"
+(résultat test : elfes + cheval
+`],
+			],
+			[
+[` ?`],
+[` ?`],
+			],
+			[
+[0],
+[1],
+			],
 
-	],	// Fin Chapitre 9
+		],	// Fin C? >4
+		[	// C? >5 : ?
+			[
+[`"
+(résultat test : nain + cheval
+`],
+			],
+			[
+[` ?`],
+[` ?`],
+			],
+			[
+[0],
+[1],
+			],
+
+		],	// Fin C? >5
+		[	// C? >6 : ?
+			[
+[`"
+(résultat test : elfes + papillons + cheval
+`],
+			],
+			[
+[` ?`],
+[` ?`],
+			],
+			[
+[0],
+[1],
+			],
+
+		],	// Fin C? >6
+		[	// C? >7 : ?
+			[
+[`"
+(résultat test : nain + papillons + cheval
+`],
+			],
+			[
+[` ?`],
+[` ?`],
+			],
+			[
+[0],
+[1],
+			],
+
+		],	// Fin C? >7
+
+	],	// Fin Chapitre ?
 ]	// Fin  textU4
 
 
