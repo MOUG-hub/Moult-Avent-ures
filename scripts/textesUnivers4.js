@@ -353,7 +353,7 @@ Pour savoir où vous êtes, il va falloir investiguer un peu, et vous avez deux 
 [`"Comme promis, je vous l'ai rendue après nous avoir menés hors de danger, car ce n'est pas à moi qu'incombe la quête de transporter ce fardeau." dit Galijal, et vous lui demandez alors :`],
 [`"Et où est-ce que je dois la transporter ?"`],
 [`"Au seul endroit qui compte." vous répond-il, en mettant fin à la discussion.`],
-[`La journée passe dans le silence, et vous marchez inlassablement. `],
+[`La journée passe dans le silence, et vous marchez inlassablement.`],
 [`Le crépuscule tombe, alors que chacun de vos pas devient plus difficile que le précédent. Les elfes ont pris de l'avance devant vous et ne semblent pas faiblir, donc vous puisez au plus profond de vous et essayez de ne pas trop vous laisser distancer.`],
 [`Les yeux fixés sur le sol, vous avancez de plus en plus lentement, et soudain une lumière bleu vous passe sous les yeux. Vous relevez la tête pour essayer de voir où elle a pu aller, et dans l'obscurité vous vous rendez compte que vous ne voyez plus vos compagnons. Un peu plus loin sur le chemin, une intersection partant à gauche mène à une sorte d'essaim de papillons aux ailes illuminées, colorées de teintes allant du bleu au violet.`],
 [`Vous vous demandez si vous pouvez aller les voir de plus près ; ou si vous devriez plutôt continuer votre route tout droit.`],
@@ -758,6 +758,7 @@ Vous êtes ravi d'entendre ça, vous commenciez en efet à avoir un petit creux.
 		],	// Fin C8 >4
 		[	// C8 >5 : Suivre la prophétie (déjà Dîner)
 			[
+[`
 (L'idée d'une prophétie vous plait, et partir en voyage aussi, vous répondez donc :
 "Je vous donne mon accord, ce sera un plaisir de vous suivre pour rencontrer ce Roi-Sorcier."
 Le visage du baron s'illumine, et il s'exclamme :
