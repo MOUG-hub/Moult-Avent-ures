@@ -1456,18 +1456,23 @@ Il lève la tête et sourit en voyant le cavalier, puis lui fait signe de se rap
 	[	// Chapitre 10
 		[	// C10 >0 : Les arbres
 			[
-[`"
-(Les arbres //
-
-`],
+[`Que ce soit parce que vous pensez avoir du mal à dormir avec le soleil, ou pour toute autre raison, les arbres vous inspirent plus. Vous vous y installez, enroulé dans une cape que vous prête Galijal et que vous utilisez comme un duvet. Vous voyez certains elfes se préparer pour une sieste également, pendant que d'autres se mettent en position pour surveiller le périmètre.`],
+[`Vous vous allongez, et vous vous endormez avant même de fermer les yeux.`],
+[`Vous sentez que quelqu'un vous secoue légèrement, et vous vous réveillez en sursaut. Vous avez habituellement le sommeil lourd, mais dernièrement vous êtes un peu plus stressé apparemment. Vous ne voyez rien dans la pénombre, mais vous entendez Galijal vous murmurer tout bas :`],
+[`"Pardonnez-moi, Porteur d'Épée. Je préfère vous réveiller au cas où la situation dégénérerait. Les gueteurs viennent de nous informer que des gobelins sont sortis de la colline, et se sont dirigés vers les marais. Ils ne semblent pas nous avoir repérés, mais nous devons rester discrets et sur le qui-vive."`],
+[`Votre rythme cardiaque augmente, et vous ne pouvez vous empêcher de penser à ce qui aurait pu se passer si vous aviez décidé de faire votre sieste sur cette colline justement.`],
+[`Après ce qui vous paraît une éternité, Galijal vous reparle un peu plus calmement :`],
+[`"Le danger est passé, nous sommes en sûreté pour le moment, les gobelins sont retournés dans leur tunnel sous la colline. Porteur d'Épée, êtes-vous assez reposé ? Êtes-vous prêt à reprendre la route ?"`],
+[`Vous vous sentez toujours assez fatigué, et vous ne seriez pas contre quelques heures de sommeil en plus, d'autant que marcher dans cette nuit noire ne vous inspire pas trop. Puis vous repensez au fait que des gobelins peuvent rôder dans le coin, et vous ne savez plus si vous avez vraiment envie de dormir ici.`],
+[`Galijal attend votre réponse : décidez-vous de partir de suite ; ou préférez-vous dormir un peu plus ?`],
 			],
 			[
-[`test, vers Elfes`],
-[`test, vers Nains`],
+[`Partir`],
+[`Dormir`],
 			],
 			[
-[0, "papillons", "cheval"],
-[1, "papillons", "cheval"],
+[0],
+[1],
 			],
 			[	// index 3 (qu'en cas de besoin)
 ["jour"],
@@ -1478,18 +1483,16 @@ Il lève la tête et sourit en voyant le cavalier, puis lui fait signe de se rap
 		],	// Fin C10 >0
 		[	// C10 >1 : La butte rocheuse
 			[
-[`"
-(Que ce soit parce que vous craignez que le vent se lève, ou pour tout autre raison, la butte rocheuse vous inspire plus. Vous vous y installez, dans un duvet que vous prête Galijal. Vous voyez certains elfes se préparer pour une sieste également, pendant que d'autres se mettent en position pour surveiller le périmètre.
-Vous vous allongez, et vous vous endormez avant même de fermer les yeux.
-Vous êtes soudain réveillé en sursaut par des cris. L'adrénaline vous réveille très vite, bien que vous sentiez encore votre corps engourdi par la fatigue. Vous êtes dans la pénombre, mais vous entendez des combats tout proche de vous : du métal qui s'entrechoque, de la chair taillée, des sons guturaux, et des cris inhumains.
-Vous vous faites tout petit, recroquevillé contre la paroi, et après de longues minutes, le camp est de nouveau silencieux. Vous entendez enfin Galijal parler : 
-"Nous avons encore subi de lourdes pertes, mais ni ces infames gobelins ni aucun autre péril ne réussiront à faire chavirer nos convictions. Nos frères ont perdu leur vies pour notre Mission sacré, et que cette bataille soit un nouveau rappel que rien n'importe plus que de guider le Porteur d'Épée, pour qu'il nous sauve en retour."
-"Alüriy aj Mikha-Ïddou." répondent les elfes à l'unisson.
-Vous entendez des pas se rapprocher de vous, et Galijal, maintenant tout près, vous dire :
-"Porteur d'Épée, êtes-vous assez reposé ? Êtes-vous prêt à reprendre la route ?"
-Vous vous sentez toujours assez fatigué, et vous ne seriez pas contre quelques heures de sommeil en plus, d'autant que marcher dans cette nuit noire ne vous inspire pas trop. Puis vous repensez à cette attaque de gobelins, dont les cris vous hanteront toutes votre vie, et vous ne savez plus si vous avez vraiment envie de dormir ici.
-Galijal attend votre réponse : décidez-vous de partir de suite ; ou préférez-vous dormir un peu plus ?
-`],
+[`Que ce soit parce que vous craignez que le vent se lève, ou pour toute autre raison, la colline vous inspire plus. Vous vous y installez, enroulé dans une cape que vous prête Galijal et que vous utilisez comme un duvet. Vous voyez certains elfes se préparer pour une sieste également, pendant que d'autres se mettent en position pour surveiller le périmètre.`],
+[`Vous vous allongez, et vous vous endormez avant même de fermer les yeux.`],
+[`Vous êtes soudain réveillé en sursaut par des cris. L'adrénaline vous réveille très vite, bien que vous sentiez encore votre corps engourdi par la fatigue. Vous êtes dans la pénombre, mais vous entendez des combats tout proches de vous : du métal qui s'entrechoque, de la chair taillée, des sons gutturaux, et des cris inhumains.`],
+[`Vous vous faites tout petit, recroquevillé contre la paroi, et après de longues minutes, le camp est de nouveau silencieux. Vous entendez enfin Galijal parler :`],
+[`"Nous avons encore subi de lourdes pertes, mais ni ces infâmes gobelins ni aucun autre péril ne réussiront à faire chavirer nos convictions. Nos frères ont perdu leurs vies pour notre Mission sacrée, et que cette bataille soit un nouveau rappel que rien n'importe plus que de guider le Porteur d'Épée, pour qu'il nous sauve en retour."`],
+[`"Alüriy aj Mikha-Ïddou." répondent les elfes à l'unisson.`],
+[`Vous entendez des pas se rapprocher de vous, et Galijal, maintenant tout près, vous dire :`],
+[`"Porteur d'Épée, êtes-vous assez reposé ? Êtes-vous prêt à reprendre la route ?"`],
+[`Vous vous sentez toujours assez fatigué, et vous ne seriez pas contre quelques heures de sommeil en plus, d'autant que marcher dans cette nuit noire ne vous inspire pas trop. Puis vous repensez à cette attaque de gobelins, dont les cris vous hanteront toute votre vie, et vous ne savez plus si vous avez vraiment envie de dormir ici.`],
+[`Galijal attend votre réponse : décidez-vous de partir de suite ; ou préférez-vous dormir un peu plus ?`],
 			],
 			[
 [`Partir`],
@@ -1508,9 +1511,21 @@ Galijal attend votre réponse : décidez-vous de partir de suite ; ou préfér
 		],	// Fin C10 >1
 		[	// C10 >2 : S'échapper avec les elfes (Elfe)
 			[
-[`"
-(
-`],
+[`Vous êtes plus inspiré par suivre la voie des elfes, et c'est ce que vous leur répondez.`],
+[`"Très bien", dit lagorad. "Dans ce cas, nous ferons diversion pour attirer les gardes. On se rejoint au lieu de rendez-vous."`],
+[`Avant de se quitter, Galijal et Lagorad se serrent la main, et Galijal lui dit :`],
+[`"Alüriy aj Mikha-Ïddou."`],
+[`"Mûriz kar Mikha-Ïddou." lui répond Lagorad.`],
+[`Alors que les nains se mettent à courir, les elfes grimpent sur le toit du bâtiment à côté de la prison. L'un d'eux vous attend en tendant la main pour vous aider à monter.`],
+[`Ensuite, vous traversez la ville en sautant de toit en toit, glissant parfois sur les tuiles qui s'écrasent au sol, mais heureusement sans tomber vous-même grâce aux elfes qui vous rattrapent à chaque fois.`],
+[`Après une dizaine de minutes très intenses, vous atteignez la muraille, où un garde effectue sa ronde. Un elfe se faufile derrière lui très discrètement, lui couvre la bouche pour l'empêcher de donner l'alarme et lui fait perdre connaissance en l'étouffant.`],
+[`Vous passez sur le haut de la muraille, et alors que vous regardez les elfes la descendre en désescaladant le mur, vous avez un petit coup de vertige. Vous vous mettez en position, à une quinzaine de mètres au-dessus du sol, mais la pensée de glisser sur les prises rend vos mains moites, ce qui accentue les chances que vous glissiez.`],
+[`Cependant, Galijal vous rassure, et vous dit que les elfes vous aideront. En effet, en les regardant vous voyez qu'ils sont positionnés en quinconce jusqu'en bas pour vous faire descendre. L'un après l'autre, les elfes vous prennent par les bras pour vous passer comme un bagage à ceux du dessous. Très vite, vous touchez le sol, en un seul morceau, et vous êtes rejoint par les elfes que vous remerciez vivement.`],
+[`Galijal vous dit qu'il n'y a pas de temps à perdre, et vous suivez les elfes qui repartent en courant à travers champs.`],
+[`Après quelques dizaines de minutes, vous n'en pouvez plus, et vous demandez à ce que vous puissiez marcher un peu. Galijal admet que la distance avec Marzeff est assez grande pour rendre la tâche des soldats à vos trousses plus difficile, donc vous continuez en marchant.`],
+[`Par contre, vous marchez encore quelques heures, avant que vous arriviez au lieu de rendez-vous et que les elfes n'acceptent enfin que vous fassiez une vraie pause. Galijal vous prête une cape, et vous vous y enroulez comme dans un duvet pour enfin dormir après cette longue journée.`],
+[`Vous vous réveillez un peu avant l'aube, et vous voyez que les nains vous ont rejoint et se trouvent autour d'un feu. Vous les rejoignez et Galijal vous offre une sorte de boisson infusée. Il vous laisse la déguster un moment avant de dire :`],
+[`"Il nous reste encore beaucoup de route, Porteur d'Épée, et tout autant d'épreuves à traverser. Notre destination se trouve de l'autre côté de cette montagne, et deux choix s'offrent à vous : soit vous pouvez nous accompagner et passer par la forêt qui entoure la montagne ; soit vous pouvez aller avec les nains et passer à travers la montagne par les grottes."`],
 			],
 			[
 [`Aller dans la Forêt`],
@@ -1524,9 +1539,22 @@ Galijal attend votre réponse : décidez-vous de partir de suite ; ou préfér
 		],	// Fin C10 >2
 		[	// C10 >3 : S'échapper avec les nains (Nains)
 			[
-[`"
-(
-`],
+[`Vous leur répondez que vous préférez partir avec les nains, et ils acquiescent, le poing droit sur la poitrine.`],
+[`"Entendu", dit Galijal. "Nous ferons donc diversion pour attirer les gardes, et l'on se rejoindra au lieu de rendez-vous."`],
+[`Avant de se quitter, Galijal et Lagorad se serrent la main, et Lagorad lui dit :`],
+[`"Mûriz kar Mikha-Ïddou."`],
+[`"Alüriy aj Mikha-Ïddou." lui répond Galijal.`],
+[`Alors que les elfes partent en escaladant le toit du bâtiment à côté de la prison, Lagorad vous demande de le suivre et vous partez tous les quatre en courant.`],
+[`Vous courez à travers les ruelles, vous arrêtant de temps en temps pour laisser passer une patrouille de gardes. Finalement, vous arrivez devant une sorte de petite cabine, où sont rangés les équipements des nettoyeurs de rue. À l'intérieur, Gordaz et Kruto s'y mettent à deux pour bouger un gros coffre qui cachait une ouverture au sol.`],
+[`Les trois nains sautent dedans, donc vous les suivez.`],
+[`Vous vous trouvez dans un tunnel, où vous marchez les uns derrière les autres. Gordaz et Kruto se positionnent aux extrémités avec leurs torches, et Lagorad vous explique :`],
+[`"C'est un tunnel qui sert à faire passer de la contrebande en ville. On l'utilise pour venir espionner ce qui s'y dit, et se recharger en bière quand on est dans le coin."`],
+[`Après avoir marché un bon moment, le tunnel semble devenir plus pentu, et vous ramène à la surface par une trappe. Quand Gordaz la referme, vous voyez qu'elle est recouverte d'herbe et se fond parfaitement dans le décor.`],
+[`"Nous sommes encore trop près de Marzeff." dit Lagorad. "Remettons-nous en marche."
+Vous marchez plusieurs heures, avant que vous arriviez au lieu de rendez-vous et que vous retrouviez les elfes. Tout le monde s'en est sorti et en est heureux. Les nains offrent leur tournée de bière, directement tirée du tonneau de voyage que transporte l'un des nains.`],
+[`Finalement, Galijal vous prête une cape, et vous vous y enroulez comme dans un duvet pour enfin dormir après cette longue journée.`],
+[`Vous vous réveillez un peu avant l'aube, et vous voyez que les nains et les elfes se trouvent autour d'un feu. Vous les rejoignez et Galijal vous offre une sorte de boisson infusée. Il vous laisse la déguster un moment avant de dire :`],
+[`"Il nous reste encore beaucoup de route, Porteur d'Épée, et tout autant d'épreuves à traverser. Notre destination se trouve de l'autre côté de cette montagne, et deux choix s'offrent à vous : soit vous pouvez nous accompagner et passer par la forêt qui entoure la montagne ; soit vous pouvez aller avec les nains et passer à travers la montagne par les grottes."`],
 			],
 			[
 [`Aller dans la Forêt`],
@@ -1540,39 +1568,64 @@ Galijal attend votre réponse : décidez-vous de partir de suite ; ou préfér
 		],	// Fin C10 >3
 		[	// C10 >4 : Bateau léger (Mer)
 			[
-[`"
-(
-`],
+[`Vous réfléchissez un moment, puis vous vous dites qu'avec un bateau léger et rapide, vous irez assez vite pour esquiver les adversités. C'est donc ce que vous répondez à Foramir.`],
+[`"Parfait, qu'il en soit ainsi." répond-il en se levant. "Je vais de ce pas lancer les préparatifs pour que nous soyons prêts à partir le plus rapidement possible. En attendant, Porteur d'Épée, n'hésitez pas à aller vous reposer, un long périple nous attends."`],
+[`Foramir salut une dernière fois le baron et quitte la pièce. Vous finissez votre verre en compagnie du baron, puis vous dirigez tout deux dans vos appartements. Avant de vous laisser devant la porte, le baron vous souhaite une bonne nuit, et espère que cette chambre d'amis saura vous satisfaire.`],
+[`Vous entrez dans une grande pièce avec un très large lit à baldaquin. Après vous être déshabillé, vous vous installez sous les draps soyeux et le matelas très moelleux. Allongé ainsi, vous vous dites que ce n'est pas comme ça que vous imaginiez que finirait votre journée, et il ne vous faut que très peu de temps pour vous endormir dans ce confort.`],
+[`Aux premières lueurs du jour, vous vous réveillez sur un petit nuage. En vous approchant près de la fenêtre, vous voyez le port et un bateau à deux mats. Quelqu'un frappe à votre porte, et vous lui dites d'entrer.`],
+[`"Si monsieur le veut bien, voici des vêtements proposés par monsieur Foramir. Il pense qu'ils seront idéals pour votre voyage en mer." vous dit un serviteur, en posant sur le lit quelques vêtements d'aventure. "Vous pourrez me suivre pour le petit-déjeuner quand vous serez prêt." continue-t-il avant de se poster devant la porte.`],
+[`Vous enfilez vos nouveaux vêtements, et vous vous sentez vraiment prêt à traverser l'océan. Vous descendez prendre votre petit-déjeuner, avant de rejoindre Foramir, déjà sur le port.`],
+[`"Ah, Porteur d'Épée, vous voilà. Nous sommes bientôt prêts à lever l'ancre, il ne manque que la présence du baron pour officialiser le départ."`],
+[`Et justement, le voilà qui arrive, accompagné de sa cohorte.`],
+[`"Je vous souhaite un voyage des plus agréables, Porteur d'Épée, et n'hésitez pas à adresser mes plus sincères salutations au Roi-Sorcier."`],
+[`Vous embarquez à bord de “L'Épervier”, le navire le plus rapide de la flotte de Marzeff, et alors que celui-ci part en direction du soleil, vous saluez la foule venue s'amasser sur le port.`],
+[`Le vent est avec vous, et le bateau file en fendant les vagues. Son gabarit le rend plus sensible aux impacts contre les vagues et à la houle, donc vous êtes plutôt content de ne pas être sujet au mal de mer.`],
+[`La matinée se passe calmement sous un beau soleil, et après un bon déjeuner, l'après-midi s'annonce tout aussi beau, mais pas forcément aussi calme. Vous voyez au loin un autre navire, et il porte un pavillon noir avec une tête-de-mort. En regardant la réaction des membres d'équipage, vous avez la confirmation que ça signifie la même chose que dans votre monde.`],
+[`"Pirate à babord !" crie Foramir. "Que tout le monde rejoigne son poste."`],
+[`Il se tourne vers vous, les sourcils froncés, et vous parle d'un ton grave :`],
+[`"Je vois deux manières d'appréhender la situation : attaquer ou fuir. Qu'en pensez-vous, Porteur d'Épée ?"`],
 			],
 			[
-[` ?`],
-[` ?`],
+[`Attaquer les pirates`],
+[`Fuir les pirates`],
 			],
 			[
-[0, "papillons", "cheval"],
-[1, "papillons", "cheval"],
+[4],
+[5],
 			],
 
 		],	// Fin C10 >4
 		[	// C10 >5 : Bateau robuste (Mer)
 			[
-[`"
-(
-`],
+[`Vous réfléchissez un moment, puis vous vous dites qu'avec un bateau robuste, certe vous irez moins vite, mais les adversités ne feront que s'écraser sur vous. C'est donc ce que vous répondez à Foramir.`],
+[`"Parfait, qu'il en soit ainsi." répond-il en se levant. "Je vais de ce pas lancer les préparatifs pour que nous soyons prêts à partir le plus rapidement possible. En attendant, Porteur d'Épée, n'hésitez pas à aller vous reposer, un long périple nous attends."`],
+[`Foramir salut une dernière fois le baron et quitte la pièce. Vous finissez votre verre en compagnie du baron, puis vous dirigez tout deux dans vos appartements. Avant de vous laisser devant la porte, le baron vous souhaite une bonne nuit, et espère que cette chambre d'amis saura vous satisfaire.`],
+[`Vous entrez dans une grande pièce avec un très large lit à baldaquin. Après vous être déshabillé, vous vous installez sous les draps soyeux et le matelas très moelleux. Allongé ainsi, vous vous dites que ce n'est pas comme ça que vous imaginiez que finirait votre journée, et il ne vous faut que très peu de temps pour vous endormir dans ce confort.`],
+[`Aux premières lueurs du jour, vous vous réveillez sur un petit nuage. En vous approchant près de la fenêtre, vous voyez le port et un gros bateau à trois mats. Quelqu'un frappe à votre porte, et vous lui dites d'entrer.`],
+[`"Si monsieur le veut bien, voici des vêtements proposés par monsieur Foramir. Il pense qu'ils seront idéals pour votre voyage en mer." vous dit un serviteur, en posant sur le lit quelques vêtements d'aventure. "Vous pourrez me suivre pour le petit-déjeuner quand vous serez prêt." continue-t-il avant de se poster devant la porte.`],
+[`Vous enfilez vos nouveaux vêtements, et vous vous sentez vraiment prêt à traverser l'océan. Vous descendez prendre votre petit-déjeuner, avant de rejoindre Foramir, déjà sur le port.`],
+[`"Ah, Porteur d'Épée, vous voilà. Nous sommes bientôt prêts à lever l'ancre, il ne manque que la présence du baron pour officialiser le départ."`],
+[`Et justement, le voilà qui arrive, accompagné de sa cohorte.`],
+[`"Je vous souhaite un voyage des plus agréables, Porteur d'Épée, et n'hésitez pas à adresser mes plus sincères salutations au Roi-Sorcier."`],
+[`Vous embarquez à bord de “L'Albatrosse”, le navire le plus massif de la flotte de Marzeff, et alors que celui-ci part en direction du soleil, vous saluez la foule venue s'amasser sur le port.`],
+[`Le vent est avec vous, et le bateau peut avancer en fracassant les vagues. Son gabarit est si énorme qu'il ne bouge pas d'un pouce malgré la houle.`],
+[`La matinée se passe calmement sous un beau soleil, et après un bon déjeuner, l'après-midi s'annonce tout aussi beau, mais pas forcément aussi calme. Vous voyez au loin un autre navire, et il porte un pavillon noir avec une tête-de-mort. En regardant la réaction des membres d'équipage, vous avez la confirmation que ça signifie la même chose que dans votre monde.`],
+[`"Pirate à babord !" crie Foramir. "Que tout le monde rejoigne son poste."`],
+[`Il se tourne vers vous, les sourcils froncés, et vous parle d'un ton grave :`],
+[`"Je vois deux manières d'appréhender la situation : attaquer ou fuir. Qu'en pensez-vous, Porteur d'Épée ?"`],
 			],
 			[
-[` ?`],
-[` ?`],
+[`Attaquer les pirates`],
+[`Fuir les pirates`],
 			],
 			[
-[0, "papillons", "cheval"],
-[1, "papillons", "cheval"],
+[4],
+[5],
 			],
 
 		],	// Fin C10 >5
 
 	],	// Fin Chapitre 10
-
 	[	// Chapitre 11
 		[	// C11 >0 : Aller dans la Forêt (Elfes) Jour 
 			[
@@ -1679,7 +1732,7 @@ Vous repartez sur le sentier, et vous arrivez à une intersection. Aucun indice 
 		],	// Fin C11 >4
 		[	// C11 >5 : Mer 1
 			[
-[`"
+[`
 (
 `],
 			],
