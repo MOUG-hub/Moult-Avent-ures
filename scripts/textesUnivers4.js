@@ -1607,7 +1607,7 @@ Vous marchez plusieurs heures, avant que vous arriviez au lieu de rendez-vous et
 [`"Ah, Porteur d'Épée, vous voilà. Nous sommes bientôt prêts à lever l'ancre, il ne manque que la présence du baron pour officialiser le départ."`],
 [`Et justement, le voilà qui arrive, accompagné de sa cohorte.`],
 [`"Je vous souhaite un voyage des plus agréables, Porteur d'Épée, et n'hésitez pas à adresser mes plus sincères salutations au Roi-Sorcier."`],
-[`Vous embarquez à bord de “L'Albatrosse”, le navire le plus massif de la flotte de Marzeff, et alors que celui-ci part en direction du soleil, vous saluez la foule venue s'amasser sur le port.`],
+[`Vous embarquez à bord de “L'Albatros”, le navire le plus massif de la flotte de Marzeff, et alors que celui-ci part en direction du soleil, vous saluez la foule venue s'amasser sur le port.`],
 [`Le vent est avec vous, et le bateau peut avancer en fracassant les vagues. Son gabarit est si énorme qu'il ne bouge pas d'un pouce malgré la houle.`],
 [`La matinée se passe calmement sous un beau soleil, et après un bon déjeuner, l'après-midi s'annonce tout aussi beau, mais pas forcément aussi calme. Vous voyez au loin un autre navire, et il porte un pavillon noir avec une tête-de-mort. En regardant la réaction des membres d'équipage, vous avez la confirmation que ça signifie la même chose que dans votre monde.`],
 [`"Pirate à babord !" crie Foramir. "Que tout le monde rejoigne son poste."`],
