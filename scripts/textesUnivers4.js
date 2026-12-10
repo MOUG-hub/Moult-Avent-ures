@@ -1629,16 +1629,14 @@ Vous marchez plusieurs heures, avant que vous arriviez au lieu de rendez-vous et
 	[	// Chapitre 11
 		[	// C11 >0 : Aller dans la Forêt (Elfes) Jour 
 			[
-[`"
-(Vous ne savez pas si vous pourriez vraiment être efficace en reprenant la route dans votre état, donc vous préférez vous reposer encore un peu. Galijal comprend, et vous laisse. À peine est-il parti que vous dormez déjà.
-Vous êtes réveillé par les rayons du soleil, et bien reposé, donc de bonne humeur. Vous vous redressez, et voyez que les elfes ont fait un feu et font chauffer des infusions. En vous approchant, un elfe vous propose une tasse rempli de leur breuvage. Vous en prenez une lampée, et pendant que son goût floral titille votre palet, le liquide chaud fini d'activer tout votre corps.
-Quelques minutes plus, tout le monde est prêt à partir. 
-Vous parcourrez la plaine pendant quelques kilomètres, et arrivez à l'orée d'une forêt qui a l'air très ancienne. Il s'en dégage une atmosphère étrange, et vous ne saurez dire si cela vous veut du bien ou du mal. Dans tous les cas, Galijal si enfonce, suivi de tous les elfes, donc vous y allez aussi.
-Vous marchez sur un sentier à peine visible, dans cette forêt à la végétation dense et aux rochers recouverts de mousse. Ce décors vous fait penser au forêts de Bretagne, et vous vous attendez à voir apparaître Merlin, ou Gandalf.
-Ce qui vous met le plus mal à l'aise, c'est que les elfes non plus n'ont pas l'air à l'aise, toujours sur le qui vive et sursautant au moindre craquement.
-Vous marchez comme ça un certain temps, et vous avez l'impression que votre esprit commence à vous échapper. Vous vous rendez soudain compte que vous êtes en train de fixer un symbole de spiral gravé sur un rocher. Vous ne savez pas combien de temps vous êtes resté planté là, mais en regardant autour de vous les elfes ne sont plus là.
-Vous repartez sur le sentier, et vous arrivez à une intersection. Aucun indice ne semble indiquer par où sont partis les elfes, mais il va bien falloir aller quelque part, donc quelle direction choisissez-vous ?
-`],
+[`Vous ne savez pas si vous pourriez vraiment être efficace en reprenant la route dans votre état, donc vous préférez vous reposer encore un peu. Galijal comprend et vous laisse pour en informer le reste des elfes. À peine est-il parti que vous dormez déjà.`],
+[`Vous êtes réveillé par les rayons du soleil, et bien reposé, donc de bonne humeur. Vous vous redressez, et voyez que les elfes ont fait un feu et font chauffer des infusions. En vous approchant, un elfe vous propose une tasse remplie de leur breuvage. Vous en prenez une lampée, et pendant que son goût floral titille votre palet, le liquide chaud finit d'activer tout votre corps.`],
+[`Quelques minutes plus tard, tout le monde est prêt à partir.`],
+[`Vous parcourez la plaine pendant quelques kilomètres et arrivez à l'orée d'une forêt qui a l'air très ancienne. Il s'en dégage une atmosphère étrange, et vous ne sauriez dire si cela vous veut du bien ou du mal. Dans tous les cas, Galijal s'y enfonce, suivi de tous les elfes, donc vous y allez aussi.`],
+[`Vous marchez sur un sentier à peine visible, dans cette forêt à la végétation dense et aux rochers recouverts de mousse. Ce décor vous fait penser aux forêts de Bretagne, et vous vous attendez à voir apparaître Merlin, ou Gandalf.`],
+[`Ce qui vous met le plus mal à l'aise, c'est que les elfes non plus n'ont pas l'air à l'aise, toujours sur le qui-vive et sursautant au moindre craquement.`],
+[`Vous marchez comme ça un certain temps, et vous avez l'impression que votre esprit commence à vous échapper. Vous vous rendez soudain compte que vous êtes en train de fixer un symbole de spirale gravé sur un rocher. Vous ne savez pas combien de temps vous êtes resté planté là, mais en regardant autour de vous les elfes ne sont plus là.`],
+[`Vous repartez sur le sentier, et vous arrivez à une intersection. Aucun indice ne semble indiquer par où sont partis les elfes, mais il va bien falloir aller quelque part, donc quelle direction choisissez-vous ?`],
 			],
 			[
 [`Aller à Gauche`],
@@ -1652,16 +1650,14 @@ Vous repartez sur le sentier, et vous arrivez à une intersection. Aucun indice 
 		],	// Fin C11 >0
 		[	// C11 >1 : Aller dans la Forêt (Elfes) Nuit
 			[
-[`"
-Vous ne pensez pas réussir à dormir avec la possibilité d'une nouvelle attaque de gobelins, donc vous préférez repartir de suite, ce qui semble plaire à Galijal.
-Celui-ci prévient tout le monde, et revient pour vous aider à avancer dans la pénombre.
-Quelques minutes après, vous êtes de nouveaux en train de marcher.
-Vous parcourrez la plaine pendant quelques kilomètres, et vous avez l'impression de voir de mieux en mieux à mesure que vous vous éloignez du Marais. Vous arrivez à l'orée d'une forêt qui a l'air très ancienne. Il s'en dégage une atmosphère étrange, et vous ne saurez dire si cela vous veut du bien ou du mal. Dans tous les cas, Galijal si enfonce, suivi de tous les elfes, donc vous y allez aussi.
-Vous marchez sur un sentier à peine visible, dans cette forêt à la végétation dense et aux rochers recouverts de mousse. Ce décors vous fait penser au forêts de Bretagne, et vous vous attendez à voir apparaître Merlin, ou Gandalf.
-Ce qui vous met le plus mal à l'aise, c'est que les elfes non plus n'ont pas l'air à l'aise, toujours sur le qui vive et sursautant au moindre craquement.
-Vous marchez comme ça un certain temps, et vous avez l'impression que votre esprit commence à vous échapper. Vous vous rendez soudain compte que vous êtes en train de fixer un symbole de spiral gravé sur un rocher. Vous ne savez pas combien de temps vous êtes resté planté là, mais en regardant autour de vous les elfes ne sont plus là.
-Vous repartez sur le sentier, et vous arrivez à une intersection. Aucun indice ne semble indiquer par où sont partis les elfes, mais il va bien falloir aller quelque part, donc quelle direction choisissez-vous ?
-`],
+[`Vous ne pensez pas réussir à dormir avec la possibilité d'une nouvelle attaque de gobelins, donc vous préférez repartir de suite, ce qui semble plaire à Galijal.`],
+[`Celui-ci prévient tout le monde, et revient pour vous aider à avancer dans la pénombre.`],
+[`Vous parcourez la plaine pendant quelques kilomètres, qui au fur et à mesure vous ont sorti de la pénombre, comme si c'était du fait de s'éloigner du Marais.`],
+[`Vous arrivez à l'orée d'une forêt qui a l'air très ancienne. Il s'en dégage une atmosphère étrange, et vous ne sauriez dire si cela vous veut du bien ou du mal. Dans tous les cas, Galijal s'y enfonce, suivi de tous les elfes, donc vous y allez aussi.`],
+[`Vous marchez sur un sentier à peine visible, dans cette forêt à la végétation dense et aux rochers recouverts de mousse. Ce décor vous fait penser aux forêts de Bretagne, et vous vous attendez à voir apparaître Merlin, ou Gandalf.`],
+[`Ce qui vous met le plus mal à l'aise, c'est que les elfes non plus n'ont pas l'air à l'aise, toujours sur le qui-vive et sursautant au moindre craquement.`],
+[`Vous marchez comme ça un certain temps, et vous avez l'impression que votre esprit commence à vous échapper. Vous vous rendez soudain compte que vous êtes en train de fixer un symbole de spirale gravé sur un rocher. Vous ne savez pas combien de temps vous êtes resté planté là, mais en regardant autour de vous les elfes ne sont plus là.`],
+[`Vous repartez sur le sentier, et vous arrivez à une intersection. Aucun indice ne semble indiquer par où sont partis les elfes, mais il va bien falloir aller quelque part, donc quelle direction choisissez-vous ?`],
 			],
 			[
 [`Aller à Gauche`],
@@ -1675,18 +1671,16 @@ Vous repartez sur le sentier, et vous arrivez à une intersection. Aucun indice 
 		],	// Fin C11 >1
 		[	// C11 >2 : Aller dans la Forêt (Elfes) Ville 
 			[
-[`"
-(Que ce soit parce que vous préférez la forêt, ou la compagnie des elfes, votre choix est fait. Vous allez voir les tris nains, et en mettant le poing droit contre votre poitrine vous leur dites :
-"Au revoir, Lagorad, Gordaz et Kruto, je suis très heureux de vous avoir rencontré."
-"Le plaisir est réciproque, Porteur d'épée, et ne vous pensez pas débarassé de nous, il est possible que l'on se recroise." répond Lagorad, en s'inclinant.
-Vous vous inclinez également, puis partez à la suite des elfes, déjà en marchent. Dans votre dos, vous entendez les nains dire :
-"Mûriz kar Mikha-Ïddou."
-Vous parcourrez la plaine pendant quelques kilomètres, et arrivez à l'orée d'une forêt qui a l'air très ancienne. Il s'en dégage une atmosphère étrange, et vous ne saurez dire si cela vous veut du bien ou du mal. Dans tous les cas, Galijal si enfonce, suivi de tous les elfes, donc vous y allez aussi.
-Vous marchez sur un sentier à peine visible, dans cette forêt à la végétation dense et aux rochers recouverts de mousse. Ce décors vous fait penser au forêts de Bretagne, et vous vous attendez à voir apparaître Merlin, ou Gandalf.
-Ce qui vous met le plus mal à l'aise, c'est que les elfes non plus n'ont pas l'air à l'aise, toujours sur le qui vive et sursautant au moindre craquement.
-Vous marchez comme ça un certain temps, et vous avez l'impression que votre esprit commence à vous échapper. Vous vous rendez soudain compte que vous êtes en train de fixer un symbole de spiral gravé sur un rocher. Vous ne savez pas combien de temps vous êtes resté planté là, mais en regardant autour de vous les elfes ne sont plus là.
-Vous repartez sur le sentier, et vous arrivez à une intersection. Aucun indice ne semble indiquer par où sont partis les elfes, mais il va bien falloir aller quelque part, donc quelle direction choisissez-vous ?
-`],
+[`Que ce soit parce que vous préférez la forêt, ou la compagnie des elfes, votre choix est fait. Vous allez voir les trois nains et, en mettant le poing droit contre votre poitrine, vous leur dites :`],
+[`"Au revoir, Lagorad, Gordaz et Kruto, je suis très heureux de vous avoir rencontrés."`],
+[`"Le plaisir est réciproque, Porteur d'épée, et ne vous pensez pas débarrassé de nous, il est possible que l'on se recroise." répond Lagorad, en s'inclinant.`],
+[`Vous vous inclinez également, puis partez à la suite des elfes, déjà en marche. Dans votre dos, vous entendez les nains dire :`],
+[`"Mûriz kar Mikha-Ïddou."`],
+[`Vous parcourez la plaine pendant quelques kilomètres et arrivez à l'orée d'une forêt qui a l'air très ancienne. Il s'en dégage une atmosphère étrange, et vous ne sauriez dire si cela vous veut du bien ou du mal. Dans tous les cas, Galijal s'y enfonce, suivi de tous les elfes, donc vous y allez aussi.`],
+[`Vous marchez sur un sentier à peine visible, dans cette forêt à la végétation dense et aux rochers recouverts de mousse. Ce décor vous fait penser aux forêts de Bretagne, et vous vous attendez à voir apparaître Merlin, ou Gandalf.`],
+[`Ce qui vous met le plus mal à l'aise, c'est que les elfes non plus n'ont pas l'air à l'aise, toujours sur le qui-vive et sursautant au moindre craquement.`],
+[`Vous marchez comme ça un certain temps, et vous avez l'impression que votre esprit commence à vous échapper. Vous vous rendez soudain compte que vous êtes en train de fixer un symbole de spirale gravé sur un rocher. Vous ne savez pas combien de temps vous êtes resté planté là, mais en regardant autour de vous les elfes ne sont plus là.`],
+[`Vous repartez sur le sentier, et vous arrivez à une intersection. Aucun indice ne semble indiquer par où sont partis les elfes, mais il va bien falloir aller quelque part, donc quelle direction choisissez-vous ?`],
 			],
 			[
 [`Aller à Gauche`],
@@ -1700,49 +1694,57 @@ Vous repartez sur le sentier, et vous arrivez à une intersection. Aucun indice 
 		],	// Fin C11 >2
 		[	// C11 >3 :  Aller dans les grottes (Nains)
 			[
-[`"
-(
-`],
+[`Que ce soit parce que vous préférez aller explorer les souterrains, ou rester en compagnie des nains, votre choix est fait. Vous allez voir Galijal et vous lui dites :`],
+[`"Au revoir, Galijal, je suis très heureux de vous avoir rencontré."`],
+[`"Ce ne sera peut-être qu'un “au revoir”, Porteur d'Épée, car si Mikha-Ïddou le veut, nous nous reverrons." vous répond Galijal, en inclinant légèrement la tête, avant de partir avec le reste des elfes.`],
+[`Vous parcourez la plaine pendant quelques kilomètres, mais en arrivant près de l'entrée des grottes, vous voyez des soldats de Marzeff postés devant.`],
+[`"Ils ont dû se douter que nous prendrions ce chemin, nous allons devoir changer nos plans.." dit Lagorad, avant de se mettre à réfléchir. Il a soudain une révélation, comme en témoigne l'expression de son visage.`],
+[`"Nous pouvons tenter de passer par le Tombeau de Kurin III. Mon grand-père m'en a parlé il y a bien longtemps, et il m'a dit que si j'avais l'occasion, il faudrait que j'y passe. Ça me paraît être l'occasion."`],
+[`Il repart. Les deux autres nains vous regardent en haussant les épaules, puis le suivent. Comme toujours, vous faites de même.`],
+[`Après quelques heures de marche, vous arrivez devant la montagne. Face à vous se trouve ce qui devait être une magnifique façade en bas-relief, taillée à même la roche, mais l'érosion et les années ont malheureusement effacé les détails.`],
+[`Il y a également deux portes dans le mur, et Lagorad vous demande :`],
+[`"Je vous ai mené ici, mais il me semble que ce serait à vous de choisir quel passage prendre."`],
 			],
 			[
-[` ?`],
-[` ?`],
+[`La porte de gauche`],
+[`La porte de droite`],
 			],
 			[
-[0],
-[1],
+[2],
+[3],
 			],
 
 		],	// Fin C11 >3
-		[	// C11 >4 : Mer 0
+		[	// C11 >4 :  Attaquer les pirates
 			[
-[`"
-(
-`],
+[`En entendant votre réponse, Foramir garde la même expression. Il reste ainsi quelques secondes à vous regarder, comme pour jauger votre résolution, puis il s'écarte et déclare à l'équipage :`],
+[`"Ok, branle-bas de combat ! Nous allons rendre nos eaux plus sûres et partir à l'assaut de ces pirates. Modifiez le cap, on file droit sur eux."`],
+[`Pendant que tous les hommes s'activent, Foramir se tourne vers vous pour vous demander :`],
+[`"Comment souhaitez-vous que nous procédions : par un combat aux canons ; ou un abordage ?"`],
 			],
 			[
-[` ?`],
-[` ?`],
+[`Un combat aux canons`],
+[`Un abordage`],
 			],
 			[
-[0],
-[1],
+[4, "bateau"],	// possible d'ajouter plusieurs ressources différentes
+[5, "bateau"],
 			],
 
 		],	// Fin C11 >4
-		[	// C11 >5 : Mer 1
+		[	// C11 >5 :  Fuir les pirates
 			[
-[`
-(
-`],
+[`Foramir informe sans plus attendre le timonier de votre décision, et celui-ci informe le Mmaître d'équipage de la manœuvre à venir.`],
+[`Après quelques secondes, Foramir revient vers vous pour vous dire :`],
+[`"On m'a informé qu'il était possible de choisir entre deux manœuvres de fuite : une où l'on prend le vent le plus efficacement possible pour garder notre vitesse, au risque de croiser la trajectoire du navire pirate ; une autre où l'on s'écarte le plus possible des pirates, mais avec un vent moins favorable. Que préférez-vous, Porteur d'Épée ?"`],
 			],
 			[
-[` ?`],
-[` ?`],
+[`Le meilleur vent`],
+[`L'opposé du navire pirate`],
 			],
 			[
-[0],
-[1],
+[8, "bateau"],	// possible d'ajouter plusieurs ressources différentes
+[9, "bateau"],
 			],
 
 		],	// Fin C11 >5
