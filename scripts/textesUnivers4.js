@@ -1476,8 +1476,8 @@ Il lève la tête et sourit en voyant le cavalier, puis lui fait signe de se rap
 			],
 			[	// index 3 (qu'en cas de besoin)
 ["jour"],
-[0],
 [1],
+[0],
 			],
 
 		],	// Fin C10 >0
@@ -1504,8 +1504,8 @@ Il lève la tête et sourit en voyant le cavalier, puis lui fait signe de se rap
 			],
 			[	// index 3 (qu'en cas de besoin)
 ["jour"],
-[0],
 [1],
+[0],
 			],
 
 		],	// Fin C10 >1
