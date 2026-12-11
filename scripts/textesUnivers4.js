@@ -1753,13 +1753,11 @@ Vous marchez plusieurs heures, avant que vous arriviez au lieu de rendez-vous et
 	[	// Chapitre 12
 		[	// C12 >0 : Aller à Gauche (Elfes)
 			[
-[`"
-(Vous êtes en train de flotter dans l'eau. Vous avez l'impression d'être éveillé depuis un moment, et pourtant vous venez tout juste de reprendre connaissance, comme si vous n'étiez pas vraiment conscient jusque-là.
-De plus, vous ne savez pas du tout comment vous êtes arrivé ici. Vous devriez peut-être paniquer, mais avec tout ce qui vous est arrivé depuis que vous êtes dans ce monde, vous n'y arrivez plus vraiment.
-Vous sortez de la rivière dans laquelle vous étiez, et voyez une zone désertique face à vous. Derrière, c'est la forêt. Des bribes de souvenirs essaient de vous revenir. Oui, vous étiez en train de marcher dans la forêt, avec les elfes. Vous les avez perdu et après, plus aucun souvenir.
-Peut-être arriverez-vous à vous retrouver la mémoire en remontant les évènements.
-Vous fermez les yeux, et essayer très fort de vous souvenir de la façon dont vous êtes arrivé jusqu'ici : était-ce en glissant dans la rivière ; ou en chutant dedans ?
-`],
+[`Vous êtes en train de barboter dans une eau claire. Vous avez l'impression d'être éveillé depuis un moment, et pourtant vous venez tout juste de reprendre connaissance, comme si vous n'étiez pas vraiment conscient jusque-là.`],
+[`De plus, vous ne savez pas du tout comment vous êtes arrivé ici. Vous devriez peut-être paniquer, mais avec tout ce qui vous est arrivé depuis que vous êtes dans ce monde, vous n'y arrivez plus vraiment.`],
+[`Vous sortez de la rivière dans laquelle vous étiez et voyez un désert de sable face à vous. Derrière, c'est la forêt. Des bribes de souvenirs essaient de vous revenir. Oui, vous étiez en train de marcher dans la forêt, avec les elfes. Vous les avez perdu et après, plus aucun souvenir.`],
+[`Peut-être arriverez-vous à retrouver la mémoire en remontant les évènements.`],
+[`Vous fermez les yeux, et essayez très fort de vous souvenir de la façon dont vous êtes arrivé jusqu'ici : était-ce en glissant dans la rivière ; ou en chutant dedans ?`],
 			],
 			[
 [`Glisser dans la rivière`],
@@ -1775,9 +1773,11 @@ Vous fermez les yeux, et essayer très fort de vous souvenir de la façon dont v
 
 		[	// C12 >1 :  Aller à Droite (Elfes)
 			[
-[`"
-(même que C12 >0
-`],
+[`Vous êtes en train de barboter dans une eau claire. Vous avez l'impression d'être éveillé depuis un moment, et pourtant vous venez tout juste de reprendre connaissance, comme si vous n'étiez pas vraiment conscient jusque-là.`],
+[`De plus, vous ne savez pas du tout comment vous êtes arrivé ici. Vous devriez peut-être paniquer, mais avec tout ce qui vous est arrivé depuis que vous êtes dans ce monde, vous n'y arrivez plus vraiment.`],
+[`Vous sortez de la rivière dans laquelle vous étiez et voyez un désert de sable face à vous. Derrière, c'est la forêt. Des bribes de souvenirs essaient de vous revenir. Oui, vous étiez en train de marcher dans la forêt, avec les elfes. Vous les avez perdu et après, plus aucun souvenir.`],
+[`Peut-être arriverez-vous à retrouver la mémoire en remontant les évènements.`],
+[`Vous fermez les yeux, et essayez très fort de vous souvenir de la façon dont vous êtes arrivé jusqu'ici : était-ce en glissant dans la rivière ; ou en chutant dedans ?`],
 			],
 			[
 [`Glisser dans l'eau`],
@@ -1789,26 +1789,202 @@ Vous fermez les yeux, et essayer très fort de vous souvenir de la façon dont v
 			],
 
 		],	// Fin C12 >1
-
-
-	],	// Fin Chapitre 12
-	[	// Chapitre 12
-		[	// C12 >0 : ?
+		[	// C12 >2 : Porte Gauche (Nains)
 			[
-[`"
-(
-`],
+[`Le choix vous semble arbitraire, car aucune indication ne semble orienter vers une porte plutôt que l'autre. À moins que des informations ne se soient effacées avec le temps.`],
+[`Vous ouvrez la porte, et tout est noir de l'autre côté. Vous entrez, et vous entendez un mécanisme se déclencher. Un liquide enflammé sort de deux trous près du sol, l'un sur le mur de droite, l'autre sur le mur de gauche. Ce liquide coule le long de deux rigoles longeant les murs, ce qui illumine un très long couloir dont vous ne voyez pas la fin.`],
+[`Les trois nains vous suivent, ils sont fascinés par le lieu. Vous voyez également que l'autre porte menait exactement au même endroit, il n'y avait donc pas lieu de tergiverser plus que ça.`],
+[`Les nains s'approchent des murs qui sont couverts de peintures et de textes en runes. Lagorad vous explique que cela raconte des événements qui se sont déroulés à l'époque du règne de Kurin III, Grand Roi d'un royaume nain aujourd'hui disparu, à une période qui précède même le début du cycle de Mikha-Ïddou et de l'épée.`],
+[`Vous marchez le long du couloir, assez lentement car les nains sont subjugués par la lecture des runes, et finalement vous arrivez encore une fois devant deux portes. Laquelle devriez-vous choisir cette fois ?`],
 			],
 			[
-[` ?`],
-[` ?`],
+[`La porte de gauche`],
+[`La porte de droite`],
 			],
 			[	// index 2
+[2],
+[3],
+			],
+			[	// index 3 (qu'en cas de besoin)
+["statue"],
 [0],
-[1],
+[2],
 			],
 
-		],	// Fin C12 >0
+		],	// Fin C12 >2
+		[	// C12 >3 : Porte Droite (Nains)
+			[
+[`Le choix vous semble arbitraire, car aucune indication ne semble orienter vers une porte plutôt que l'autre. À moins que des informations ne se soient effacées avec le temps.`],
+[`Vous ouvrez la porte, et tout est noir de l'autre côté. Vous entrez, et vous entendez un mécanisme se déclencher. Un liquide enflammé sort de deux trous près du sol, l'un sur le mur de droite, l'autre sur le mur de gauche. Ce liquide coule le long de deux rigoles longeant les murs, ce qui illumine un très long couloir dont vous ne voyez pas la fin.`],
+[`Les trois nains vous suivent, ils sont fascinés par le lieu. Vous voyez également que l'autre porte menait exactement au même endroit, il n'y avait donc pas lieu de tergiverser plus que ça.`],
+[`Les nains s'approchent des murs qui sont couverts de peintures et de textes en runes. Lagorad vous explique que cela raconte des événements qui se sont déroulés à l'époque du règne de Kurin III, Grand Roi d'un royaume nain aujourd'hui disparu, à une période qui précède même le début du cycle de Mikha-Ïddou et de l'épée.`],
+[`Vous marchez le long du couloir, assez lentement car les nains sont subjugués par la lecture des runes, et finalement vous arrivez encore une fois devant deux portes. Laquelle devriez-vous choisir cette fois ?`],
+			],
+			[
+[`La porte de gauche`],
+[`La porte de droite`],
+			],
+			[	// index 2
+[3],
+[2],
+			],
+			[	// index 3 (qu'en cas de besoin)
+["statue"],
+[2],
+[0],
+			],
+
+		],	// Fin C12 >3
+		[	// C12 >4 : bataille aux canons, bateau léger (Mer)
+			[
+[`Vous n'êtes pas sûr de vouloir vous frotter aux pirates en combat au corps à corps, donc vous optez pour une bataille aux boulets de canon.`],
+[`Foramir fait préparer l'artillerie, et quand vous êtes à portée de tir, tous les canons font feu.`],
+[`En face, le navire pirate, qui avait bien compris ce que vous comptiez faire, s'est également préparé à tirer.`],
+[`Du fait de la petite taille de votre embarcation, il n'y a que peu de canon à bord, et face au navire pirate plus gros et mieux armé, vous ne faites pas le poids. Quand votre bateau tire 5 boulets, vous en recevez le double. Le coup fatal se produit lorsque les pirates arrivent à détruire un des mâts.`],
+[`L'équipage décide de rendre les armes, et lève un drapeau blanc.`],
+[`Vous pouvez décider de vous rendre avec eux ; ou de sauter à l'eau et tenter votre chance à la nage.`],
+			],
+			[
+[`Se rendre`],
+[`Sauter à l'eau`],
+			],
+			[	// index 2
+[4],
+[5],
+			],
+
+		],	// Fin C12 >4
+		[	// C12 >5 : abordage, bateau léger (Mer)
+			[
+[`Vous êtes conscient que votre navire ne peut rivaliser avec celui des pirates en termes de puissance de feu, et décidez donc d'engager un combat au corps à corps.`],
+[`Foramir fait préparer tout l'équipage sur le pont, et dirige le bateau droit sur les pirates.`],
+[`En face, le navire pirate se prépare aussi à l'abordage, et quand les deux navires s'entrechoquent pour glisser latéralement l'un contre l'autre, un nombre trois fois plus grand d'ennemis saute à bord de votre bateau.`],
+[`Vous vous rendez vite compte que vous ne faites pas le poids, et l'équipage aussi, si bien que l'un après l'autre ils décident de rendre les armes, et lèvent les mains en l'air.`],
+[`Vous pouvez décider de vous rendre avec eux ; ou de sauter à l'eau et tenter votre chance à la nage.`],
+			],
+			[
+[`Se rendre`],
+[`Sauter à l'eau`],
+			],
+			[	// index 2
+[4],
+[5],
+			],
+
+		],	// Fin C12 >5
+		[	// C12 >6 : bataille aux canons, bateau robuste (Mer)
+			[
+[`N'étant pas un habitué des combats maritimes, vous préférez faire preuve de sûreté et optez pour une bataille aux boulets de canons.`],
+[`Foramir fait préparer l'artillerie, et quand vous êtes à portée de tir, tous vos sabords s'ouvrent, et la trentaine de canons fait feu.`],
+[`En face, le navire pirate s'attendait à une attaque d'envergure, mais pas à ce point. Et alors qu'il ne tirent qu'une dizaine de boulets, vous faites feu à volonté et les faites couler très vite.`],
+[`Les pirates demandent à se rendre, et Foramir fait monter la vingtaine de rescapés à bord de “L'albatros”. Les prisonniers sont en face de vous et tous maintenus en joue. Foramir se tourne vers vous et vous demande :`],
+[`"C'est à vous qu'advient la décision finale, Porteur d'Épée. Devons-nous les exterminer telle la vermine qu'ils sont ; ou leur laisser une chance de se repentir ?"`],
+			],
+			[
+[`Exterminer les pirates`],
+[`Laisser une chance aux pirates`],
+			],
+			[	// index 2
+[6],
+[7],
+			],
+
+		],	// Fin C12 >6
+		[	// C12 >7 : abordage, bateau robuste (Mer)
+			[
+[`Voyant le nombre que vous êtes à bord, vous êtes confiant dans vos chances de victoire au corps à corps.`],
+[`Foramir fait préparer tout l'équipage sur le pont, et dirige le bateau droit sur les pirates.`],
+[`En face, le navire pirate se prépare aussi à l'abordage, et quand les deux navires s'entrechoquent pour glisser latéralement l'un contre l'autre, le navire adverse subit déjà de bien plus gros dégâts que vous. En plus, c'est votre équipage qui prend l'initiative du combat, envahissant le pont ennemi.`],
+[`Les pirates se font submerger, et très vite ils rendent les armes. Leur bateau étant en train de sombrer, Foramir fait monter la vingtaine de rescapés à bord de “L'Albatros”.`],
+[`Les prisonniers sont en face de vous et tous maintenus en joue. Foramir se tourne vers vous et vous demande :`],
+[`"C'est à vous qu'incombe la décision finale, Porteur d'Épée. Devons-nous les exterminer telle la vermine qu'ils sont ; ou leur laisser une chance de se repentir ?"`],
+			],
+			[
+[`Exterminer les pirates`],
+[`Laisser une chance aux pirates`],
+			],
+			[	// index 2
+[6],
+[7],
+			],
+
+		],	// Fin C12 >7
+		[	// C12 >8 : Meilleur vent, bateau léger (Mer)
+			[
+[`Foramir retourne rapidement voir le timonier et le maître d'équipage pour leur donner les instructions, puis “L'Épervier” change de cap et commence à accélérer.`],
+[`Au loin, on voit que les pirates modifient également leur direction, comme prévu, dans l'espoir de vous intercepter.`],
+[`Vous passez le point d'intersection largement avant les pirates, si bien qu'ils ne tentent même pas de vous avoir aux canons. Ils continuent tout de même de vous poursuivre, mais après quelques heures il n'y a plus trace d'eux à l'horizon.`],
+[`Vous continuez sur cette lancée tout le reste de l'après-midi, histoire d'être sûr de les avoir semés.`], 
+[`En fin d'après-midi, alors que le vent a plutôt tendance à forcir, vous avez l'impression que le navire ralentit.`],
+[`Pour enquêter sur le phénomène vous pouvez : aller inspecter la cale du bateau, au cas où il y aurait une voie d'eau ; ou faire le tour du pont et inspecter la coque en observant par-dessus le bastingage, au cas où quelque chose serait accroché.`],
+			],
+			[
+[`Inspecter la cale`],
+[`Inspecter la coque`],
+			],
+			[	// index 2
+[8],
+[9],
+			],
+
+		],	// Fin C12 >8
+		[	// C12 >9 : opposé du navire pirate, bateau léger (Mer)
+			[
+[`Foramir retourne rapidement voir le timonier et le maître d'équipage pour leur donner les instructions, puis “L'Épervier” change de cap.`],
+[`Au loin, on voit que les pirates modifient également leur direction, comme prévu, dans l'espoir de vous intercepter.`],
+[`Vous avez un léger avantage de vitesse, si bien qu'il ne parvienne pas à gagner du terrain, mais vous n'arrivez pas non plus à vraiment les semer. Toute l'après-midi durant, ils vous suivent, jusqu'à ce qu'ils décident de changer de direction.`],
+[`En avaient-ils eu assez ? Ou peut-être avaient-ils repéré cette violente tempête dans laquelle vous êtes arrivé ?`],
+[`Le temps change du tout au tout. Les bourrasques de vent violent peuvent faire beaucoup de dégâts, si bien que l'on doit affaler les voiles pour ne pas risquer de perdre les mâts. Ceux qui n'ont rien à faire sur le pont doivent se mettre à l'abri, tandis que les autres doivent être attachés pour ne pas risquer de tomber à l'eau.`],
+[`Vous voulez aider à l'une ou l'autre de ces tâches, mais laquelle ?`],
+			],
+			[
+[`Aider à affaler les voiles`],
+[`Aider à attacher les matelots`],
+			],
+			[	// index 2
+[10],
+[11],
+			],
+
+		],	// Fin C12 >9
+		[	// C12 >10 : Meilleur vent, bateau robuste (Mer)
+			[
+[`Foramir retourne rapidement voir le timonier et le maître d'équipage pour leur donner les instructions, puis “L'Albatros” change de cap et commence à accélérer.`],
+[`Au loin, on voit que les pirates modifient également leur direction, comme prévu, dans l'espoir de vous intercepter.`],
+[`Ils sont beaucoup plus rapides que vous, et vous attendent. Vous décidez donc de changer de stratégie et sortez les canons. Vous ouvrez la trentaine de sabords que possède “L'Albatros”, et tout autant de canon font feu à volonté.`],
+[`Le navire pirate s'attendait à une attaque d'envergure, mais pas à ce point. Et alors qu'ils ne tirent qu'une dizaine de boulets, votre puissance de feu et bien supérieur. Très vite, ils se mettent à couler.`],
+[`Les pirates demandent à se rendre, et Foramir fait monter la vingtaine de rescapés à bord du navire, tous maintenus en joue. Foramir se tourne vers vous et vous demande :`],
+[`"C'est à vous qu'incombe la décision finale, Porteur d'Épée. Devons-nous les exterminer telle la vermine qu'ils sont ; ou leur laisser une chance de se repentir ?"`],
+			],
+			[
+[`Exterminer les pirates`],
+[`Laisser une chance aux pirates`],
+			],
+			[	// index 2
+[6],
+[7],
+			],
+
+		],	// Fin C12 >10
+		[	// C12 >11 : opposé du navire pirate, bateau robuste (Mer)
+			[
+[`Foramir retourne rapidement voir le timonier et le maître d'équipage pour leur donner les instructions, puis “L'Albatros” change de cap.`],
+[`Au loin, on voit que les pirates modifient également leur direction, comme prévu, dans l'espoir de vous intercepter.`],
+[`Ils sont beaucoup plus rapides que vous, et vous rattrapent. Vous décidez donc de changer de stratégie et sortez les canons. Vous ouvrez la trentaine de sabords que possède “L'Albatros”, et tout autant de canon font feu à volonté.`],
+[`Le navire pirate s'attendait à une attaque d'envergure, mais pas à ce point. Et alors qu'ils ne tirent qu'une dizaine de boulets, votre puissance de feu et bien supérieur. Très vite, ils se mettent à couler.`], 
+[`Les pirates demandent à se rendre, et Foramir fait monter la vingtaine de rescapés à bord du navire, tous maintenus en joue. Foramir se tourne vers vous et vous demande :`],
+[`"C'est à vous qu'incombe la décision finale, Porteur d'Épée. Devons-nous les exterminer telle la vermine qu'ils sont ; ou leur laisser une chance de se repentir ?"`],
+			],
+			[
+[`Exterminer les pirates`],
+[`Laisser une chance aux pirates`],
+			],
+			[	// index 2
+[6],
+[7],
+			],
+
+		],	// Fin C12 >11
 
 	],	// Fin Chapitre 12
 ]	// Fin  textU4
