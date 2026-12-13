@@ -2096,7 +2096,7 @@ Vous voyez deux solutions possibles : soit vous pouvez aller rejoindre Gordaz 
 [`Il vous faut penser très vite. Vous pouvez essayer d'utiliser l'Épée pour créer une ouverture ; ou bien essayer de remonter par la bouche.`],
 			],
 			[
-[`Utiliser l'Épée `],
+[`Utiliser l'Épée`],
 [`Remonter par la bouche`],
 			],
 			[	// index 2
@@ -2213,6 +2213,415 @@ Vous voyez deux solutions possibles : soit vous pouvez aller rejoindre Gordaz 
 		],	// Fin C13 >11
 
 	],	// Fin Chapitre 13
+	[	// Chapitre 14
+		[	// C14 >0 : Farfadet (Elfes) Jour
+			[
+[`Vous étiez arrivé dans un village au milieu de la forêt. Mais c'était un village formé de toutes petites maisons construites le long des arbres. C'était un village de farfadets.`],
+[`Certains transportaient du bois dans des brouettes, d'autres somnolaient dans des hamacs, tandis que d'autres encore tenaient des étals sur la place du marché.`],
+[`Tous vous ont accueilli de manière sympathique, vous offrant de drôles de champignons. Vous en avez mangé, et bien que l'effet hallucinogène soit amusant, c'est cela qui vous a donné grand soif.`],
+[`Vous savez donc pourquoi vous avez été à la rivière, mais il vous manque encore la raison pour laquelle vous êtes arrivé dans ce village.`],
+[`Des images fugaces vous reviennent, vous aviez suivi quelque chose, mais était-ce blanc ; ou rouge ?`],
+			],
+			[
+[`Blanc`],
+[`Rouge`],
+			],
+			[	// index 2
+[0],
+[2],
+			],
+
+		],	// Fin C14 >0
+		[	// C14 >1 : Farfadet (Elfes)  Nuit
+			[
+[`Vous étiez arrivé dans un village au milieu de la forêt. Mais c'était un village formé de toutes petites maisons construites le long des arbres. C'était un village de farfadets.`],
+[`Ceux-ci étaient en pleine festivité, à boire, manger, danser et chanter.`],
+[`Tous vous ont accueilli de manière sympathique, vous offrant de drôles de champignons. Vous en avez mangé, et bien que l'effet hallucinogène était amusant, c'est cela qui vous donna grand soif.`],
+[`Vous savez donc pourquoi vous avez été à la rivière, mais il vous manque encore la raison pour laquelle vous êtes arrivé dans ce village.`],
+[`Des images fugaces vous reviennent, vous aviez suivi quelque chose, mais était-ce dans les airs ; ou au sol ?`],
+			],
+			[
+[`Dans les airs`],
+[`Au sol`],
+			],
+			[	// index 2
+[1],
+[3],
+			],
+
+		],	// Fin C14 >1
+		[	// C14 >2 :  Plantes toxiques (Elfes) Jour
+			[
+[`Vous étiez arrivé dans une prairie aux fleurs gigantesques. Elles dégageaient une odeur envoûtante et très agréable. Vous ne savez pas combien de temps vous êtes resté là, mais au bout d'un moment vous vous êtes mis à tousser. L'air était toxique et avait commencé à vous assécher la gorge.`],
+[`Vous savez donc pourquoi vous avez été à la rivière avec une sensation de soif, mais il vous manque encore la raison pour laquelle vous êtes arrivé dans cette prairie.`],
+[`Des images fugaces vous reviennent, vous aviez suivi quelque chose, mais était-ce blanc ; ou rouge ?`],
+			],
+			[
+[`Blanc`],
+[`Rouge`],
+			],
+			[	// index 2
+[0],
+[2],
+			],
+
+		],	// Fin C14 >2
+		[	// C14 >3 : Insectes toxiques (Elfes) Nuit
+			[
+[`Vous étiez arrivé dans une prairie aux très hautes herbes. Pendant que vous marchiez en regardant en l'air, vous avait percuté quelque chose au sol d'où se sont envolés des dizaines de papillons de nuit.`],
+[`Vous avez observé cette nuée disperser une sorte de poudre jaunâtre. Celle-ci vous est arrivée dessus, vous empêchant de respirer correctement. Vous vous êtes mis à tousser, ce qui vous a fait baisser la tête, et découvrir ce que vous aviez percuté : le corps desséché d'un elfe.`],
+[`Vous avez alors compris pourquoi vous aviez l'impression d'avoir extrêmement soif.`],
+[`Et maintenant vous savez pourquoi vous avez été à la rivière avec une sensation de soif, mais il vous manque encore la raison pour laquelle vous êtes arrivé dans cette prairie.`],
+[`Des images fugaces vous reviennent, vous aviez suivi quelque chose, mais était-ce dans les airs ; ou au sol ?`],
+			],
+			[
+[`Dans les airs`],
+[`Au sol`],
+			],
+			[	// index 2
+[1],
+[3],
+			],
+
+		],	// Fin C14 >3
+		[	// C14 >4 :  Maison de la sorcière (Elfes) Jour
+			[
+[`Vous avez vu une vielle dame devant sa maison recouverte de lierre, elle était en train de s'occuper de son potager. Elle vous a également vu, et en souriant elle vous a fait signe de la main pour que vous vous approchiez.`],
+[`Elle vous a invité à manger, et vous vous êtes installé à sa table pendant qu'elle s'occupait de faire mijoter des légumes. Elle vous a ensuite attaqué avec une sorte de baguette magique, vous lançant un éclair. Heureusement, votre Épée sembla créer une sorte de bouclier qui fit ricocher l'éclair.`],
+[`Vous avez compris que cette vieille dame ne souhaitait pas seulement vous inviter à manger, mais souhaitait vous manger.`],
+[`Profitant de la diversion que l'éclair ricoché semblait avoir créé dans son esprit, vous avez fui la vieille dame.`],
+[`Et maintenant vous savez pourquoi vous étiez en train de courir à la rivière, mais il vous manque encore la raison pour laquelle vous êtes arrivé là en premier lieu.`],
+[`Des images fugaces vous reviennent, vous aviez suivi quelque chose, mais était-ce blanc ; ou rouge ?`],
+			],
+			[
+[`Blanc`],
+[`Rouge`],
+			],
+			[	// index 2
+[0],
+[2],
+			],
+
+		],	// Fin C14 >4
+		[	// C14 >5 :  Maison de la sorcière (Elfes) Nuit
+			[
+[`Vous êtes arrivé devant une vielle maison recouverte de lierre. Il s'en dégageait une odeur alléchante, et vous êtes entré dans la maison.`],
+[`Une marmite mijotait dans la cheminée, et vous vous en êtes approché dans l'espoir d'en goûter le contenu. Une vielle dame est sortie d'une autre pièce, et a commencé à vous crier dessus, donc vous avez pris la fuite.`],
+[`Et maintenant vous savez pourquoi vous étiez en train de courir à la rivière, mais il vous manque encore la raison pour laquelle vous êtes arrivé là en premier lieu.`],
+[`Des images fugaces vous reviennent, vous aviez suivi quelque chose, mais était-ce dans les airs ; ou au sol ?`],
+			],
+			[
+[`Dans les airs`],
+[`Au sol`],
+			],
+			[	// index 2
+[1],
+[3],
+			],
+
+		],	// Fin C14 >5
+		[	// C14 >6 :  Sanglier sanguinaire (Elfes) Jour
+			[
+[`Vous êtes arrivé dans une petite clairière où une énorme créature était en train de creuser le sol à l'aide de son museau. Elle s'est retourné vers vous. C'était un sanglier de deux mètres de haut, aux yeux injectés de sang.`],
+[`Il a commencé à vous foncer dessus, et vous avez évidemment pris la fuite.`],
+[`Maintenant vous savez pourquoi vous étiez en train de courir à la rivière, mais il vous manque encore la raison pour laquelle vous êtes arrivé là en premier lieu.`],
+[`Des images fugaces vous reviennent, vous aviez suivi quelque chose, mais était-ce blanc ; ou rouge ?`],
+			],
+			[
+[`Blanc`],
+[`Rouge`],
+			],
+			[	// index 2
+[0],
+[2],
+			],
+
+		],	// Fin C14 >6
+		[	// C14 >7 :  Sanglier sanguinaire (Elfes) Nuit
+			[
+[`Vous êtes arrivé dans une petite clairière où se trouvait une énorme créature en train de dormir bruyamment. Vous ne souhaitiez pas la réveiller et avez donc longé les arbres, mais en frôlant l'un d'eux celui-ci vous a attrapé.`],
+[`Vous avez crié en vous débattant, pendant que l'arbre vous avalait dans son tronc. Tout ce bruit a réveillé la créature, qui a chargé l'arbre et l'a fracassé, vous libérant par la même occasion.`],
+[`Vous avez vu qu'il s'agissait d'un énorme sanglier de deux mètres de haut, aux yeux injectés de sang. Il vous a également vu, et vous avez pris la fuite avant qu'il ne commence à vous foncer dessus.`],
+[`Et maintenant vous savez pourquoi vous étiez en train de courir à la rivière, mais il vous manque encore la raison pour laquelle vous êtes arrivé là en premier lieu.`],
+[`Des images fugaces vous reviennent, vous aviez suivi quelque chose, mais était-ce dans les airs ; ou au sol ?`],
+			],
+			[
+[`Dans les airs`],
+[`Au sol`],
+			],
+			[	// index 2
+[1],
+[3],
+			],
+
+		],	// Fin C14 >7
+		[	// C14 >8 : Fouillez Tombeau (Nains)
+			[
+[`Pendant que les nains étudient les objets du tombeau, vous faites le tour de la salle dans l'espoir de trouver une porte secrète.`],
+[`À un moment, vous sentez une sorte de courant d'air. Vous demandez de l'aide aux nains pour vous aider à déplacer une grosse armoire, et derrière se trouve l'entrée d'un tunnel.`],
+[`Vous l'empruntez et marchez un moment dans le noir, puis vous commencez à voir des cristaux luminescents incrustés dans la roche. Plus vous avancez, et plus ceux-ci sont nombreux et de plus en plus gros, si bien qu'à partir d'un moment vous y voyez comme en plein jour.`],
+[`Vous arrivez à une intersection, et vous avez la possibilité de prendre une pente montante ; ou une pente descendante.`],
+			],
+			[
+[`La pente montante`],
+[`La pente descendante`],
+			],
+			[	// index 2
+[4],
+[5],
+			],
+
+		],	// Fin C14 >8
+		[	// C14 >9 : Fouille Salle de la Statue (Nains)
+			[
+[`Pendant que les nains étudient les objets du tombeau, vous retournez dans la salle de la statue, dans l'espoir de trouver une possible porte secrète.`],
+[`En longeant les murs, vous arrivez sur une grosse fissure, et en regardant dedans vous avez l'impression de voir une lumière au loin.`],
+[`Vous appelez les nains pour qu'ils vous aident à détruire le mur, ce qui laisse place à l'entrée d'un tunnel dont vous voyez effectivement une lumière au fond.`],
+[`Vous avancez, et tombez sur une torche murale.`],
+[`"Une torche gobeline." grogne Lagorad.`],
+[`Vous arpentez donc un dédale de tunnels gobelins, et espérez ne pas tomber sur eux. `],
+[`Finalement, alors que vous êtes dans un croisement de tunnel en “T”, vous voyez une patrouille de gobelins filez de droite à gauche face à vous. Vous pouvez décider de les suivre, ou d'aller à l'opposée.`],
+			],
+			[
+[`Suivre les gobelins`],
+[`Aller à l'opposée`],
+			],
+			[	// index 2
+[6],
+[7],
+			],
+
+		],	// Fin C14 >9
+		[	// C14 >10 : S'abriter Tombeau (Nains)
+			[
+[`Avec Kruto, vous foncez vers la porte défoncée, et arrivez dans le Tombeau du Roi Kurin III, comme vous en informe le nain. La statue frappe le mur, mais ne semble pas réussir à entrer dans votre salle. Lagorad arrive à se faufiler entre les jambes de la statue, transportant un Gordaz pas très en forme, mais vivant, ce qui est déjà une bonne nouvelle.`],
+[`La statue continue de vouloir rentrer dans le Tombeau, et vous y êtes enfermé car cela semble être un cul-de-sac. Vous vous mettez à chercher un possible passage secret, votre seule chance de vous en sortir.`],
+[`À un moment, pendant que vous longez les murs, vous sentez une sorte de courant d'air. Vous demandez de l'aide aux nains pour vous aider à déplacer une grosse armoire, et derrière se trouve l'entrée d'un tunnel.`],
+[`Vous l'empruntez et marchez un moment dans le noir, puis vous commencez à voir des cristaux luminescents incrustés dans la roche. Plus vous avancez, et plus ceux-ci sont nombreux et de plus en plus gros, si bien qu'à partir d'un moment vous y voyez comme en plein jour.`],
+[`Vous arrivez à une intersection, et vous avez la possibilité de prendre une pente montante ; ou une pente descendante.`],
+			],
+			[
+[`La pente montante`],
+[`La pente descendante`],
+			],
+			[	// index 2
+[0],
+[2],
+			],
+
+		],	// Fin C14 >10
+		[	// C14 >11 : S'évader faille murale (Nains)
+			[
+[`Avec Kruto, vous foncez rejoindre Gordaz. Votre course attire la statue qui commence à taper le mur. Lagorad profite de la diversion pour vous rejoindre en passant sous les jambes de la statue.`],
+[`Vous êtes à l'entrée d'un tunnel dont vous voyez une lumière au fond, et décidez d'y avancer pour vous éloigner de la statue. À un moment, vous tombez sur une torche murale.`],
+[`"Une torche gobeline." grogne Lagorad.`],
+[`Vous arpentez donc un dédale de tunnels gobelins, et espérez ne pas tomber sur eux.`],
+[`Finalement, alors que vous êtes dans un croisement de tunnel en “T”, vous voyez une patrouille de gobelins filez de droite à gauche face à vous. Vous pouvez décider de les suivre, ou d'aller à l'opposée.`],
+			],
+			[
+[`Suivre les gobelins`],
+[`Aller à l'opposée`],
+			],
+			[	// index 2
+[6],
+[7],
+			],
+
+		],	// Fin C14 >11
+		[	// C14 >12 : Utiliser l'Épée (Atlante)
+			[
+[`Vous essayez de dégainer l'Épée, mais elle est coincée dans son fourreau. Par contre, vous savez qu'elle peut faire des choses extraordinaires, donc vous vous concentrez pour tenter d'exploiter ses capacités.`],
+[`Après plusieurs secondes, rien ne se passe, et vous sentez que vous commencez à perdre connaissance. D'un coup, une onde de choc sort de l'Épée, oblitérant le flanc du cachalot et remplissant d'eau là où vous vous trouvez.`],
+[`Vous sortez du cachalot en nageant par cette ouverture et vous retrouvez face à des créatures humanoïdes, armées de tridents pointés vers vous. Elles n'ont pas l'air content, mais ce n'est pas votre priorité, car vous allez bientôt vous noyer. Vous remettez votre Épée à la ceinture, et commencez à remonter à la surface.`],
+[`Les créatures vous attrapent, et l'une d'elles vous souffle une bulle d'air qui vous entoure la tête, vous permettant de respirer sous l'eau. Puis, vous entendez dans votre tête :`],
+[`"Pardonnez-nous pour cet accueil, Porteur d'Épée, mais nous ne vous avons pas reconnu tout de suite. C'est un honneur pour le peuple Atlante de vous rencontrer."`],
+[`Les Atlantes font toucher leurs doigts et abaissent la tête, puis la voix dans votre tête reprend :`],
+[`"Nous déplorons que vous ayez eu à tuer ce cachalot, mais son sacrifice est acceptable en échange de votre vie, et le sauvetage de la planète. Notre Roi serait enchanté de pouvoir vous rencontrer, si vous le voulez bien."`],
+			],
+			[
+[`Rencontrer le roi des Océans`],
+[`Refuser`],
+			],
+			[	// index 2
+[8],
+[9],
+			],
+
+		],	// Fin C14 >12
+		[	// C14 >13 : Remonter par la bouche (Atlante)
+			[
+[`Vous essayez de remonter par là où vous êtes arrivé, mais les prises ne sont pas très bonnes, en plus d'être glissantes. Heureusement, le cachalot semble avoir une sorte de hoquet, ou de toux, ce qui vous aide à ressortir par sa bouche.`],
+[`À la sortie, vous vous retrouvez face à des créatures humanoïdes, armées de tridents pointés vers vous. Elles n'ont pas l'air content, mais ce n'est pas votre priorité, car vous allez bientôt vous noyer. Vous commencez à remonter à la surface, mais les créatures vous attrapent, et l'une d'elles vous souffle une bulle d'air qui vous entoure la tête, vous permettant de respirer sous l'eau. Puis, vous entendez dans votre tête :`],
+[`"Pardonnez-nous pour cet accueil, Porteur d'Épée, mais nous ne vous avons pas reconnu tout de suite. C'est un honneur pour le peuple Atlante de vous rencontrer."`],
+[`Les Atlantes font toucher leurs doigts et abaissent la tête, puis la voix dans votre tête reprend :`],
+[`"Notre Roi serait enchanté de pouvoir vous rencontrer, si vous le voulez bien."`],
+			],
+			[
+[`Rencontrer le roi des Océans`],
+[`Refuser`],
+			],
+			[	// index 2
+[8],
+[9],
+			],
+
+		],	// Fin C14 >13
+		[	// C14 >14 : Par la jungle (île)
+			[
+[`La jungle ne vous fait pas peur, au contraire, donc vous informez le Capitaine que c'est la direction que vous avez choisie.`],
+[`Vous partez donc, accompagné par les pirates et votre équipage. Le terrain n'est pas facile d'accès, la jungle est dense, mais vous arrivez quand même à avancer.`],
+[`La jungle est un milieu bruyant, et où vous vous sentez toujours épié, mais là cette sensation est d'autant plus intense que ça doit être le cas.`],
+[`Vous vous arrêtez un moment au bord d'une cascade pour vous rafraîchir, et alors que vous relevez la tête après avoir bu, vous voyez une énorme créature se déplacer en rampant. C'est un serpent gigantesque, dans l'épaisseur doit dépasser les deux mètres.`],
+[`Vous ne savez pas trop si vous devez crier ; ou plutôt avertir discrètement Foramir.`],
+			],
+			[
+[`Crier`],
+[`Avertir Foramir`],
+			],
+			[	// index 2
+[10],
+[11],
+			],
+
+		],	// Fin C14 >14
+		[	// C14 >15 : Par la plage (île)
+			[
+[`Comme on vous laisse le choix, vous préférez éviter la Jungle le plus possible, donc vous informez le Capitaine que vous allez passer par la plage.`],
+[`À peine avez-vous commencé à marcher, que des dizaines de crabes sortent du sable et vous foncent dessus. Ils grimpent sur les pirates et certains de vos matelots, et commencent à les déchiqueter. Vous et quelques autres personnes autour de vous, dont Foramir, semblez immunisés, peut-être grâce à l'Épée qui crée une barrière magique quelconque.`],
+[`Vous vous éloignez du carnage et des cries d'agonies, mais vous vous retrouvez face à un crabe géant qui s'apprête à vous asséner un coup de pince.`],
+[`Vous pouvez tenter de passer entre ses pattes ; ou d'esquiver le coup pour grimper dans un arbre.`],
+			],
+			[
+[`Passer entre ses pattes `],
+[`Grimper dans un arbre`],
+			],
+			[	// index 2
+[12],
+[13],
+			],
+
+		],	// Fin C14 >15
+		[	// C14 >16 : Explorer l'île du Démon (île)
+			[
+[`Vous avez bien envie d'aller voir ce fameux Temple, vous partez donc dans la jungle, accompagné des pirates et de votre équipage. Le terrain n'est pas facile d'accès, la jungle est dense, mais vous arrivez quand même à avancer.`],
+[`La jungle est un milieu bruyant, et où vous vous sentez toujours épié, mais là cette sensation est d'autant plus intense que ça doit être le cas.`],
+[`Vous vous arrêtez un moment au bord d'une cascade pour vous rafraîchir, et alors que vous relevez la tête après avoir bu, vous voyez une énorme créature se déplacer en rampant. C'est un serpent gigantesque, dans l'épaisseur doit dépasser les deux mètres.`],
+[`Vous ne savez pas trop si vous devez crier ; ou plutôt avertir discrètement Foramir.`],
+			],
+			[
+[`Crier`],
+[`Avertir Foramir`],
+			],
+			[	// index 2
+[10],
+[11],
+			],
+
+		],	// Fin C14 >16
+		[	// C14 >17 : Repartir pour Anck-Maär (Mer)
+			[
+[`Vous n'avez pas de temps à perdre en exploration, le Roi-Sorcier vous attend à  Anck-Maär. Vous laissez donc les pirates sur la plage et repartez.`],
+[`Alors que vous avez commencé à vous éloigner, vous voyez les pirates se faire attaquer par une nuée de crabes qui semblent les déchiqueter. Vous entendez leurs cries d'agonies malgré la distance, et comme si cela ne suffisait pas, un crabe géant arrive également sur la scène.`],
+[`Vous détournez le regard, vous demandant si il aurait été plus humain de simplement les laisser sombrer avec leur navire..`],
+[`Vous avancez plutôt bien le reste de la journée, mais à un moment vous avez l'impression d'être freiné. `],
+[`Vous longez le bastingage pour regarder si il n'y a rien d'accroché à la coque, mais vous n'avez pas le temps de faire tout le tour du bateau, car un énorme tentacule vient s'écraser contre le navire, et l'entourer de bâbord à tribord. D'autres tentacules viennent rejoindre le premier, compressant la coque et entraînant le bateau dans les profondeurs.`],
+[`Tous les gens sur le pont paniquent, et vous-même ne savez pas trop quoi faire dans cette situation. Vous décidez de monter en haut du mât, et vous courez vers les haubans pour aller le plus haut possible, votre priorité étant de mettre le plus de distance entre vous et le poulpe géant.`],
+[`Alors que vous êtes au sommet, avec quelques autres matelots, à regarder le bateau sombrer sans aucune chance de vous en sortir, vous entendez des cris stridents vous arriver dessus. Vous apercevez des formes d'oiseaux géants arriver sur vous : peut-être des aigles géants ?`],
+[`Non, vous avez juste le temps de comprendre que ce sont des harpies qui vous foncent dessus avant que l'une d'elles ne vous agrippe avec ses serres.`],
+[`Elle vous emporte loin du bateau et du kraken qui continue sa destruction, et vous voyez une dernière fois Foramir, encore sur le pont, en train d'essayer de couper un des tentacules avec son épée.`],
+[`Les harpies vous déposent, vous et d'autres matelots, dans leurs nids. Vous regardez autour de vous, et vous semblez être sur des pics rocheux, au-dessus de la mer, mais proche des côtes.`],
+[`Les harpies repartent en direction du bateau, peut-être pour récupérer d'autres matelots à donner à leurs petits, que vous voyez sortir de derrière leurs cachettes.`],
+[`Vous ne voulez pas attendre que les adultes reviennent pour découvrir ce qu'elles comptent faire de vous, il vous faut vous échapper.`],
+[`Vous voyez deux possibilités : soit vous essayez de désescalader le pic rocheux ; soit vous empoignez une des petites harpies et vous en servez comme d'un deltaplane.`],
+			],
+			[
+[`Désescalader `],
+[`Faire du deltaplane`],
+			],
+			[	// index 2
+[12],
+[13],
+			],
+
+		],	// Fin C14 >17
+		[	// C14 >18 : Aller voir les mystérieux humanoïdes (Atlante)
+			[
+[`Vous nagez vers les créatures, et à votre approche, celles-ci plongent sous l'eau. Vous les suivez et vous vous retrouvez face à des tridents pointés vers vous.`],
+[`Elles n'ont pas l'air content, donc vous décidez de remonter à la surface, mais les créatures vous attrapent, et l'une d'elles vous souffle une bulle d'air qui vous entoure la tête, vous permettant de respirer sous l'eau. Puis, vous entendez dans votre tête :`],
+[`"Pardonnez-nous pour cet accueil, Porteur d'Épée, mais nous ne vous avons pas reconnu tout de suite. C'est un honneur pour le peuple Atlante de vous rencontrer."`],
+[`Les Atlantes font toucher leurs doigts et abaissent la tête, puis la voix dans votre tête reprend :`],
+[`"Notre Roi serait enchanté de pouvoir vous rencontrer, si vous le voulez bien."`],
+			],
+			[
+[`Rencontrer le roi des Océans`],
+[`Refuser`],
+			],
+			[	// index 2
+[8],
+[9],
+			],
+
+		],	// Fin C14 >18
+		[	// C14 >19 : Revenir sur le bateau (Mer)
+			[
+[`Vous revenez vers le bateau, mais celui-ci est malmené par la tempête et sombre sous vos yeux.`],
+[`Des rescapés s'accrochent à des planches de bois, et vous les rejoignez. Vous dérivez un moment, et vous vous échouez sur la côte.`],
+[`Vous êtes sur une plage, toujours en pleine tempête, et vous pouvez soit : longer les falaises ; ou tenter de les escalader.`],
+			],
+			[
+[`Longer les falaises`],
+[`Escalader les falaises`],
+			],
+			[	// index 2
+[0],
+[2],
+			],
+
+		],	// Fin C14 >19
+		[	// C14 >20 : Monter en haut du mât (Mer)
+			[
+[`Vous courez vers les haubans pour monter en haut du mat, votre priorité étant de mettre le plus de distance entre vous et le poulpe géant.`],
+[`Alors que vous êtes au sommet, avec quelques autres matelots, à regarder le bateau sombrer sans aucune chance de vous en sortir, vous entendez des cris stridents vous arriver dessus. Vous apercevez des formes d'oiseaux géants arriver sur vous : peut-être des aigles géants ?`],
+[`Non, vous avez juste le temps de comprendre que ce sont des harpies qui vous foncent dessus avant que l'une d'elles ne vous agrippe avec ses serres.`],
+[`Elle vous emporte loin du bateau et du kraken qui continue sa destruction, et vous voyez une dernière fois Foramir, encore sur le pont, en train d'essayer de couper un des tentacules avec son épée.`],
+[`Les harpies vous déposent, vous et d'autres matelots, dans leurs nids. Vous regardez autour de vous, et vous semblez être sur des pics rocheux, au-dessus de la mer, mais proche des côtes.`],
+[`Les harpies repartent en direction du bateau, peut-être pour récupérer d'autres matelots à donner à leurs petits, que vous voyez sortir de derrière leurs cachettes.`],
+[`Vous ne voulez pas attendre que les adultes reviennent pour découvrir ce qu'elles comptent faire de vous, il vous faut vous échapper.`],
+[`Vous voyez deux possibilités : soit vous essayez de désescalader le pic rocheux ; soit vous empoignez une des petites harpies et vous en servez comme d'un deltaplane.`],
+			],
+			[
+[`Désescalader `],
+[`Faire du deltaplane`],
+			],
+			[	// index 2
+[12],
+[13],
+			],
+
+		],	// Fin C14 >20
+		[	// C14 >21 : Prendre un canot de sauvetage (Mer)
+			[
+[`Vous vous dirigez vers les canots, mais ils ont tous été détruits, du coup vous courez vers les haubans pour monter en haut du mat, votre priorité étant de mettre le plus de distance entre vous et le poulpe géant.`],
+[`Alors que vous êtes au sommet, avec quelques autres matelots, à regarder le bateau sombrer sans aucune chance de vous en sortir, vous entendez des cris stridents vous arriver dessus. Vous apercevez des formes d'oiseaux géants arriver sur vous : peut-être des aigles géants ?`],
+[`Non, vous avez juste le temps de comprendre que ce sont des harpies qui vous foncent dessus avant que l'une d'elles ne vous agrippe avec ses serres.`],
+[`Elle vous emporte loin du bateau et du kraken qui continue sa destruction, et vous voyez une dernière fois Foramir, encore sur le pont, en train d'essayer de couper un des tentacules avec son épée.`],
+[`Les harpies vous déposent, vous et d'autres matelots, dans leurs nids. Vous regardez autour de vous, et vous semblez être sur des pics rocheux, au-dessus de la mer, mais proche des côtes.`],
+[`Les harpies repartent en direction du bateau, peut-être pour récupérer d'autres matelots à donner à leurs petits, que vous voyez sortir de derrière leurs cachettes.`],
+[`Vous ne voulez pas attendre que les adultes reviennent pour découvrir ce qu'elles comptent faire de vous, il vous faut vous échapper.`],
+[`Vous voyez deux possibilités : soit vous essayez de désescalader le pic rocheux ; soit vous empoignez une des petites harpies et vous en servez comme d'un deltaplane.`],
+			],
+			[
+[`Désescalader `],
+[`Faire du deltaplane`],
+			],
+			[	// index 2
+[12],
+[13],
+			],
+
+		],	// Fin C14 >21
+
+	],	// Fin Chapitre 14
 ]	// Fin  textU4
 
 
