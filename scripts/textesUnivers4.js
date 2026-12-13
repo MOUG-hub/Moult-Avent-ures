@@ -1764,8 +1764,8 @@ Vous marchez plusieurs heures, avant que vous arriviez au lieu de rendez-vous et
 [`Chuter dans la rivière`],
 			],
 			[	// index 2
-[0, "jour"],
-[2, "jour"],
+[0],
+[1],
 			],
 
 		],	// Fin C12 >0
@@ -1784,8 +1784,8 @@ Vous marchez plusieurs heures, avant que vous arriviez au lieu de rendez-vous et
 [`Chuter dans l'eau`],
 			],
 			[	// index 2
-[0, "jour"],
-[2, "jour"],
+[0],
+[1],
 			],
 
 		],	// Fin C12 >1
@@ -1987,6 +1987,232 @@ Vous marchez plusieurs heures, avant que vous arriviez au lieu de rendez-vous et
 		],	// Fin C12 >11
 
 	],	// Fin Chapitre 12
+	[	// Chapitre 13
+		[	// C13 >0 : Glisser dans la rivière (Elfes)
+			[
+[`Vous arrivez à revenir mentalement en arrière, à un moment où vous étiez encore dans la forêt.`],
+[`Vous vous souvenez d'une grande sensation de soif, bien que vous ne vous souveniez pas de la raison.`],
+[`Vous avez trouvé la rivière, et alors que vous avez mis la tête dans l'eau pour prendre de grandes lampées, vous avez glissé dans la rivière.`],
+[`C'est un bon début, mais il vous faut encore remonter plus loin, en vous posant la question de pourquoi vous étiez autant assoiffé : était-ce à cause de quelque chose que vous avez ingéré ; ou quelque chose d'inhalé peut-être ?`],
+			],
+			[
+[`Quelque chose d'ingéré`],
+[`Quelque chose d'inhalé`],
+			],
+			[	// index 2
+[0, "jour"],
+[2, "jour"],
+			],
+
+		],	// Fin C13 >0
+		[	// C13 >1 : Chuter dans la rivière (Elfes)
+			[
+[`Vous arrivez à revenir mentalement en arrière, à un moment où vous étiez encore dans la forêt.`], 
+[`Vous vous souvenez être en train de courir, bien que vous ne vous souveniez pas de la raison.`],
+[`Vous avez voulu traverser un cours d'eau en passant sur un tronc d'arbre servant de passerelle, mais celui-ci était glissant et vous avez chuté dans la rivière.`],
+[`C'est un bon début, mais il vous faut encore remonter plus loin, en vous posant la question de pourquoi vous étiez en train de fuir : était-ce à cause de la rencontre avec une personne ; ou avec une créature ?`],
+			],
+			[
+[`Rencontre avec une personne`],
+[`Rencontre avec une créature`],
+			],
+			[	// index 2
+[4, "jour"],
+[6, "jour"],
+			],
+
+		],	// Fin C13 >1
+		[	// C13 >2 : Mêmes Portes (Nains)
+			[
+[`
+(Vous ouvrez la porte et arrivé dans une large salle. Face à vous se trouve une statue de nain géante en métal, qui semble monter la garde de la porte à sa gauche.
+Les trois nains vous ont rejoint et observent la pièce, ébahis. Lagorad se dirige ensuite vers la porte pour l'ouvrir, et rentrer dans la pièce suivante. Vous le rejoignez pour vous retrouvez dans un tombeau rempli de trésors.
+"Le Tombeau du Roi Kurin III..." vous dit Lagorad, le souffle coupé. Les nains se mettent une fois à observer tous les objets, mais ce que vous observez vous : c'est que vous êtes dans un cul-de-sac.
+Les nains étant occupés, vous prenez l'initiative de chercher vous-même une solution. Il se pourrait qu'un passage soit dissimulé quelque part, et dans ce cas vous avez le choix de soit le chercher dans ce tombeau ; soit dans la salle de la statue.
+`],
+			],
+			[
+[`Le tombeau`],
+[`La salle de la statue`],
+			],
+			[	// index 2
+[8],
+[9],
+			],
+
+		],	// Fin C13 >2
+		[	// C13 >3 : Différentes Portes (Nains)
+			[
+[`"
+(Vous ouvrez la porte et arrivé dans une large salle. Face à vous se trouve une statue de nain géante en métal, qui semble monter la garde de la porte à sa gauche.
+Les trois nains vous ont rejoint et observent la pièce, ébahis. Lagorad se dirige ensuite vers la porte pour l'ouvrir, mais celle-ci est fermée. Alors qu'il l'observe pour comprendre ce qui bloque, vous voyez que la statue s'anime. 
+Vous prévenez Lagorad, et celui-ci arrive juste à temps à esquiver le coup porté par la statue, qui détruit la porte. Par contre, il se retrouve bloqué dans l'angle, et la statue s'approche de lui. Gordaz et Kruto sortent leurs haches et vont attaquer les molets de la statue, et celle-ci s'arrête. Elle se retourne et d'un mouvement extrêmement vif pour sa taille, elle donne un coup que Kruto esquive d'une roulade, mais qui envoit Gordaz si fort dans le mur opposé que le nain le traverse.
+La situation n'est clairement pas à votre avantage. Il vous faut réfléchir vite.
+Vous voyez deux solutions possibles : soit vous pouvez aller rejoindre Gordaz ; soit vous pouvez aller dans la salle dont la porte a été détruite.
+`],
+			],
+			[
+[`Rejoindre Gordaz`],
+[`Entrez dans la salle`],
+			],
+			[	// index 2
+[10],
+[11],
+			],
+
+		],	// Fin C13 >3
+		[	// C13 >4 : Se rendre (Mer)
+			[
+[`Vous levez les mains avec le reste de votre équipage. Les pirates vous rassemblent en ligne et vous inspectent. Celui qui semble être le Capitaine finit par dire :`],
+[`"Oui, ça fera de bons boucliers humains, au cas où les choses tournent mal sur l'île."`],
+[`"Excusez-moi, mais sur quelle île allons-nous ?" demande Foramir à côté de vous.`],
+[`"L'Île du Démon !" répond le Capitaine.`],
+[`"Cette île n'est censée être qu'une légende... mais si elle existe, cela voudrait dire que vous êtes après la relique de Ixarós, dans son Temple au milieu de la jungle et gardé par des choses surnaturelles." dit Foramir, ce qui semble surprendre le Capitaine.`],
+[`"Vous semblez curieusement bien informé, et je ne saurais dire si connaître ce qui vous attend est une bonne ou une mauvaise chose.." finit par dire le Capitaine, avant d'aller dans sa cabine.`],
+[`L'équipage de “L'Épervier” est mis en geôle le temps du voyage. À l'arrivée sur la petite île, une fois que le bateau a jeté l'ancre dans la crique, tout le monde descend à terre.`],
+[`À l'instant où vous posez le pied sur l'île, une sensation étrange vous envahit, et personne autour de vous ne semble à l'aise. Même le Capitaine ne paraît pas exactement sûr de la direction à prendre. Il réfléchit un moment, puis dit :`],
+[`"Après tout, c'est vous qui allez subir les conséquences, donc autant que la décision vous revienne. Il y a deux solutions pour atteindre le Temple : soit on prend à travers la jungle, c'est tout droit, mais on ne sait quels genres de bestioles on va croiser ; ou alors on peut longer la plage pour contourner au maximum la jungle."`],
+[`Foramir se tourne vers vous, attendant que vous preniez la décision.`],
+			],
+			[
+[`Par la jungle`],
+[`Par la plage`],
+			],
+			[	// index 2
+[14],
+[15],
+			],
+
+		],	// Fin C13 >4
+		[	// C13 >5 : Sauter à l'eau (Mer)
+			[
+[`Ces pirates se souviendront de ce jour comme celui où ils auront failli vous attraper.`],
+[`Vous courez du côté opposé au bateau pirate et plongez dans l'eau. Vous restez en apnée aussi longtemps que possible pour vous éloigner en étant caché sous la surface, et quand vous remontez pour respirer, vous voyez que personne ne vous suit.`],
+[`Vous continuez à nager, en pensant au fait que, dans votre monde aussi, de nombreux marins ne savaient pas nager à une certaine époque, notamment parce qu'ils avaient peur de ce qui pouvait se trouver sous l'eau.`],
+[`Au bout d'un moment, vous commencez à fatiguer, et vous faites la planche pour vous reposer.`],
+[`Vous sentez comme des vibrations dans l'eau, vous regardez tout autour de vous, mais il n'y a rien. Vous plongez la tête pour regarder sous l'eau, et une ombre énorme semble vous arriver dessus.`],
+[`Vous nagez le plus vite possible pour vous écarter de sa trajectoire, mais pas assez vite malheureusement. Un cachalot vous gobe, tout cru, et vous descendez le long de son gosier pour arriver dans une première poche de digestion, heureusement sans suc gastrique.`],
+[`Vous êtes enfermé là, vivant, mais plus pour très longtemps. Si ce n'est pas la digestion qui vous tuera, ce sera l'asphyxie, car ce n'est pas de l'oxygène qui se trouve dans l'estomac du cachalot..`],
+[`Il vous faut penser très vite. Vous pouvez essayer d'utiliser l'Épée pour créer une ouverture ; ou bien essayer de remonter par la bouche.`],
+			],
+			[
+[`Utiliser l'Épée `],
+[`Remonter par la bouche`],
+			],
+			[	// index 2
+[12],
+[13],
+			],
+
+		],	// Fin C13 >5
+		[	// C13 >6 : Exterminer les pirates (Mer)
+			[
+[`Vous n'avez pas de temps à perdre avec ces raclures, qui ont coûté la vie à nombre de braves gens. Foramir hoche la tête :`],
+[`"C'est un choix respectable." dit il. Puis, alors que “L'Albatros” reprend sa route, il fait jeter tous les pirates par-dessus bord, les laissant à leur sort.`],
+[`"Maudit que vous soyez, tous autant que vous êtes !" crie celui qui devait être le Capitaine des pirates, avant de lui aussi finir à l'eau.`],
+[`À la base, vous n'êtes pas trop dans les malédictions, mais à la fin de l'après-midi, vous n'êtes plus si sûr. Alors que vous avez l'impression d'être ralenti par quelque chose, un énorme tentacule vient s'écraser contre le navire, et l'entourer de bâbord à tribord. D'autres tentacules viennent rejoindre le premier, compressant la coque et entraînant le bateau dans les profondeurs.`],
+[`Tous les gens sur le pont paniquent, et vous-même ne savez pas trop quoi faire dans cette situation. Vous pouvez peut-être essayer de monter en haut du mât ; ou de prendre un canot de sauvetage.`],
+			],
+			[
+[`Monter en haut du mât`],
+[`Prendre un canot de sauvetage`],
+			],
+			[	// index 2
+[20],
+[21],
+			],
+
+		],	// Fin C13 >6
+		[	// C13 >7 : Laisser une chance aux pirates (Mer)
+			[
+[`Vous choisissez la miséricorde, et Foramir hoche la tête. Il vous dit :`],
+[`"C'est un choix sage, mais nous ne pouvons toutefois pas les amener avec nous à Anck-Maär."`],
+[`À ce moment, l'homme de la vigie crie :`],
+[`"Île droit devant !"`],
+[`"C'est bizarre, je ne sais quelle est cette île qui ne figure sur aucune carte.." dit Foramir.`],
+[`"C'est l'Île du Démon !" répond celui qui devait être le Capitaine des pirates.`],
+[`"Mais cette île n'est censée être qu'une légende... si elle existe, cela voudrait dire que le Temple d'Ixarós également." dit Foramir, pensif.`],
+[`“L'Albatros” prend la direction de l'île du Démon, et après avoir jeté l'ancre dans la crique, tout le monde descend à terre.`],
+[`À l'instant où vous posez le pied sur l'île, une sensation étrange vous envahit, et personne autour de vous ne semble à l'aise.`],
+[`"Je sais que nous sommes attendus par le Roi-Sorcier", vous dit Foramir. "Mais si vous le souhaitez, avant de laisser les pirates ici, nous pouvons aller explorer l'île à la recherche de ce Temple, et ce qu'il renferme."`],
+			],
+			[
+[`Explorer l'île du Démon`],
+[`Repartir pour Anck-Maär`],
+			],
+			[	// index 2
+[16],
+[17],
+			],
+
+		],	// Fin C13 >7
+		[	// C13 >8 : Inspecter la cale (Mer)
+			[
+[`Vous descendez inspecter la cale, mais vous ne voyez aucun indice d'un trou dans la coque.`],
+[`Vous remontez sur le pont, juste à temps pour voir un énorme tentacule venir s'écraser contre le navire, et l'entourer de bâbord à tribord. D'autres tentacules viennent rejoindre le premier, compressant la coque et entraînant le bateau dans les profondeurs.`],
+[`Tous les gens sur le pont paniquent, et vous-même ne savez pas trop quoi faire dans cette situation. Vous pouvez peut-être essayer de monter en haut du mât ; ou de prendre un canot de sauvetage.`],
+			],
+			[
+[`Monter en haut du mât`],
+[`Prendre un canot de sauvetage`],
+			],
+			[	// index 2
+[20],
+[21],
+			],
+
+		],	// Fin C13 >8
+		[	// C13 >9 : Inspecter la coque (Mer)
+			[
+[`Vous longez le bastingage, mais vous n'avez pas le temps de faire tout le tour du bateau, car un énorme tentacule vient s'écraser contre le navire, et l'entourer de bâbord à tribord. D'autres tentacules viennent rejoindre le premier, compressant la coque et entraînant le bateau dans les profondeurs.`],
+[`Tous les gens sur le pont paniquent, et vous-même ne savez pas trop quoi faire dans cette situation. Vous pouvez peut-être essayer de monter en haut du mât ; ou de prendre un canot de sauvetage.`],
+			],
+			[
+[`Monter en haut du mât`],
+[`Prendre un canot de sauvetage`],
+			],
+			[	// index 2
+[20],
+[21],
+			],
+
+		],	// Fin C13 >9
+		[	// C13 >10 : Aider à affaler les voiles (Mer)
+			[
+[`Vous décidez de grimper au mât le long des haubans, et une fois que vous êtes au niveau des vergues pour y attacher les voiles, une violente secousse vous éjecte dans l'eau.`],
+[`Après être remonté à la surface, vous nagez maintenant pour votre survie dans une mer déchaînée. Vous avez du mal à vous orienter, ne voyant pas trop où se trouve le bateau au milieu des vagues de plus de trois mètres.`],
+[`Soudain, grâce à la lumière d'un éclair, vous repérez la direction du bateau, mais vous voyez également des figures humanoïdes regarder les évènements, tranquillement installées comme si elles n'étaient aucunement dérangées par les conditions météorologiques.`],
+[`Vous êtes intrigué, et pouvez décider d'aller vous rapprocher d'eux ; ou vous pouvez préférer revenir sur le bateau.`],
+			],
+			[
+[`Aller voir les mystérieux humanoïdes`],
+[`Revenir sur le bateau`],
+			],
+			[	// index 2
+[18],
+[19],
+			],
+
+		],	// Fin C13 >10
+		[	// C13 >11 : Aider à attacher les matelots (Mer)
+			[
+[`Vous prenez des cordages et allez sécuriser les matelots trop occupés à remonter les voiles, tirant sur les bouts comme des forcenés. Malheureusement, alors que vous êtes en pleine confection d'un nœud de chaise, une violente secousse vous éjecte dans l'eau.`],
+[`Après être remonté à la surface, vous nagez maintenant pour votre survie dans une mer déchaînée. Vous avez du mal à vous orienter, ne voyant pas trop où se trouve le bateau au milieu des vagues de plus de trois mètres.`],
+[`Soudain, grâce à la lumière d'un éclair, vous repérez la direction du bateau, mais vous voyez également des figures humanoïdes regarder les évènements, tranquillement installées comme si elles n'étaient aucunement dérangées par les conditions météorologiques.`],
+[`Vous êtes intrigué, et pouvez décider d'aller vous rapprocher d'eux ; ou vous pouvez préférer revenir sur le bateau.`],
+			],
+			[
+[`Aller voir les mystérieux humanoïdes`],
+[`Revenir sur le bateau`],
+			],
+			[	// index 2
+[18],
+[19],
+			],
+
+		],	// Fin C13 >11
+
+	],	// Fin Chapitre 13
 ]	// Fin  textU4
 
 
