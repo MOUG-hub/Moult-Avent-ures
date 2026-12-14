@@ -2492,7 +2492,7 @@ Vous voyez deux solutions possibles : soit vous pouvez aller rejoindre Gordaz 
 [`Vous pouvez tenter de passer entre ses pattes ; ou d'esquiver le coup pour grimper dans un arbre.`],
 			],
 			[
-[`Passer entre ses pattes `],
+[`Passer entre ses pattes`],
 [`Grimper dans un arbre`],
 			],
 			[	// index 2
@@ -2539,8 +2539,8 @@ Vous voyez deux solutions possibles : soit vous pouvez aller rejoindre Gordaz 
 [`Faire du deltaplane`],
 			],
 			[	// index 2
-[12],
-[13],
+[14],
+[15],
 			],
 
 		],	// Fin C14 >17
@@ -2573,8 +2573,8 @@ Vous voyez deux solutions possibles : soit vous pouvez aller rejoindre Gordaz 
 [`Escalader les falaises`],
 			],
 			[	// index 2
-[0],
-[2],
+[16],
+[17],
 			],
 
 		],	// Fin C14 >19
@@ -2594,8 +2594,8 @@ Vous voyez deux solutions possibles : soit vous pouvez aller rejoindre Gordaz 
 [`Faire du deltaplane`],
 			],
 			[	// index 2
-[12],
-[13],
+[14],
+[15],
 			],
 
 		],	// Fin C14 >20
@@ -2611,12 +2611,12 @@ Vous voyez deux solutions possibles : soit vous pouvez aller rejoindre Gordaz 
 [`Vous voyez deux possibilités : soit vous essayez de désescalader le pic rocheux ; soit vous empoignez une des petites harpies et vous en servez comme d'un deltaplane.`],
 			],
 			[
-[`Désescalader `],
+[`Désescalader`],
 [`Faire du deltaplane`],
 			],
 			[	// index 2
-[12],
-[13],
+[14],
+[15],
 			],
 
 		],	// Fin C14 >21
