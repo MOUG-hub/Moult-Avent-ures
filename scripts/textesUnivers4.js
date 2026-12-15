@@ -2621,7 +2621,363 @@ Vous voyez deux solutions possibles : soit vous pouvez aller rejoindre Gordaz 
 
 		],	// Fin C14 >21
 
+
 	],	// Fin Chapitre 14
+	[	// Chapitre 15
+		[	// C15 >0 : Lapin blanc (Elfes) Jour
+			[
+[`Après avoir perdu les elfes, vous étiez en train d'errer sans but dans la forêt, jusqu'à ce qu'une forme floue blanche vous passe près des jambes. Vous l'avez suivie, et comme elle s'arrêtait de temps en temps, vous avez compris que vous suiviez un lapin blanc, qui vous a mené jusqu'à votre destination.`],
+[`Vous rouvrez les yeux et vous êtes plutôt content d'avoir réussi à remonter le fil des évènements oubliés. Vous voyez Galijal s'approcher de vous et s'asseoir à vos côtés.`],
+[`"Je vois à votre visage satisfait que vous avez récupéré vos souvenirs, c'est très impressionnant. Peu de personnes y arrivent, même lorsqu'ils parviennent à sortir de la “Forêt de l'Oubli”, cette forêt maudite..."`],
+[`"Maudite par qui ?" demandez-vous.`],
+[`"Le temps lui-même a oublié..." vous répond mystérieusement Galijal, avant de se relever et d'annoncer à tous :`],
+[`"Bien, il est temps maintenant de repartir, je sens que nous n'avons que trop traîné."`],
+[`Les elfes se remettent en route, et vous les suivez dans ce désert de sable. Vous vous dites qu'au moins, ici, vous ne devriez pas les perdre de vue.`],
+[`Par contre, vous vous perdez dans vos pensées, et vous vous rendez compte que vous avez beaucoup de questions dont vous aimeriez des réponses. Vous approchez donc de Galijal, en vous demandant sur quel sujet vous souhaitez des réponses en premier : l'Épée ; ou les Disciples de Mikha-Ïddou ?`],
+			],
+			[
+[`Questions sur l'Épée`],
+[`Questions sur les Disciples de Mikha-Ïddou`],
+			],
+			[	// index 2
+[0],
+[1],
+			],
+
+		],	// Fin C15 >0
+		[	// C15 >1 : Hibou (Elfes) Nuit
+			[
+[`Après avoir perdu les elfes, vous étiez en train d'errer sans but dans la forêt, jusqu'à ce qu'une chouette passe très proche de votre tête. Elle s'est posée sur une branche un peu plus loin, comme si elle vous attendait pour que vous la rejoigniez. C'est ce que vous avez fait, et elle s'est envolée une nouvelle fois. Vous l'avez suivie ainsi jusqu'à votre destination.`],
+[`Vous rouvrez les yeux et vous êtes plutôt content d'avoir réussi à remonter le fil des évènements oubliés. Vous voyez Galijal s'approcher de vous et s'asseoir à vos côtés.`],
+[`"Je vois à votre visage satisfait que vous avez récupéré vos souvenirs, c'est très impressionnant. Peu de personnes y arrivent, même lorsqu'ils parviennent à sortir de la “Forêt de l'Oubli”, cette forêt maudite..."`],
+[`"Maudite par qui ?" demandez-vous.`],
+[`"Le temps lui-même a oublié..." vous répond mystérieusement Galijal, avant de se relever et d'annoncer à tous :`],
+[`"Bien, il est temps maintenant de repartir, je sens que nous n'avons que trop traîné."`],
+[`Les elfes se remettent en route, et vous les suivez dans ce désert de sable. Vous vous dites qu'au moins, ici, vous ne devriez pas les perdre de vue.`],
+[`Par contre, vous vous perdez dans vos pensées, et vous vous rendez compte que vous avez beaucoup de questions dont vous aimeriez des réponses. Vous approchez donc de Galijal, en vous demandant sur quel sujet vous souhaitez des réponses en premier : l'Épée ; ou les Disciples de Mikha-Ïddou ?`],
+			],
+			[
+[`Questions sur l'Épée`],
+[`Questions sur les Disciples de Mikha-Ïddou`],
+			],
+			[	// index 2
+[0],
+[1],
+			],
+
+		],	// Fin C15 >1
+		[	// C15 >2 : Escargot de course (Elfes) Jour
+			[
+[`Après avoir perdu les elfes, vous étiez en train d'errer sans but dans la forêt, jusqu'à ce qu'une forme floue rouge vous passe près des jambes. Vous l'avez suivie jusqu'à votre destination, et quand elle s'est arrêtée, vous avez vu qu'il s'agissait d'un petit bonhomme à redingote et chapeau haut-de-forme rouge, assis sur un escargot de course équipé d'une selle et d'un harnais.`],
+[`Vous rouvrez les yeux et vous êtes plutôt content d'avoir réussi à remonter le fil des évènements oubliés. Vous voyez Galijal s'approcher de vous et s'asseoir à vos côtés.`],
+[`"Je vois à votre visage satisfait que vous avez récupéré vos souvenirs, c'est très impressionnant. Peu de personnes y arrivent, même lorsqu'ils parviennent à sortir de la “Forêt de l'Oubli”, cette forêt maudite..."`],
+[`"Maudite par qui ?" demandez-vous.`],
+[`"Le temps lui-même a oublié..." vous répond mystérieusement Galijal, avant de se relever et d'annoncer à tous :`],
+[`"Bien, il est temps maintenant de repartir, je sens que nous n'avons que trop traîné."`],
+[`Les elfes se remettent en route, et vous les suivez dans ce désert de sable. Vous vous dites qu'au moins, ici, vous ne devriez pas les perdre de vue.`],
+[`Par contre, vous vous perdez dans vos pensées, et vous vous rendez compte que vous avez beaucoup de questions dont vous aimeriez des réponses. Vous approchez donc de Galijal, en vous demandant sur quel sujet vous souhaitez des réponses en premier : l'Épée ; ou les Disciples de Mikha-Ïddou ?`],
+			],
+			[
+[`Questions sur l'Épée`],
+[`Questions sur les Disciples de Mikha-Ïddou`],
+			],
+			[	// index 2
+[0],
+[1],
+			],
+
+		],	// Fin C15 >2
+		[	// C15 >3 : Ombre (Elfes) Nuit
+			[
+[`Après avoir perdu les elfes, vous étiez en train d'errer sans but dans la forêt, jusqu'à ce que vous sentiez une présence vous passer près des jambes. En observant les alentours, vous avez repéré une ombre se déplacer au sol, et vous l'avez suivie pour essayer de déterminer à qui elle appartenait. Ce faisant, vous êtes arrivé à votre destination et avez perdu la trace de cette étrange ombre se déplaçant toute seule.`],
+[`Vous rouvrez les yeux et vous êtes plutôt content d'avoir réussi à remonter le fil des évènements oubliés. Vous voyez Galijal s'approcher de vous et s'asseoir à vos côtés.`],
+[`"Je vois à votre visage satisfait que vous avez récupéré vos souvenirs, c'est très impressionnant. Peu de personnes y arrivent, même lorsqu'ils parviennent à sortir de la “Forêt de l'Oubli”, cette forêt maudite..."`],
+[`"Maudite par qui ?" demandez-vous.`],
+[`"Le temps lui-même a oublié..." vous répond mystérieusement Galijal, avant de se relever et d'annoncer à tous :`],
+[`"Bien, il est temps maintenant de repartir, je sens que nous n'avons que trop traîné."`],
+[`Les elfes se remettent en route, et vous les suivez dans ce désert de sable. Vous vous dites qu'au moins, ici, vous ne devriez pas les perdre de vue.`],
+[`Par contre, vous vous perdez dans vos pensées, et vous vous rendez compte que vous avez beaucoup de questions dont vous aimeriez des réponses. Vous approchez donc de Galijal, en vous demandant sur quel sujet vous souhaitez des réponses en premier : l'Épée ; ou les Disciples de Mikha-Ïddou ?`],
+			],
+			[
+[`Questions sur l'Épée`],
+[`Questions sur les Disciples de Mikha-Ïddou`],
+			],
+			[	// index 2
+[0],
+[1],
+			],
+
+		],	// Fin C15 >3
+		[	// C15 >4 : La pente montante (Nains mine)
+			[
+[`Pour maximiser vos chances de trouver une sortie, vous décidez de prendre la pente montante avec Gordaz, tandis que Lagorad et Kruto prennent celle qui descend.`],
+[`Arrivés en haut, vous trouvez un wagon positionné sur de vieux rails miniers, prêt à descendre une pente. Ça vous fait penser à un principe de montagnes russes, et vous avez bien envie de tester.`],
+[`Vous êtes bien décidé, la seule question qu'il vous reste avant de vous lancer est : est-ce que vous allez chercher les deux autres nains ; ou est-ce que vous testez votre idée seulement avec Gordaz ?`],
+			],
+			[
+[`Aller chercher Lagorad et Kruto`],
+[`Tester seulement avec Gordaz`],
+			],
+			[	// index 2
+[2,"statue"],
+[3,"statue"],
+			],
+
+		],	// Fin C15 >4
+		[	// C15 >5 : La pente descendante (Nains mine)
+			[
+[`Pour maximiser vos chances de trouver une sortie, vous décidez de prendre la pente descendante avec Lagorad, tandis que Gordaz et Kruto prennent celle qui monte.`],
+[`Arrivés en bas, vous trouvez l'extrémité d'une mèche d'explosifs qui part dans un tunnel dont vous ne voyez pas le bout.`],
+[`Vous vous regardez avec Lagorad, et lui aussi est en train de sourire. Il sort de quoi faire du feu, allume la mèche, et pendant que vous la regardez s'éloigner sans savoir ni où elle va, ni ce qu'elle va potentiellement faire exploser, vous vous demandez si vous devriez rester là ; ou aller rejoindre les autres nains.`],
+			],
+			[
+[`Rester là avec Lagorad`],
+[`Rejoindre Gordaz et Kruto`],
+			],
+			[	// index 2
+[6,"statue"],
+[7,"statue"],
+			],
+
+		],	// Fin C15 >5
+		[	// C15 >6 : Suivre les gobelins (NainsVille gobelins)
+			[
+[`Vous décidez de suivre discrètement les gobelins, en restant à une certaine distance. Ceux-ci parlent et font beaucoup de bruit, donc ça rend la tâche plutôt simple.`],
+[`Lagorad, qui parle leur langue, vous explique qu'ils se plaignent de toujours devoir marcher super loin pour aller chercher de l'eau croupie au Marais des Malices.`],
+[`Finalement, vous débouchez sur la cité des gobelins. C'est un énorme trou dont vous ne voyez pas le fond, d'où vient une lumière jaune. Peut-être le cœur d'un volcan. Tout autour, et sur autant de niveau que vos yeux vous permettent de le voir, il y a des galeries qui débouchent.`],
+[`Lagorad pense qu'ils ont sûrement des tunnels menant à l'extérieur de la montagne, donc vous commencez à vous déplacer furtivement pour trouver un indice vous permettant de choisir le bon tunnel. Au bout de seulement quelques minutes, des gobelins vous voient, sonnent l'alerte, et vous êtes arrêtés.`],
+[`On vous bande les yeux et vous marchez un moment dans des tunnels. Quand on vous libère les yeux, vous voyez que vous êtes dans une grande caverne, face à un dragon.`],
+[`Celui-ci est également prisonnier, et attaché, mais a aussi l'air affamé.`],
+[`Vous ne donnez pas cher de votre peau, mais en regardant les nains à votre droite, vous les voyez se concerter, puis finalement Lagorad leur dit : "Comme au Mont Solidaire !", et les trois nains hochent la tête.`],
+[`Lagorad se tourne vers vous pour vous dire :`],
+[`"Suis-nous, Porteur d'Épée."`],
+[`Vous regardez les nains partir en courant vers le dragon, et vous n'êtes d'abord pas sûr de vouloir les suivre. Mais après tout, vous leur faites confiance, et la seule vraie question c'est : est-ce que vous rejoignez Lagorad, parti seul d'un côté ; ou Gordaz et Kruto, partis de l'autre.`],
+			],
+			[
+[`Rejoindre Lagorad`],
+[`Rejoindre Gordaz et Kruto`],
+			],
+			[	// index 2
+[10,"statue"],
+[11,"statue"],
+			],
+
+		],	// Fin C15 >6
+		[	// C15 >7 : Aller à l'opposée (NainsVille gobelins)
+			[
+[`Vous décidez de vous éloigner des gobelins et partez à l'opposé. Au bout d'un moment, vous débouchez sur une grande caverne, face à un dragon.`],
+[`Celui-ci a l'air d'être prisonnier, et attaché, mais a aussi l'air affamé.`],
+[`Vous vous dites qu'il faudrait sûrement faire demi-tour, mais en regardant les nains à votre droite, vous les voyez se concerter, puis finalement Lagorad leur dit : "Comme au Mont Solidaire !", et les trois nains hochent la tête.`],
+[`Lagorad se tourne vers vous pour vous dire :`],
+[`"Suis-nous, Porteur d'Épée."`],
+[`Vous regardez les nains partir en courant vers le dragon, et vous n'êtes d'abord pas sûr de vouloir les suivre. Mais après tout, vous leur faites confiance, et la seule vraie question c'est : est-ce que vous rejoignez Lagorad, parti seul d'un côté ; ou Gordaz et Kruto, partis de l'autre.`],
+			],
+			[
+[`Rejoindre Lagorad`],
+[`Rejoindre Gordaz et Kruto`],
+			],
+			[	// index 2
+[10,"statue"],
+[11,"statue"],
+			],
+
+		],	// Fin C15 >7
+		[	// C15 >8 : Rencontrer le roi des Océans (Atlante)
+			[
+[`Vous leur répondez que vous seriez très heureux de pouvoir rencontrer le Roi des Océans, notamment parce que le titre de noblesse est déjà assez classe.`],
+[`Les Atlantes en sont heureux, et vous guident jusqu'à leur cité principale qui se trouve à l'intérieur d'une faille sous-marine. Une étrange lueur bleue semble provenir de très profondément en dessous, mais vous n'arrivez pas à en définir l'origine.`],
+[`Vous voyez d'autres Atlantes, étonnés de vous voir. Ils vivent dans des cavernes creusées à même la roche.`],
+[`Vous continuez à descendre et arrivez devant une immense grotte dont la façade est ornée de sculptures arborant des cristaux de toutes les couleurs. Quand vous entrez à l'intérieur de ce qui vous semble être le palais royal, celui-ci vous éblouit littéralement avec toutes ses couleurs créées grâce aux cristaux.`],
+[`Vos yeux mettent un peu de temps à s'habituer, et finalement vous découvrez le Roi des Océans. Vous avez peu de doute sur son identité, car il est assis sur un énorme trône et porte une énorme couronne de cristaux colorés.`],
+[`Vous entendez dans votre tête une nouvelle voix :`],
+[`"Ainsi donc, voici le nouveau Porteur d'Épée. On ne vous voit pas par ici normalement, mais Kaq'tia m'a informé que vous alliez à la rencontre du Roi-Sorcier, est-ce vrai ?"`],
+[`"Oui, tout à fait, Votre Altesse."`],
+[`"C'est étrange, de nombreux cycles durant, ce sont les Disciples de Mikha-Ïddou qui ont guidé les Porteurs d'Épée dans leur Mission... Mais peut-être ne les avez-vous pas rencontrés."`],
+			],
+			[
+[`Vous les avez rencontrés`],
+[`Vous ne les avez pas rencontrés`],
+			],
+			[	// index 2
+[14],
+[15],
+			],
+
+		],	// Fin C15 >8
+		[	// C15 >9 : Refuser (Labyrinthe)
+			[
+[`Vous n'avez pas que ça à faire, le Roi-Sorcier vous attend. Vous vous excusez et refusez poliment la proposition.`],
+[`Les Atlantes ne le prennent pas mal, et proposent de vous guider jusqu'à la côte, ce qui est très sympathique.`],
+[`Vous arrivez sur une plage surmontée de très hautes falaises que vous décidez de longer. Au bout d'un moment, vous trouvez une voie qui permet de monter sur la falaise sans avoir à l'escalader, ce qui est une bonne chose.`],
+[`Vous voyez une sorte de bâtiment au loin, et vous prenez sa direction.`],
+[`En vous approchant, vous vous rendez compte qu'il s'agit d'un très long mur lisse, haut de 5 mètres, et qui s'étend à perte de vue. Face à vous se trouvent deux entrées pour explorer ce qui semble être un labyrinthe.`],
+			],
+			[
+[`Entrée de gauche`],
+[`Entrée de droite`],
+			],
+			[	// index 2
+[18],
+[19],
+			],
+
+		],	// Fin C15 >9
+		[	// C15 >10 : Crier (île)
+			[
+[`"Un serpent géant !" criez-vous.`],
+[`Tout le monde se fige, puis regarde tout autour, tendu. Le Capitaine s'approche de vous, et commence à vous dire, un sourire en coin :`],
+[`"Si c'est un stratagème pour essayer de vous échapper, je te préviens ça..."`],
+[`Il n'a pas le temps de finir sa phrase que le serpent géant le gobe d'un coup. Il est vraiment énorme.`],
+[`Tout le monde panique, les pirates comme vos matelots courent dans tous les sens, ce qui a l'air d'amuser le serpent, qui les choppe comme si c'était un jeu.`],
+[`Foramir, quelques matelots et vous-même, arrivez à vous échapper dans la cohue. Vous courez aussi vite que la jungle vous le permet, et vous mettez autant de distance que possible entre vous et ce monstre.`],
+[`Finalement, et comme s'il vous avait inconsciemment guidé à lui, vous arrivez devant le Temple de Ixarós.`],
+[`Maintenant que vous êtes devant, et que vous ressentez toute l'aura à la fois envoûtante et malfaisante qui s'en dégage, vous doutez. Devriez-vous entrer dans le Temple ; ou retourner au bateau ?`],
+			],
+			[
+[`Entrer dans le Temple`],
+[`Retourner au bateau`],
+			],
+			[	// index 2
+[16],
+[17],
+			],
+
+		],	// Fin C15 >10
+		[	// C15 >11 : Avertir Foramir (île)
+			[
+[`Vous reculez discrètement jusqu'à Foramir pour l'informer, dans un chuchotement, qu'il y a un énorme serpent qui rôde dans les parages et qu'il arrive, malgré sa taille, à se dissimuler autour de vous.`],
+[`Le message se répand parmi vos matelots, qui reculent de plus en plus, mais finalement le Capitaine des pirates s'en rend compte. Il s'approche de vous et commence à vous dire, un sourire en coin :`],
+[`"Si vous croyez que vous allez pouvoir vous échapper aussi facil..."`],
+[`Il n'a pas le temps de finir sa phrase que le serpent géant le gobe d'un coup. Il est vraiment énorme.`],
+[`Tout le monde panique, les pirates comme vos matelots courent dans tous les sens, ce qui a l'air d'amuser le serpent, qui les choppe comme si c'était un jeu.`],
+[`Foramir, quelques matelots et vous-même, arrivez à vous échapper dans la cohue. Vous courez aussi vite que la jungle vous le permet, et vous mettez autant de distance que possible entre vous et ce monstre.`],
+[`Finalement, et comme s'il vous avait inconsciemment guidé à lui, vous arrivez devant le Temple de Ixarós.`],
+[`Maintenant que vous êtes devant, et que vous ressentez toute l'aura à la fois envoûtante et malfaisante qui s'en dégage, vous doutez. Devriez-vous entrer dans le Temple ; ou retourner au bateau ?`],
+			],
+			[
+[`Entrer dans le Temple`],
+[`Retourner au bateau`],
+			],
+			[	// index 2
+[16],
+[17],
+			],
+
+		],	// Fin C15 >11
+		[	// C15 >12 : Passer entre ses pattes (île)
+			[
+[`Vous sautez entre les pattes du crabe géant, et cette diversion suffit pour que Foramir et les autres survivants commencent à s'enfuir dans la jungle, pendant que le crabe se retourne vers vous.`],
+[`Alors que vous êtes encore à terre, le crabe vous assène un nouveau coup de pince, mais vous l'évitez en roulant sur le côté. Sa pince reste coincée dans le sable un moment, et c'est tout ce qu'il vous faut pour avoir le temps de vous relever et courir rejoindre vos compagnons.`],
+[`Une fois que vous les avez retrouvés, vous continuez à courir aussi vite que la jungle vous le permet, et vous mettez autant de distance que possible entre vous et ce monstre.`],
+[`Finalement, et comme s'il vous avait inconsciemment guidé à lui, vous arrivez devant le Temple de Ixarós.`],
+[`Maintenant que vous êtes devant, et que vous ressentez toute l'aura à la fois envoûtante et malfaisante qui s'en dégage, vous doutez. Devriez-vous entrer dans le Temple ; ou retourner au bateau ?`],
+			],
+			[
+[`Entrer dans le Temple`],
+[`Retourner au bateau`],
+			],
+			[	// index 2
+[16],
+[17],
+			],
+
+		],	// Fin C15 >12
+		[	// C15 >13 : Grimper dans un arbre (île)
+			[
+[`Vous évitez le coup de pince en plongeant sur le coté, puis, vous relevant prestement, vous escaladez le premier cocotier que vous trouvez.`],
+[`Le crabe a l'air plus intéressé par vous, ce qui permet à Foramir et aux autres survivants de s'enfuir dans la jungle.`],
+[`D'un coup de pince, le crabe coupe votre palmier, et vous tombez sur lui. Vous accrochant en haut de sa carapace, il n'arrive pas à vous atteindre avec ses pinces. Il s'agite dans tous les sens pour vous faire tomber, et vous arrivez à tenir jusqu'à ce que vous réussissiez à sauter dans la jungle.`],
+[`Après votre roulade, vous vous mettez à courir pour rejoindre vos compagnons, et une fois que vous les avez retrouvés, vous continuez à courir aussi vite que la jungle vous le permet, et vous mettez autant de distance que possible entre vous et ce monstre.`],
+[`Finalement, et comme s'il vous avait inconsciemment guidé à lui, vous arrivez devant le Temple de Ixarós.`],
+[`Maintenant que vous êtes devant, et que vous ressentez toute l'aura à la fois envoûtante et malfaisante qui s'en dégage, vous doutez. Devriez-vous entrer dans le Temple ; ou retourner au bateau ?`],
+			],
+			[
+[`Entrer dans le Temple`],
+[`Retourner au bateau`],
+			],
+			[	// index 2
+[16],
+[17],
+			],
+
+		],	// Fin C15 >13
+		[	// C15 >14 : Désescalader (Harpies)
+			[
+[`Vous regardez par-dessus le rebord du nid, et vous êtes effectivement très haut. Vous commencez votre descente, tout doucement. Les prises ne sont pas trop mal, mais vous font mal aux mains.`],
+[`Au bout d'un moment, vous commencez à tétaniser, mais vous tenez, jusqu'à ce que ce ne soit plus le cas.`],
+[`Vous chutez dans l'eau. Heureusement, vous n'étiez plus très haut, et par chance, vous avez évité les récifs. Ce n'est pas le cas de tous les matelots capturés par les harpies qui ont décidé de vous suivre..`],
+[`Vous nagez jusqu'au rivage, puis longez les falaises. Au bout d'un moment, vous trouvez une voie qui permet de monter sur la falaise sans avoir à l'escalader, ce qui est une bonne chose vu l'état de vos mains.`],
+[`Vous voyez une sorte de bâtiment au loin, et vous prenez sa direction.`],
+[`En vous approchant, vous vous rendez compte qu'il s'agit d'un très long mur lisse, haut de 5 mètres, et qui s'étend à perte de vue. Face à vous se trouvent deux entrées pour explorer ce qui semble être un labyrinthe.`],
+			],
+			[
+[`Entrée de gauche`],
+[`Entrée de droite`],
+			],
+			[	// index 2
+[18],
+[19],
+			],
+
+		],	// Fin C15 >14
+		[	// C15 >15 : Faire du deltaplane (Harpies)
+			[
+[`Vous essayez d'attraper une petite harpie, ce qui n'est déjà pas une mince affaire : c'est comme essayer d'attraper une poule, mais encore plus hargneuse et avec un bec plus puissant.`],
+[`Au bout d'un certain temps, vous arrivez enfin à valider la première étape de votre plan. Ensuite, ce n'est pas forcément la plus compliquée, mais sûrement ce qui demande le plus de témérité.`],
+[`Vous agripez bien la petite harpie par les pattes et la soulevez au-dessus de votre tête, puis vous courez et sautez du nid, sans trop y réfléchir à deux fois.`],
+[`Le résultat est mitigé : ce n'est pas exactement ce que vous imaginiez de mieux, mais ce n'est pas non plus le pire. Certes, vous ne planez pas, mais la chute a l'air d'être tout de même ralentie.`],
+[`En effet, quand vous vous écrasez dans l'eau, vous ne vous brisez pas les jambes, et on peut appeler ça une victoire.`],
+[`Vous relâchez la petite harpie, et nagez jusqu'au rivage. Vous voyez d'autres matelots suivre votre exemple en sautant des nids qui paraissent vraiment très hauts d'où vous êtes.`],
+[`Vous longez les falaises. Au bout d'un moment, vous trouvez une voie qui permet de monter sur la falaise sans avoir à l'escalader, ce qui est une bonne chose.`],
+[`Vous voyez une sorte de bâtiment au loin, et vous prenez sa direction.`],
+[`En vous approchant, vous vous rendez compte qu'il s'agit d'un très long mur lisse, haut de 5 mètres, et qui s'étend à perte de vue. Face à vous se trouvent deux entrées pour explorer ce qui semble être un labyrinthe.`],
+			],
+			[
+[`Entrée de gauche`],
+[`Entrée de droite`],
+			],
+			[	// index 2
+[18],
+[19],
+			],
+
+		],	// Fin C15 >15
+		[	// C15 >16 : Longer les falaises (île)
+			[
+[`Vous longez les falaises, et au bout d'un moment la tempête se calme. Vous trouvez une voie qui permet de monter sur la falaise sans avoir à l'escalader, ce qui est une bonne chose.`],
+[`Vous voyez une sorte de bâtiment au loin, et vous prenez sa direction.`],
+[`En vous approchant, vous vous rendez compte qu'il s'agit d'un très long mur lisse, haut de 5 mètres, et qui s'étend à perte de vue. Face à vous se trouvent deux entrées pour explorer ce qui semble être un labyrinthe.`],
+			],
+			[
+[`Entrée de gauche`],
+[`Entrée de droite`],
+			],
+			[	// index 2
+[18],
+[19],
+			],
+
+		],	// Fin C15 >16
+		[	// C15 >17 : Escalader les falaises (île)
+			[
+[`Vous tentez d'escalader la falaise, les prises ne vous paraissent pas si compliquées. La tempête s'arrête pendant votre ascension, mais les prises sont toujours glissantes, et vous chutez.`],
+[`Heureusement, vous n'étiez pas monté très haut : l'escalade n'est pas votre fort.`],
+[`Après avoir repris votre souffle, vous décidez plutôt de longer la falaise, et au bout d'un moment la tempête se calme. Vous trouvez une voie qui permet de monter sur la falaise sans avoir à l'escalader, ce qui est une bonne chose.`],
+[`Vous voyez une sorte de bâtiment au loin, et vous prenez sa direction.`],
+[`En vous approchant, vous vous rendez compte qu'il s'agit d'un très long mur lisse, haut de 5 mètres, et qui s'étend à perte de vue. Face à vous se trouvent deux entrées pour explorer ce qui semble être un labyrinthe.`],
+			],
+			[
+[`Entrée de gauche`],
+[`Entrée de droite`],
+			],
+			[	// index 2
+[18],
+[19],
+			],
+
+		],	// Fin C15 >17
+
+	],	// Fin Chapitre 15
 ]	// Fin  textU4
 
 
