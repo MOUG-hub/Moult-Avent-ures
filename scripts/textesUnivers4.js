@@ -3352,7 +3352,7 @@ La Mission en elle-même nous est inconnue, mais sa résultante est d'une import
 [`"Je n'ai jamais entendu parler de cette prophétie concernant le Roi-Sorcier, je sais simplement que celui-ci n'est pas un allié à nous." vous répond le Roi. "Un choix s'impose donc à vous, et nous vous porterons assistance quelle que soit votre décision : souhaitez-vous que nous vous remettions sur le chemin de la Mission et des Disciples de Mikha-Ïddou ; ou préférez-vous continuer sur celui de cette “prophétie” et rejoindre le Roi-Sorcier ?"`],
 			],
 			[
-[`Les Diciples de Mikha-Ïddou`],
+[`Les Disciples de Mikha-Ïddou`],
 [`Le Roi-Sorcier`],
 			],
 			[	// index 2
@@ -3371,7 +3371,7 @@ La Mission en elle-même nous est inconnue, mais sa résultante est d'une import
 [`"Je n'ai jamais entendu parler de cette prophétie concernant le Roi-Sorcier, je sais simplement que celui-ci n'est pas un allié à nous." vous répond le Roi. "Un choix s'impose donc à vous, et nous vous porterons assistance quelle que soit votre décision : souhaitez-vous que nous vous remettions sur le chemin de la Mission et des Disciples de Mikha-Ïddou ; ou préférez-vous continuer sur celui de cette “prophétie” et rejoindre le Roi-Sorcier ?"`],
 			],
 			[
-[`Les Diciples de Mikha-Ïddou`],
+[`Les Disciples de Mikha-Ïddou`],
 [`Le Roi-Sorcier`],
 			],
 			[	// index 2
@@ -3461,6 +3461,305 @@ La Mission en elle-même nous est inconnue, mais sa résultante est d'une import
 		],	// Fin C16 >19
 
 	],	// Fin Chapitre 16
+	[	// Chapitre 17
+		[	// C17 >0 : Se diriger vers le bruit (Elfes-Nains)
+			[
+[`Vous allez avec hâte dans la direction d'où provenait le bruit d'explosion, enfin en tout cas, vous marchez aussi que les dunes de sable vous le permettent.`],
+[`Vous entendez les nains avant de les voir, ils sont en train de rigoler en parlant d'un wagon et d'une explosion. Quand ils vous voient passer la colline, Lagorad, Gordaz et Kruto vous accueillent avec joie, même les elfes.`],
+[`"Bien, maintenant que nous ne formons qu'un seul groupe, nous pouvons plus sereinement traverser le désert jusqu'à Fordété." annonce Galijal.`],
+[`Vous veniez de vous asseoir avec les nains mais, apparemment, il vous faut vous relever de suite pour reprendre la route.`],
+[`Alors que vous marchez depuis un moment, Galijal s'arrête en regardant au loin. Vous regardez dans la même direction et ne voyez rien, mais Galijal a l'air tendu.`],
+[`"Un dragaki nous arrive dessus. Il nous a repéré et nous n'avons nulle part où se réfugier." explique Galijal.`],
+[`"Alors nous nous défendrons, comme l'ont souvent fait nos ancêtres !" dit Lagorad.`],
+[`"Qu'est-ce qu'un dragaki ?" demandez-vous, alors que tout le monde a l'air de le savoir et de se préparer à l'accueillir belliqueusement.`],
+[`"C'est un chevaucheur de dragon, et en l'occurrence ici, accompagné de sa monture. Celui-ci en particulier travaille avec le Roi-Sorcier." vous répond Galijal, tout en préparant sa lance.`],
+[`Vous commencez effectivement à voir une forme d'oiseau dans le ciel, qui semble grossir très vite en se rapprochant de vous.`],
+[`Alors que les autres se préparent au combat, vous hésitez sur ce que vous devriez faire : prendre part au combat, même si en essayant de dégainer votre épée, celle-ci est bloquée dans son fourreau ; ou vous cacher derrière une dune et laisser faire les professionnels ?`],
+			],
+			[
+[`Prendre part au combat`],
+[`Se cacher derrière une dune`],
+			],
+			[	// index 2
+[0],
+[1],
+			],
+
+		],	// Fin C17 >0
+		[	// C17 >1 : Continuer votre route (Elfes)
+			[
+[`Pour plusieurs raisons, dont le fait que vous n'êtes même pas sûr que ce bruit concerne les nains, vous préférez continuer votre route.`],
+[`Alors que vous marchez depuis un moment, Galijal s'arrête en regardant au loin. Vous regardez dans la même direction et ne voyez rien, mais Galijal a l'air tendu.`],
+[`"Un dragaki nous arrive dessus. Il nous a repéré et nous n'avons nulle part où se réfugier." explique Galijal.`],
+[`"Qu'est-ce qu'un dragaki ?" demandez-vous, alors que tout le monde a l'air de le savoir et de se préparer à l'accueillir belliqueusement.`],
+[`"C'est un chevaucheur de dragon, et en l'occurrence ici, accompagné de sa monture. Celui-ci en particulier travaille avec le Roi-Sorcier." vous répond Galijal, tout en préparant sa lance.`],
+[`Vous commencez effectivement à voir une forme d'oiseau dans le ciel, qui semble grossir très vite en se rapprochant de vous.`],
+[`Alors que les autres se préparent au combat, vous hésitez sur ce que vous devriez faire : prendre part au combat, même si en essayant de dégainer votre épée, celle-ci est bloquée dans son fourreau ; ou vous cacher derrière une dune et laisser faire les professionnels ?`],,
+			],
+			[
+[`Prendre part au combat`],
+[`Se cacher derrière une dune`],	],
+			[	// index 2
+[2,"gobelinsElfes"],
+[4,"gobelinsElfes"],
+			],
+
+		],	// Fin C17 >1
+		[	// C17 >2 : Se reposer (Elfes-Nains)
+			[
+[`Après toutes ses émotions, vous décidez de prendre un peu de repos, et continuez de discuter de vos aventures.`],
+[`C'est dans ces circonstances que vous retrouvent Galijal et les elfes. Sortis de leur forêt et marchant dans le désert, ils ont entendu l'éboulement de la montagne et sont venus vérifier ce qu'était ce bruit.`],
+[`Vous êtes heureux de les revoir, et Galijal annonce :`],
+[`"Bien, maintenant que nous ne formons qu'un seul groupe, nous pouvons plus sereinement traverser le désert jusqu'à Fordété." annonce Galijal.`],
+[`Vous reprenez donc la route tous ensemble, à travers ce désert de sable, une dune après l'autre.`],
+[`Alors que vous marchez depuis un moment, Galijal s'arrête en regardant au loin. Vous regardez dans la même direction et ne voyez rien, mais Galijal a l'air tendu.`],
+[`"Un dragaki nous arrive dessus. Il nous a repéré et nous n'avons nulle part où se réfugier." explique Galijal.`],
+[`"Alors nous nous défendrons, comme l'ont souvent fait nos ancêtres !" dit Lagorad.`],
+[`"Qu'est-ce qu'un dragaki ?" demandez-vous, alors que tout le monde a l'air de le savoir et de se préparer à l'accueillir belliqueusement.`],
+[`"C'est un chevaucheur de dragon, et en l'occurrence ici, accompagné de sa monture. Celui-ci en particulier travaille avec le Roi-Sorcier." vous répond Galijal, tout en préparant sa lance.`],
+[`Vous commencez effectivement à voir une forme d'oiseau dans le ciel, qui semble grossir très vite en se rapprochant de vous.`],
+[`Alors que les autres se préparent au combat, vous hésitez sur ce que vous devriez faire : prendre part au combat, même si en essayant de dégainer votre épée, celle-ci est bloquée dans son fourreau ; ou vous cacher derrière une dune et laisser faire les professionnels ?`],
+			],
+			[
+[`Prendre part au combat`],
+[`Se cacher derrière une dune`],
+			],
+			[	// index 2
+[0],
+[1],
+			],
+
+		],	// Fin C17 >2
+		[	// C17 >3 : Repartir (Nains)
+			[
+[`Vous n'avez pas forcément envie de rester trop longtemps à découvert ici, vous ne savez pas si le bruit que vous venez de faire ne va pas attirer de potentiels ennemis.`],
+[`"Fort bien, alors en route, nous y sommes presque. Il suffit de traverser ce désert jusqu'à Fordété." dit Lagorad en se relevant.`],
+[`Vous partez donc à travers ce désert de sable, une dune après l'autre.`],
+[`Alors que vous marchez depuis un moment, Lagorad s'arrête en regardant au loin. Vous regardez dans la même direction et ne voyez qu'une sorte de forme d'oiseau dans le ciel, mais Lagorad a l'air tendu.`],
+[`"Nous avons été repérés par un dragaki qui nous arrive dessus. Préparez-vous au combat !" dit Lagorad.`],
+[`"C'est quoi un dragaki ?" demandez-vous, alors que les nains se préparent à l'accueillir belliqueusement.`],
+[`"C'est un chevaucheur de dragon, et celui-ci travaille avec le Roi-Sorcier." vous répond Lagorad, tout en sortant sa hache.`],
+[`Vous voyez que la forme d'oiseau semble grossir très vite en se rapprochant de vous.`],
+[`Alors que les autres se préparent au combat, vous hésitez sur ce que vous devriez faire : prendre part au combat, même si en essayant de dégainer votre épée, celle-ci est bloquée dans son fourreau ; ou vous cacher derrière une dune et laisser faire les professionnels ?`],
+			],
+			[
+[`Prendre part au combat`],
+[`Se cacher derrière une dune`],
+			],
+			[	// index 2
+[6],
+[7],
+			],
+
+		],	// Fin C17 >3
+		[	// C17 >4 : Sépulture pour Gordaz (Elfes-Nains)
+			[
+[`Vous ne pouvez pas juste laisser le corps de Goraz ainsi, exposé aux éléments et aux charognards. Vous demandez donc à Lagorad et Kruto quels sont les rites funéraires des nains, et s'il est possible d'en pratiquer un ici.`],
+[`Lagorad vous répond que quand un nain meurt, pour que son âme rejoigne les ancêtres dans la Forge de Farkos (leur dieu primordial, celui qui les a créés dans cette même Forge), le corps du défunt doit être incinéré.`],
+[`Vous êtes à l'entrée d'un désert de sable, mais derrière vous se trouve encore l'orée de la forêt qui fait le tour de la montagne, et où sont partis les elfes. Vous y récupérez assez de bois pour allumer un brasier.`],
+[`Quand vous revenez de votre petite expédition, vous voyez que les elfes sont justement avec les nains, restés là afin de préparer le corps de Gordaz pour son ultime voyage.`],
+[`Sortis de leur forêt et marchant dans le désert, les elfes ont entendu l'éboulement de la montagne et sont venus vérifier ce qu'était ce bruit. Vous êtes heureux de les revoir, malgré les circonstances, et ceux-ci adressent leurs sincères condoléances.`],
+[`Après avoir préparé le bûcher, et allongé Gordaz dessus, Lagorad et Kruto allument le brasier.`],
+[`Puis, après lui avoir fait un dernier au revoir, Lagorad annonce :`],
+[`"Je vous remercie d'avoir pris le temps de nous laisser honorer Gordaz, Porteur d'Épée, mais nous ne pouvons souiller sa mémoire en ne finissant pas la Mission sacrée pour laquelle il a donné sa vie. Partons de suite, et maintenant que nous ne formons qu'un seul groupe, nous pouvons plus sereinement traverser le désert jusqu'à Fordété."`],
+[`Vous reprenez donc la route tous ensemble, à travers ce désert de sable, une dune après l'autre, et vous vous rappelez cette phrase qui vous semble appropriée : “Quand t'as l'désert à traverser, il y a rien à faire sauf d'avancer”.`],
+[`Alors que vous marchez depuis un moment, Galijal s'arrête en regardant au loin. Vous regardez dans la même direction et ne voyez rien, mais Galijal a l'air tendu.`],
+[`"Un dragaki nous arrive dessus. Il nous a repéré et nous n'avons nulle part où se réfugier." explique Galijal.`],
+[`"Alors nous nous défendrons, comme l'ont souvent fait nos ancêtres !" dit Lagorad.`],
+[`"Qu'est-ce qu'un dragaki ?" demandez-vous, alors que tout le monde a l'air de le savoir et de se préparer à l'accueillir belliqueusement.`],
+[`"C'est un chevaucheur de dragon, et en l'occurrence ici, accompagné de sa monture. Celui-ci en particulier travaille avec le Roi-Sorcier." vous répond Galijal, tout en préparant sa lance.`],
+[`Vous commencez effectivement à voir une forme d'oiseau dans le ciel, qui semble grossir très vite en se rapprochant de vous.`],
+[`Alors que les autres se préparent au combat, vous hésitez sur ce que vous devriez faire : prendre part au combat, même si en essayant de dégainer votre épée, celle-ci est bloquée dans son fourreau ; ou vous cacher derrière une dune et laisser faire les professionnels ?`],
+			],
+			[
+[`Prendre part au combat`],
+[`Se cacher derrière une dune`],
+			],
+			[	// index 2
+[8],
+[9],
+			],
+
+		],	// Fin C17 >4
+		[	// C17 >5 : Reprendre la route (Nains)
+			[
+[`Vous en êtes désolé, mais vous n'avez pas forcément envie de rester trop longtemps à découvert ici, vous ne savez pas si le bruit que vous venez de faire ne va pas attirer de potentiels ennemis.`],
+[`"Vous avez raison, Porteur d'Épée." dit Lagorad en se relevant. "Nous ne pouvons souiller la mémoire de Gordaz en ne finissant pas la Mission sacrée pour laquelle il a donné sa vie. Partons de suite, nous y sommes presque. Il suffit de traverser ce désert jusqu'à Fordété."`],
+[`Vous partez donc à travers ce désert de sable, une dune après l'autre, et vous vous rappelez cette phrase qui vous semble appropriée : “Quand t'as l'désert à traverser, il y a rien à faire sauf d'avancer”.`],
+[`Alors que vous marchez depuis un moment, Lagorad s'arrête en regardant au loin. Vous regardez dans la même direction et ne voyez qu'une sorte de forme d'oiseau dans le ciel, mais Lagorad a l'air tendu.`],
+[`"Nous avons été repérés par un dragaki qui nous arrive dessus. Préparez-vous au combat !" dit Lagorad.`],
+[`"C'est quoi un dragaki ?" demandez-vous, alors que les nains se préparent à l'accueillir belliqueusement.`],
+[`"C'est un chevaucheur de dragon, et celui-ci travaille avec le Roi-Sorcier." vous répond Lagorad, tout en sortant sa hache.`],
+[`Vous voyez que la forme d'oiseau semble grossir très vite en se rapprochant de vous.`],
+[`Alors que les autres se préparent au combat, vous hésitez sur ce que vous devriez faire : prendre part au combat, même si en essayant de dégainer votre épée, celle-ci est bloquée dans son fourreau ; ou vous cacher derrière une dune et laisser faire les professionnels ?`],
+			],
+			[
+[`Prendre part au combat`],
+[`Se cacher derrière une dune`],
+			],
+			[	// index 2
+[2],
+[4],
+			],
+
+		],	// Fin C17 >5
+		[	// C17 >6 : Les Disciples de Mikha-Ïddou (Désert)
+			[
+[`Après moults réflexions, vous choisissez de rejoindre les Disciples de Mikha-Ïddou, ce qui semble réjouir le Roi des Océans, bien qu'il ne le laisse pas paraître.`],
+[`"Fort bien." dit la voix dans votre tête. "Nous allons donc vous guider jusqu'à la côte. De là, il vous faudra marcher où nous ne pouvons vous suivre, à travers les dunes d'un désert de sable, et vous rejoindrez ainsi les Disciples de Mikha-Ïddou à Fordété."`],
+[`Vous acquiescez et remerciez le Roi, et sans plus de cérémonie, vous repartez avec les Atlantes qui vous avaient amené.`],
+[`Après quelques heures de nage, vous arrivez sur une immense plage qui s'étend à perte de vue. Les Atlantes vous indiquent globalement la direction à prendre, et vous laissent en vous souhaitant bonne chance.`],
+[`Vous n'avez rien d'autre à faire, donc vous commencez à marcher à travers le désert, jusqu'à ce que la nuit tombe.`],
+[`Vous vous reposez un peu, tout en vous demandant si vous devriez continuer à marcher ; ou vous arrêter pour la nuit.`],
+			],
+			[
+[`Continuer à marcher de nuit`],
+[`S'arrêter pour la nuit`],
+			],
+			[	// index 2
+[10],
+[11],
+			],
+
+		],	// Fin C17 >6
+		[	// C17 >7 : Le Roi-Sorcier (île)
+			[
+[`Après moults réflexions, vous choisissez de continuer votre voyage pour rejoindre le Roi-Sorcier, ce qui ne semble pas vraiment réjouir le Roi des Océans, bien qu'il ne le laisse pas paraître.`],
+[`"Fort bien." dit la voix dans votre tête. "Cependant, nous ne pouvons vous amener directement à Anck-Maär, car cela nous ferait passer par des eaux qui ne nous sont pas hospitalières, mais nous pouvons vous guider jusqu'à l'île où se trouvent vos alliés."`],
+[`Vous acquiescez et remerciez le Roi, et sans plus de cérémonie, vous repartez avec les Atlantes qui vous avaient amené.`],
+[`Après quelques heures de nage, vous arrivez sur une île et débarquez sur la plage, située à l'orée d'une jungle. Vous ressentez une sensation bizarre qui se dégage d'ici, et les Atlantes, également réceptifs à cette aura, ne restent pas plus longtemps qu'ils n'en ont besoin.`],
+[`Vous vous retrouvez seul sur cette plage, avec deux canots en bois venant sûrement du bateau qui a jeté l'ancre dans la crique. Vous le reconnaissez, c'est le bateau pirate qui vous a attaqué, mais vous ne voyez aucune activité dessus.`],
+[`Comme vous n'avez aucunes idées d'où se trouvent vos “alliés”, vous décidez de vous diriger vers les canots pour rejoindre ce navire, mais d'un coup vous n'êtes plus seul.`],
+[`Un crabe géant sort du sable, et s'approche de manière menaçante. Il se prépare à vous asséner un coup de pince, et vous pouvez : tenter de passer entre ses pattes ; ou essayer d'esquiver le coup pour grimper dans un arbre.`],
+			],
+			[
+[`Passer entre ses pattes`],
+[`Grimper dans un arbre`],
+			],
+			[	// index 2
+[12],
+[13],
+			],
+
+		],	// Fin C17 >7
+		[	// C17 >8 : Marcher normalement (Temple)
+			[
+[`Vous décidez de finalement prendre cette marche normalement, car vous vous faites sûrement des idées.`],
+[`Votre pied mets tout de même un peu plus de temps à se poser sur cette marche, qui se trouve être aussi solide que les autres.`],
+[`Vous êtes rassuré, et reprenez plus tranquillement la descente, sauf qu'en posant le pied sur la marche suivante, celle-ci s'effondre.`],
+[`Par réflexe, vous vous accrochez à la marche de devant. Foramir vient à votre secours et vous aide à remonter sur la marche. Après avoir repris votre souffle et fait baisser votre rythme cardiaque, la descente peut reprendre, avec Foramir en tête à présent.`],
+[`Vous atteignez enfin le sol de cette pièce. En son centre se trouve un piédestal sur lequel est posée une orbe. Cette orbe semble remplie de deux liquides rouges et noirs qui tournoient. C'est d'elle que vient la lumière rouge qui éclaire toute la pièce.`],
+[`Foramir s'en approche en disant :`],
+[`"Voici donc la fameuse relique de Ixarós."`],
+[`Vous comprenez que c'est aussi elle qui crée cette aura qui vous a attiré ici, et maintenant que vous êtes là, vous avez une envie viscérale de prendre l'orbe. Toutefois, vous ne savez pas si cette envie vient vraiment de vous.`],
+[`Au final, décidez-vous de saisir l'orbe ; ou de la laisser ?`],
+			],
+			[
+[`Saisir l'orbe`],
+[`Laisser l'orbe`],
+			],
+			[	// index 2
+[14],
+[15],
+			],
+
+		],	// Fin C17 >8
+		[	// C17 >9 : Sauter sur la marche suivante (Temple)
+			[
+[`Pour ne pas prendre de risque, vous décidez de ne pas marcher sur cette marche et sautez directement sur la suivante.`],
+[`Quand vous arrivez sur celle-ci, à pieds joints, elle s'effondre.`],
+[`Par réflexe, vous vous accrochez à la marche de devant. Foramir vient à votre secours et vous aide à remonter sur la marche. Après avoir repris votre souffle et fait baisser votre rythme cardiaque, la descente peut reprendre, avec Foramir en tête à présent.`],
+[`Vous atteignez enfin le sol de cette pièce. En son centre se trouve un piédestal sur lequel est posée une orbe. Cette orbe semble remplie de deux liquides rouges et noirs qui tournoient. C'est d'elle que vient la lumière rouge qui éclaire toute la pièce.`],
+[`Foramir s'en approche en disant :`],
+[`"Voici donc la fameuse relique de Ixarós."`],
+[`Vous comprenez que c'est aussi elle qui crée cette aura qui vous a attiré ici, et maintenant que vous êtes là, vous avez une envie viscérale de prendre l'orbe. Toutefois, vous ne savez pas si cette envie vient vraiment de vous.`],
+[`Au final, décidez-vous de saisir l'orbe ; ou de la laisser ?`],
+			],
+			[
+[`Saisir l'orbe`],
+[`Laisser l'orbe`],
+			],
+			[	// index 2
+[14],
+[15],
+			],
+
+		],	// Fin C17 >9
+		[	// C17 >10 : Le bleu (Labyrinthe, gauche)
+			[
+[`Vous prenez la direction du couloir derrière le jumeau bleu, et les deux hommes vous souhaitent bon voyage, et bonne chance.`],
+[`Après avoir marché un moment, le design du couloir évolue. Les murs et le sol sont maintenant recouverts de dalles lumineuses colorées, qui vous font penser aux pistes de danse des années '70, du genre de “La Fièvre du Samedi soir”.`],
+[`Quand vous marchez sur les dalles, celles-ci changent de couleur, ce que vous trouvez amusant. Pendant que vous vous déplacez, tout en faisant des pas de danse, vous arrivez à une nouvelle intersection.`],
+[`Vous pouvez : aller tout droit ; ou tourner à droite.`],
+			],
+			[
+[`Aller tout droit`],
+[`Tourner à droite`],
+			],
+			[	// index 2
+[16],
+[17],
+			],
+
+		],	// Fin C17 >10
+		[	// C17 >11 : Le rouge (Labyrinthe, gauche)
+			[
+[`Vous prenez la direction du couloir derrière le jumeau rouge, et les deux hommes vous souhaitent bon voyage, et bonne chance.`],
+[`Après avoir marché un moment, le design du labyrinthe évolue, et devient plus sombre, plus gothique.`],
+[`Vous apercevez plus loin une ouverture sur le mur de droite, mais en vous approchant vous voyez qu'une créature humanoïde bloque le passage. En revanche, vous n'êtes d'abord pas sûr que la créature cornue vous voit en retour, étant donné qu'elle ne possède aucun œil sur son visage. Puis, vous remarquez que ses yeux se trouvent en réalité dans ses paumes de mains.`],
+[`Vous la saluez poliment, et préférez continuer d'avancer.`],
+[`Vous arrivez finalement à une nouvelle intersection, où vous pouvez décider d'aller tout droit ; ou de tourner à gauche.`],
+			],
+			[
+[`Aller tout droit`],
+[`Tourner à gauche`],
+			],
+			[	// index 2
+[18],
+[19],
+			],
+
+		],	// Fin C17 >11
+		[	// C17 >12 : Un jardinier (Labyrinthe, droite)
+			[
+[`Vous répondez au Sphinx que vous pensez que la réponse est “un jardinier”, et le Sphinx vous indique une des directions. Il ne vous dit pas si c'est la bonne réponse, mais quand vous lui passez devant il vous souhaite bon courage.`],
+[`Après avoir marché un moment, le design du labyrinthe évolue. À la place des murs se trouvent maintenant des haies végétales, et vous marchez maintenant sur de la pelouse.`],
+[`Vous arrivez à une nouvelle intersection, et entre les deux couloirs possibles se trouve un trou creusé dans la haie. Allongé dans ce trou siège un étrange gros chat, aux rayures rose et violet, et arborant un grand sourire.`],
+[`"Comment ça “un gros chat” ?" vous dit-il, car apparemment c'est un chat qui parle.`],
+[`"Bien sûr que je parle, sinon, comment pourrai-je vous dire que : si vous allez par ici, vous perdrez la tête ; alors que si vous allez par là, on vous la coupera."`],
+			],
+			[
+[`Allez par ici`],
+[`Allez par là`],
+			],
+			[	// index 2
+[20],
+[21],
+			],
+
+		],	// Fin C17 >12
+		[	// C17 >13 : Hulk (Labyrinthe, droite)
+			[
+[`Vous répondez au Sphinx que vous pensez que la réponse est “Hulk”, et le Sphinx vous indique une des directions. Il ne vous dit pas si c'est la bonne réponse, mais quand vous lui passez devant il vous souhaite bon courage.`],
+[`Vous vous rendez compte que le design du labyrinthe évolue. Le mur lisse laisse place à de la brique orange, que vous retrouvez également au sol.`],
+[`À un moment, pendant que vous marchez, vous sursautez, car vous entendez un cri strident qui dit :`],
+[`"Qu'on lui coupe la tête !"`],
+[`Puis, vous voyez les briques du mur bouger. Le couloir derrière vous se referme, et sur votre gauche une ouverture se crée dans le mur.`],
+[`Souhaitez-vous continuer tout droit ; ou tourner à gauche ?`],
+			],
+			[
+[`Continuer tout droit`],
+[`Tourner à gauche`],
+			],
+			[	// index 2
+[22],
+[23],
+			],
+
+		],	// Fin C17 >13
+
+	],	// Fin Chapitre 17
+
 ]	// Fin  textU4
 
 
