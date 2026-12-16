@@ -2728,7 +2728,7 @@ Vous voyez deux solutions possibles : soit vous pouvez aller rejoindre Gordaz 
 			[
 [`Pour maximiser vos chances de trouver une sortie, vous décidez de prendre la pente descendante avec Lagorad, tandis que Gordaz et Kruto prennent celle qui monte.`],
 [`Arrivés en bas, vous trouvez l'extrémité d'une mèche d'explosifs qui part dans un tunnel dont vous ne voyez pas le bout.`],
-[`Vous vous regardez avec Lagorad, et lui aussi est en train de sourire. Il sort de quoi faire du feu, allume la mèche, et pendant que vous la regardez s'éloigner sans savoir ni où elle va, ni ce qu'elle va potentiellement faire exploser, vous vous demandez si vous devriez rester là ; ou aller rejoindre les autres nains.`],
+[`Vous vous regardez avec Lagorad, et lui aussi est en train de sourire. Il sort de quoi faire du feu, allume la mèche, et pendant que vous la regardez s'éloigner sans savoir ni où elle va, ni ce qu'elle va potentiellement faire exploser, vous vous demandez si vous devriez rester là ; ou tous les deux aller rejoindre les autres nains.`],
 			],
 			[
 [`Rester là avec Lagorad`],
@@ -2942,7 +2942,7 @@ Vous voyez deux solutions possibles : soit vous pouvez aller rejoindre Gordaz 
 			],
 
 		],	// Fin C15 >15
-		[	// C15 >16 : Longer les falaises (île)
+		[	// C15 >16 : Longer les falaises (Labyrinthe)
 			[
 [`Vous longez les falaises, et au bout d'un moment la tempête se calme. Vous trouvez une voie qui permet de monter sur la falaise sans avoir à l'escalader, ce qui est une bonne chose.`],
 [`Vous voyez une sorte de bâtiment au loin, et vous prenez sa direction.`],
@@ -2958,7 +2958,7 @@ Vous voyez deux solutions possibles : soit vous pouvez aller rejoindre Gordaz 
 			],
 
 		],	// Fin C15 >16
-		[	// C15 >17 : Escalader les falaises (île)
+		[	// C15 >17 : Escalader les falaises (Labyrinthe)
 			[
 [`Vous tentez d'escalader la falaise, les prises ne vous paraissent pas si compliquées. La tempête s'arrête pendant votre ascension, mais les prises sont toujours glissantes, et vous chutez.`],
 [`Heureusement, vous n'étiez pas monté très haut : l'escalade n'est pas votre fort.`],
@@ -2978,6 +2978,489 @@ Vous voyez deux solutions possibles : soit vous pouvez aller rejoindre Gordaz 
 		],	// Fin C15 >17
 
 	],	// Fin Chapitre 15
+	[	// Chapitre 16
+		[	// C16 >0 : Questions sur l'Épée (Elfes)
+			[
+[`Vous demandez plus d'informations concernant l'Épée à Galijal, et celui-ci accepte de vous en fournir :`],
+[`"Voyez-vous, l'Épée n'est pas une simple épée. D'ailleurs, vous avez peut-être remarqué que depuis que vous l'avez dégainée pour arriver dans notre monde, celle-ci est maintenant bloquée dans son fourreau. En effet, elle ne sert pas à se battre, bien qu'elle sache se défendre, son but est bien plus noble, presque qu'autant que le sacrifice que Mikha-Ïddou a dû faire lors de la création même de l'Épée."`],
+[`"Alüriy aj Mikha-Ïddou." disent les elfes autour de vous.`],
+[`Vous attendez que Galijal continue d'en dire un peu plus, mais il ne reprend pas la parole. Alors que vous alliez passer à votre deuxième question, concernant les Disciples de Mikha-Ïddou, vous entendez un bruit d'explosion du côté de la montagne. Est-ce que ce sont les nains ?`],
+[`Vous vous demandez si vous devriez aller voir s'ils vont bien, après tout, ce sont aussi des Disciples de Mikha-Ïddou ; mais en même temps, Galijal a également dit que vous n'aviez pas forcément de temps à perdre...`],
+			],
+			[
+[`Se diriger vers le bruit`],
+[`Continuer votre route`],
+			],
+			[	// index 2
+[0],
+[1],
+			],
+
+		],	// Fin C16 >0
+		[	// C16 >1 : Questions sur les Disciples de Mikha-Ïddou (Elfes)
+			[
+[`Vous demandez plus d'informations concernant les “Disciples de Mikha-Ïddou” à Galijal, et celui-ci accepte de vous en fournir :`],
+[`"Voyez-vous, les Disciples de Mikha-Ïddou sont soit des descendants de personnes présentes lors de la création même de l'Épée, soit, comme moi, des personnes directement présentes lors de cet événement, il y a de nombreux cycles de cela.
+J'ai depuis rencontré de nombreux Porteurs d'Épée, car vous faites partie d'une longue lignée, et les Disciples de Mikha-Ïddou ont toujours aidé à accomplir votre Mission, celle qui sauvera une nouvelle fois notre monde du cataclysme, celle pour laquelle Mikha-Ïddou a dû faire le sacrifice qui a permis la création même de l'Épée."`],
+[`"Alüriy aj Mikha-Ïddou." disent les elfes autour de vous.`],
+[`Vous attendez que Galijal continue d'en dire un peu plus, mais il ne reprend pas la parole. Alors que vous alliez passer à votre deuxième question, concernant l'Épée, vous entendez un bruit d'explosion du côté de la montagne. Est-ce que ce sont les nains ?`],
+[`Vous vous demandez si vous devriez aller voir s'ils vont bien, après tout, ce sont aussi des Disciples de Mikha-Ïddou. En même temps, Galijal a également dit que vous n'aviez pas forcément de temps à perdre...`],
+			],
+			[
+[`Se diriger vers le bruit`],
+[`Continuer votre route`],
+			],
+			[	// index 2
+[0],
+[1],
+			],
+
+		],	// Fin C16 >1
+		[	// C16 >2 : Aller chercher Lagorad et Kruto (Nains mine)
+			[
+[`Vous ne savez pas où va vous mener ce wagon, ni votre idée, et vous ne souhaitez pas trop vous éloigner de Lagorad et Kruto, donc vous laissez Gordaz monter dans le wagon pendant que vous allez chercher les deux autres nains.`],
+[`Vous les croisez alors qu'ils montent, l'air excité et avec un grand sourire. Le temps de remonter au wagon, vous leur expliquez ce que vous avez découvert et l'idée que vous avez eue. Ils ont l'air partants, et sautent direct dans le wagon pour rejoindre Gordaz.`],
+[`Le wagon ne devait pas être très loin de s'élancer tout seul car, à l'atterrissage de Lagorad et Kruto, le wagon se met à partir dans la descente et vous devez sauter pour vous y accrocher.`],
+[`Lorsque le wagon arrive en bas de la pente, il a pris beaucoup de vitesse. Vous profitez de la zone horizontale pour vous hisser dans le wagon.`],
+[`Après plusieurs slaloms, petites montées et grosses descentes, vous arrivez à une dernière ligne droite. Dernière, car au bout se trouve un mur.`],
+[`Vous commencez à paniquer, mais vous êtes dépassé par des étincelles remontant une mèche d'explosifs allant droit vers ce mur. Vous y repérez maintenant des tonneaux placés devant, peints en rouge.`],
+[`Lagorad et Kruto se regardent, puis se tapent dans les mains.`],
+[`Vous approchez dangereusement vite du mur, mais quand vous n'êtes plus qu'à une quinzaine de mètres, celui-ci explose et vous le traversez sans encombre.`],
+[`Par contre, maintenant, vous êtes en plein vol plané dans le wagon, car il n'y a plus de rails en dessous de vous. Il n'y a même plus de sol.`],
+[`Le wagon est en rotation vers l'avant et vous êtes éjectés. Finalement, vous atterrissez dans une dune de sable, miraculeusement sans trop de mal.`],
+[`Vous cherchez vos compagnons pour vérifier qu'ils vont bien, et vous les entendez rigoler, donc ça doit être le cas. Vous les rejoignez et rigolez avec eux, pendant que vous discutez ensemble de la folie qu'il vient de vous arriver.`],
+[`Puis, une question se pose : devriez-vous rester vous reposer un moment ici ; ou reprendre la route de suite ?`],
+			],
+			[
+[`Se reposer`],
+[`Repartir`],
+			],
+			[	// index 2
+[2],
+[3],
+			],
+
+		],	// Fin C16 >2
+		[	// C16 >3 : Tester seulement avec Gordaz (Nains mine)
+			[
+[`Vous ne savez pas où va vous mener ce wagon, ni votre idée, et vous ne souhaitez pas déranger Lagorad et Kruto qui font peut-être des choses importantes. Vous laissez donc Gordaz monter dans le wagon, et vous vous préparez à lancer celui-ci dans la pente avant de monter dedans, quand les deux autres nains arrivent.`],
+[`Ils ont l'air excité et avec un grand sourire, et en voyant le wagon, ils sautent directement dedans.`],
+[`Le wagon ne devait pas être très loin de s'élancer tout seul car, à l'atterrissage de Lagorad et Kruto, le wagon se met à partir dans la descente et vous devez sauter pour vous y accrocher.`],
+[`Lorsque le wagon arrive en bas de la pente, il a pris beaucoup de vitesse. Vous profitez de la zone horizontale pour vous hisser dans le wagon.`],
+[`Après plusieurs slaloms, petites montées et grosses descentes, vous arrivez à une dernière ligne droite. Dernière, car au bout se trouve un mur.`],
+[`Vous commencez à paniquer, mais vous êtes dépassé par des étincelles remontant une mèche d'explosifs allant droit vers ce mur. Vous y repérez maintenant des tonneaux placés devant, peints en rouge.`],
+[`Lagorad et Kruto se regardent, puis se tapent dans les mains.`],
+[`Vous approchez dangereusement vite du mur, mais quand vous n'êtes plus qu'à une quinzaine de mètres, celui-ci explose et vous le traversez sans encombre.`],
+[`Par contre, maintenant, vous êtes en plein vol plané dans le wagon, car il n'y a plus de rails en dessous de vous. Il n'y a même plus de sol.`],
+[`Le wagon est en rotation vers l'avant et vous êtes éjectés. Finalement, vous atterrissez dans une dune de sable, miraculeusement sans trop de mal.`],
+[`Vous cherchez vos compagnons pour vérifier qu'ils vont bien, et vous les entendez rigoler, donc ça doit être le cas. Vous les rejoignez et rigolez avec eux, pendant que vous discutez ensemble de la folie qu'il vient de vous arriver.`],
+[`Puis, une question se pose : devriez-vous rester vous reposer un moment ici ; ou reprendre la route de suite ?`],
+			],
+			[
+[`Se reposer`],
+[`Repartir`],
+			],
+			[	// index 2
+[2],
+[3],
+			],
+
+		],	// Fin C16 >3
+		[	// C16 >4 :  Aller chercher Lagorad et Kruto (Nains mine) -Gordaz blessé
+			[
+[`Vous ne savez pas où va vous mener ce wagon, ni votre idée, et vous ne souhaitez pas trop vous éloigner de Lagorad et Kruto, donc vous laissez Gordaz monter dans le wagon pendant que vous allez chercher les deux autres nains.`],
+[`Vous les croisez alors qu'ils montent, l'air excité et avec un grand sourire. Le temps de remonter au wagon, vous leur expliquez ce que vous avez découvert et l'idée que vous avez eue. Ils ont l'air partants, et sautent direct dans le wagon pour rejoindre Gordaz.`],
+[`Le wagon ne devait pas être très loin de s'élancer tout seul car, à l'atterrissage de Lagorad et Kruto, le wagon se met à partir dans la descente et vous devez sauter pour vous y accrocher.`],
+[`Lorsque le wagon arrive en bas de la pente, il a pris beaucoup de vitesse. Vous profitez de la zone horizontale pour vous hisser dans le wagon.`],
+[`Après plusieurs slaloms, petites montées et grosses descentes, vous arrivez à une dernière ligne droite. Dernière, car au bout se trouve un mur.`],
+[`Vous commencez à paniquer, mais vous êtes dépassé par des étincelles remontant une mèche d'explosifs allant droit vers ce mur. Vous y repérez maintenant des tonneaux placés devant, peints en rouge.`],
+[`Lagorad et Kruto se regardent, puis se tapent dans les mains.`],
+[`Vous approchez dangereusement vite du mur, mais quand vous n'êtes plus qu'à une quinzaine de mètres, celui-ci explose et vous le traversez sans encombre.`],
+[`Par contre, maintenant, vous êtes en plein vol plané dans le wagon, car il n'y a plus de rails en dessous de vous. Il n'y a même plus de sol.`],
+[`Le wagon est en rotation vers l'avant et vous êtes éjectés. Finalement, vous atterrissez dans une dune de sable, miraculeusement sans trop de mal.`],
+[`Vous cherchez vos compagnons pour vérifier qu'ils vont bien, et quand vous les trouvez, ils sont agenouillés autour de Gordaz.`],
+[`Lagorad vous dit, plein d'émotion dans la voix :`],
+[`"Une chute pareille n'est qu'une broutille pour les nains aguerris que nous sommes, mais le coup porté par la statue de fer que Gordaz a reçu, c'est ça qui l'a mortellement blessé. Il a pu encaisser tous nos déboires dans les grottes, mais il a vécu sa dernière cascade..."`],
+[`Gordaz vous regarde, les yeux brumeux, et dit dans un dernier souffle :`],
+[`"Mûriz kar Mikha-Ïddou."`],
+[`Lagorad, Kruto, et vous-même répétez ce mantra, avant que la vie ne quitte Gordaz.`],
+[`Vous restez tous silencieux, le regard dans le vide. Vous ne savez pas pendant combien de temps vous restez ainsi, mais au bout d'un moment une question vous vient : devriez-vous prendre le temps de faire une sépulture pour Gordaz, selon les rites des nains ; ou reprendre la route de suite.`],
+			],
+			[
+[`Sépulture pour Gordaz`],
+[`Reprendre la route`],
+			],
+			[	// index 2
+[4],
+[5],
+			],
+
+		],	// Fin C16 >4
+		[	// C16 >5 :  Tester seulement avec Gordaz (Nains mine) -Gordaz blessé
+			[
+[`Vous ne savez pas où va vous mener ce wagon, ni votre idée, et vous ne souhaitez pas déranger Lagorad et Kruto qui font peut-être des choses importantes. Vous laissez donc Gordaz monter dans le wagon, et vous vous préparez à lancer celui-ci dans la pente avant de monter dedans, quand les deux autres nains arrivent.`],
+[`Ils ont l'air excité et avec un grand sourire, et en voyant le wagon, ils sautent directement dedans.`],
+[`Le wagon ne devait pas être très loin de s'élancer tout seul car, à l'atterrissage de Lagorad et Kruto, le wagon se met à partir dans la descente et vous devez sauter pour vous y accrocher.`],
+[`Lorsque le wagon arrive en bas de la pente, il a pris beaucoup de vitesse. Vous profitez de la zone horizontale pour vous hisser dans le wagon.`],
+[`Après plusieurs slaloms, petites montées et grosses descentes, vous arrivez à une dernière ligne droite. Dernière, car au bout se trouve un mur.`],
+[`Vous commencez à paniquer, mais vous êtes dépassé par des étincelles remontant une mèche d'explosifs allant droit vers ce mur. Vous y repérez maintenant des tonneaux placés devant, peints en rouge.`],
+[`Lagorad et Kruto se regardent, puis se tapent dans les mains.`],
+[`Vous approchez dangereusement vite du mur, mais quand vous n'êtes plus qu'à une quinzaine de mètres, celui-ci explose et vous le traversez sans encombre.`],
+[`Par contre, maintenant, vous êtes en plein vol plané dans le wagon, car il n'y a plus de rails en dessous de vous. Il n'y a même plus de sol.`],
+[`Le wagon est en rotation vers l'avant et vous êtes éjectés. Finalement, vous atterrissez dans une dune de sable, miraculeusement sans trop de mal.`],
+[`Vous cherchez vos compagnons pour vérifier qu'ils vont bien, et quand vous les trouvez, ils sont agenouillés autour de Gordaz.`],
+[`Lagorad vous dit, plein d'émotion dans la voix :`],
+[`"Une chute pareille n'est qu'une broutille pour les nains aguerris que nous sommes, mais le coup porté par la statue de fer que Gordaz a reçu, c'est ça qui l'a mortellement blessé. Il a pu encaisser tous nos déboires dans les grottes, mais il a vécu sa dernière cascade..."`],
+[`Gordaz vous regarde, les yeux brumeux, et dit dans un dernier souffle :`],
+[`"Mûriz kar Mikha-Ïddou."`],
+[`Lagorad, Kruto, et vous-même répétez ce mantra, avant que la vie ne quitte Gordaz.`],
+[`Vous restez tous silencieux, le regard dans le vide. Vous ne savez pas pendant combien de temps vous restez ainsi, mais au bout d'un moment une question vous vient : devriez-vous prendre le temps de faire une sépulture pour Gordaz, selon les rites des nains ; ou reprendre la route de suite.`],
+			],
+			[
+[`Sépulture pour Gordaz`],
+[`Reprendre la route`],
+			],
+			[	// index 2
+[4],
+[5],
+			],
+
+		],	// Fin C16 >5
+		[	// C16 >6 : Rester là avec Lagorad (Nains mine)
+			[
+[`La mèche est allumée, et vous la regardez s'éloigner aux côtés de Lagorad. Quand au bout d'un moment vous ne la voyez plus, vous vous dites que ce n'est peut-être pas la peine de rester là, et vous décidez de monter voir vos compagnons, en attendant d'entendre le possible “boom”.`],
+[`Alors que vous remontez, vous croisez Kruto qui descendait vous voir. Il vous dit qu'avec Gordaz, ils ont trouvé un wagon, et qu'il serait possible de s'en servir pour explorer la vieille mine.`],
+[`Vous retrouvez le wagon où Gordaz est déjà installé, et Lagorad et Kruto sautent dedans.`],
+[`Le wagon ne devait pas être très loin de s'élancer tout seul car, à l'atterrissage de Lagorad et Kruto, le wagon se met à partir dans la descente et vous devez sauter pour vous y accrocher.`],
+[`Lorsque le wagon arrive en bas de la pente, il a pris beaucoup de vitesse. Vous profitez de la zone horizontale pour vous hisser dans le wagon.`],
+[`Après plusieurs slaloms, petites montées et grosses descentes, vous arrivez à une dernière ligne droite. Dernière, car au bout se trouve un mur.`],
+[`Vous commencez à paniquer, mais vous êtes dépassé par des étincelles remontant une mèche d'explosifs allant droit vers ce mur. Vous y repérez maintenant des tonneaux placés devant, peints en rouge.`],
+[`Lagorad et Kruto se regardent, puis se tapent dans les mains.`],
+[`Vous approchez dangereusement vite du mur, mais quand vous n'êtes plus qu'à une quinzaine de mètres, celui-ci explose et vous le traversez sans encombre.`],
+[`Par contre, maintenant, vous êtes en plein vol plané dans le wagon, car il n'y a plus de rails en dessous de vous. Il n'y a même plus de sol.`],
+[`Le wagon est en rotation vers l'avant et vous êtes éjectés. Finalement, vous atterrissez dans une dune de sable, miraculeusement sans trop de mal.`],
+[`Vous cherchez vos compagnons pour vérifier qu'ils vont bien, et vous les entendez rigoler, donc ça doit être le cas. Vous les rejoignez et rigolez avec eux, pendant que vous discutez ensemble de la folie qu'il vient de vous arriver.`],
+[`Puis, une question se pose : devriez-vous rester vous reposer un moment ici ; ou reprendre la route de suite ?`],
+			],
+			[
+[`Se reposer`],
+[`Repartir`],
+			],
+			[	// index 2
+[2],
+[3],
+			],
+
+		],	// Fin C16 >6
+		[	// C16 >7 : Rejoindre Gordaz et Kruto (Nains mine)
+			[
+[`La mèche est allumée, et vous ne prenez pas le temps de la regarder s'éloigner. Vous préférez monter voir vos compagnons, en attendant d'entendre le possible “boom”.`],
+[`Alors que vous remontez, vous croisez Kruto qui descendait vous voir. Il vous dit qu'avec Gordaz, ils ont trouvé un wagon, et qu'il serait possible de s'en servir pour explorer la vieille mine.`],
+[`Vous retrouvez le wagon où Gordaz est déjà installé, et Lagorad et Kruto sautent dedans.`],
+[`Le wagon ne devait pas être très loin de s'élancer tout seul car, à l'atterrissage de Lagorad et Kruto, le wagon se met à partir dans la descente et vous devez sauter pour vous y accrocher.`],
+[`Lorsque le wagon arrive en bas de la pente, il a pris beaucoup de vitesse. Vous profitez de la zone horizontale pour vous hisser dans le wagon.`],
+[`Après plusieurs slaloms, petites montées et grosses descentes, vous arrivez à une dernière ligne droite. Dernière, car au bout se trouve un mur.`],
+[`Vous commencez à paniquer, mais vous êtes dépassé par des étincelles remontant une mèche d'explosifs allant droit vers ce mur. Vous y repérez maintenant des tonneaux placés devant, peints en rouge.`],
+[`Lagorad et Kruto se regardent, puis se tapent dans les mains.`],
+[`Vous approchez dangereusement vite du mur, mais quand vous n'êtes plus qu'à une quinzaine de mètres, celui-ci explose et vous le traversez sans encombre.`],
+[`Par contre, maintenant, vous êtes en plein vol plané dans le wagon, car il n'y a plus de rails en dessous de vous. Il n'y a même plus de sol.`],
+[`Le wagon est en rotation vers l'avant et vous êtes éjectés. Finalement, vous atterrissez dans une dune de sable, miraculeusement sans trop de mal.`],
+[`Vous cherchez vos compagnons pour vérifier qu'ils vont bien, et vous les entendez rigoler, donc ça doit être le cas. Vous les rejoignez et rigolez avec eux, pendant que vous discutez ensemble de la folie qu'il vient de vous arriver.`],
+[`Puis, une question se pose : devriez-vous rester vous reposer un moment ici ; ou reprendre la route de suite ?`],
+			],
+			[
+[`Se reposer`],
+[`Repartir`],
+			],
+			[	// index 2
+[2],
+[3],
+			],
+
+		],	// Fin C16 >7
+		[	// C16 >8 :  Rester là avec Lagorad (Nains mine) -Gordaz blessé
+			[
+[`La mèche est allumée, et vous la regardez s'éloigner aux côtés de Lagorad. Quand au bout d'un moment vous ne la voyez plus, vous vous dites que ce n'est peut-être pas la peine de rester là, et vous décidez de monter voir vos compagnons, en attendant d'entendre le possible “boom”.`],
+[`Alors que vous remontez, vous croisez Kruto qui descendait vous voir. Il vous dit qu'avec Gordaz, ils ont trouvé un wagon, et qu'il serait possible de s'en servir pour explorer la vieille mine.`],
+[`Vous retrouvez le wagon où Gordaz est déjà installé, et Lagorad et Kruto sautent dedans.`],
+[`Le wagon ne devait pas être très loin de s'élancer tout seul car, à l'atterrissage de Lagorad et Kruto, le wagon se met à partir dans la descente et vous devez sauter pour vous y accrocher.`],
+[`Lorsque le wagon arrive en bas de la pente, il a pris beaucoup de vitesse. Vous profitez de la zone horizontale pour vous hisser dans le wagon.`],
+[`Après plusieurs slaloms, petites montées et grosses descentes, vous arrivez à une dernière ligne droite. Dernière, car au bout se trouve un mur.`],
+[`Vous commencez à paniquer, mais vous êtes dépassé par des étincelles remontant une mèche d'explosifs allant droit vers ce mur. Vous y repérez maintenant des tonneaux placés devant, peints en rouge.`],
+[`Lagorad et Kruto se regardent, puis se tapent dans les mains.`],
+[`Vous approchez dangereusement vite du mur, mais quand vous n'êtes plus qu'à une quinzaine de mètres, celui-ci explose et vous le traversez sans encombre.`],
+[`Par contre, maintenant, vous êtes en plein vol plané dans le wagon, car il n'y a plus de rails en dessous de vous. Il n'y a même plus de sol.`],
+[`Le wagon est en rotation vers l'avant et vous êtes éjectés. Finalement, vous atterrissez dans une dune de sable, miraculeusement sans trop de mal.`],
+[`Vous cherchez vos compagnons pour vérifier qu'ils vont bien, et quand vous les trouvez, ils sont agenouillés autour de Gordaz.`],
+[`Lagorad vous dit, plein d'émotion dans la voix :`],
+[`"Une chute pareille n'est qu'une broutille pour les nains aguerris que nous sommes, mais le coup porté par la statue de fer que Gordaz a reçu, c'est ça qui l'a mortellement blessé. Il a pu encaisser tous nos déboires dans les grottes, mais il a vécu sa dernière cascade..."`],
+[`Gordaz vous regarde, les yeux brumeux, et dit dans un dernier souffle :`],
+[`"Mûriz kar Mikha-Ïddou."`],
+[`Lagorad, Kruto, et vous-même répétez ce mantra, avant que la vie ne quitte Gordaz.`],
+[`Vous restez tous silencieux, le regard dans le vide. Vous ne savez pas pendant combien de temps vous restez ainsi, mais au bout d'un moment une question vous vient : devriez-vous prendre le temps de faire une sépulture pour Gordaz, selon les rites des nains ; ou reprendre la route de suite.`],
+			],
+			[
+[`Sépulture pour Gordaz`],
+[`Reprendre la route`],
+			],
+			[	// index 2
+[4],
+[5],
+			],
+
+		],	// Fin C16 >8
+		[	// C16 >9 :  Rejoindre Gordaz et Kruto (Nains mine) -Gordaz blessé
+			[
+[`La mèche est allumée, et vous ne prenez pas le temps de la regarder s'éloigner. Vous préférez monter voir vos compagnons, en attendant d'entendre le possible “boom”.`],
+[`Alors que vous remontez, vous croisez Kruto qui descendait vous voir. Il vous dit qu'avec Gordaz, ils ont trouvé un wagon, et qu'il serait possible de s'en servir pour explorer la vieille mine.`],
+[`Vous retrouvez le wagon où Gordaz est déjà installé, et Lagorad et Kruto sautent dedans.`],
+[`Le wagon ne devait pas être très loin de s'élancer tout seul car, à l'atterrissage de Lagorad et Kruto, le wagon se met à partir dans la descente et vous devez sauter pour vous y accrocher.`],
+[`Lorsque le wagon arrive en bas de la pente, il a pris beaucoup de vitesse. Vous profitez de la zone horizontale pour vous hisser dans le wagon.`],
+[`Après plusieurs slaloms, petites montées et grosses descentes, vous arrivez à une dernière ligne droite. Dernière, car au bout se trouve un mur.`],
+[`Vous commencez à paniquer, mais vous êtes dépassé par des étincelles remontant une mèche d'explosifs allant droit vers ce mur. Vous y repérez maintenant des tonneaux placés devant, peints en rouge.`],
+[`Lagorad et Kruto se regardent, puis se tapent dans les mains.`],
+[`Vous approchez dangereusement vite du mur, mais quand vous n'êtes plus qu'à une quinzaine de mètres, celui-ci explose et vous le traversez sans encombre.`],
+[`Par contre, maintenant, vous êtes en plein vol plané dans le wagon, car il n'y a plus de rails en dessous de vous. Il n'y a même plus de sol.`],
+[`Le wagon est en rotation vers l'avant et vous êtes éjectés. Finalement, vous atterrissez dans une dune de sable, miraculeusement sans trop de mal.`],
+[`Vous cherchez vos compagnons pour vérifier qu'ils vont bien, et quand vous les trouvez, ils sont agenouillés autour de Gordaz.`],
+[`Lagorad vous dit, plein d'émotion dans la voix :`],
+[`"Une chute pareille n'est qu'une broutille pour les nains aguerris que nous sommes, mais le coup porté par la statue de fer que Gordaz a reçu, c'est ça qui l'a mortellement blessé. Il a pu encaisser tous nos déboires dans les grottes, mais il a vécu sa dernière cascade..."`],
+[`Gordaz vous regarde, les yeux brumeux, et dit dans un dernier souffle :`],
+[`"Mûriz kar Mikha-Ïddou."`],
+[`Lagorad, Kruto, et vous-même répétez ce mantra, avant que la vie ne quitte Gordaz.`],
+[`Vous restez tous silencieux, le regard dans le vide. Vous ne savez pas pendant combien de temps vous restez ainsi, mais au bout d'un moment une question vous vient : devriez-vous prendre le temps de faire une sépulture pour Gordaz, selon les rites des nains ; ou reprendre la route de suite.`],
+			],
+			[
+[`Sépulture pour Gordaz`],
+[`Reprendre la route`],
+			],
+			[	// index 2
+[4],
+[5],
+			],
+
+		],	// Fin C16 >9
+		[	// C16 >10 : Rejoindre Lagorad (NainsVille gobelins)
+			[
+[`Vous courez après Lagorad qui, pour une raison quelconque, est parti faire diversion avec de grands gestes en direction de la tête du dragon, pendant que Gordaz et Kruto sont partis vers sa queue.`],
+[`Le dragon ne semble pas capable de cracher du feu. Ce n'est pas faute d'essayer, peut-être par réflexe, mais il ne sort de sa bouche que des étincelles. Vous repérez des cicatrices au niveau de la gorge du dragon, comme si on l'avait opéré. Peut-être pour lui enlever des glandes de produits inflammables.`],
+[`Pendant que vous réfléchissez à ça, notamment pour ne pas paniquer du fait d'être devant un dragon à l'allure menaçante, vous l'entendez hurler. Il tourne la tête vers Gordaz et Kruto, que vous voyez en train de couper la cheville du dragon avec leurs haches, afin de le libérer de sa chaîne.`],
+[`Pour attirer le dragon vers lui plutôt que les deux autres nains, Lagorad lui envoie une hachette dans l'œil, puis se met à courir à l'opposé. Le dragon hurle de douleur alors qu'il tire sur sa chaîne pour se rapprocher du nain, et finalement la cheville cède et le dragon explose le mur avec sa tête, créant une ouverture vers l'extérieur.`],
+[`La liberté lui seyant plus que de manger quelques nains, celui-ci se prépare au décollage. Lagorad vous crie dessus pour vous sortir de votre contemplation et vous remettre dans l'action. Vous le rejoignez alors qu'il est avec Gordaz et Kruto, en train d'escalader la jambe du dragon.`],
+[`Alors qu'il s'envole en dehors de la montagne, créant un éboulis qui doit s'entendre à des kilomètres à la ronde, vous vous envolez également vers le désert.`],
+[`Vous êtes assez haut, mais vous ne pouvez pas rester avec le dragon plus longtemps car il continue de monter, donc vous sautez.`],
+[`Après une petite chute libre de quelques secondes, mais qui en paraît beaucoup plus, vous atterrissez dans une dune de sable, miraculeusement sans trop de mal.`],
+[`Vous cherchez vos compagnons pour vérifier qu'ils vont bien, et vous les entendez rigoler, donc ça doit être le cas. Vous les rejoignez et rigolez avec eux, pendant que vous discutez ensemble de la folie qu'il vient de vous arriver.`],
+[`Puis, une question se pose : devriez-vous rester vous reposer un moment ici ; ou reprendre la route de suite ?`],
+			],
+			[
+[`Se reposer`],
+[`Repartir`],
+			],
+			[	// index 2
+[2],
+[3],
+			],
+
+		],	// Fin C16 >10
+		[	// C16 >11 : Rejoindre Gordaz et Kruto (NainsVille gobelins)
+			[
+[`Vous courez après Gordaz et Kruto, pendant que Lagorad semble vouloir faire diversion avec de grands gestes en direction de la tête du dragon.`],
+[`Vous arrivez proche de la jambe enchaînée du dragon. Les deux nains sortent leurs haches et se mettent à donner de grands coups dans sa cheville, dans l'idée de libérer le dragon de sa chaîne.`],
+[`Celui-ci hurle à chaque coup sur cette zone sensible, et tente de rapprocher sa tête de vous, mais Lagorad lui envoie une hachette dans l'œil.`],
+[`Le dragon hurle de douleur alors qu'il tire sur sa chaîne pour se rapprocher du nain, et finalement la cheville cède et le dragon explose le mur avec sa tête, créant une ouverture vers l'extérieur.
+La liberté lui seyant plus que de manger quelques nains, celui-ci se prépare au décollage. Les nains vous crient dessus pour vous sortir de votre contemplation et vous remettre dans l'action. Vous les rejoignez, en train d'escalader la jambe du dragon.`],
+[`Alors qu'il s'envole en dehors de la montagne, créant un éboulis qui doit s'entendre à des kilomètres à la ronde, vous vous envolez également vers le désert.`],
+[`Vous êtes assez haut, mais vous ne pouvez pas rester avec le dragon plus longtemps car il continue de monter, donc vous sautez.`],
+[`Après une petite chute libre de quelques secondes, mais qui en paraît beaucoup plus, vous atterrissez dans une dune de sable, miraculeusement sans trop de mal.`],
+[`Vous cherchez vos compagnons pour vérifier qu'ils vont bien, et vous les entendez rigoler, donc ça doit être le cas. Vous les rejoignez et rigolez avec eux, pendant que vous discutez ensemble de la folie qu'il vient de vous arriver.`],
+[`Puis, une question se pose : devriez-vous rester vous reposer un moment ici ; ou reprendre la route de suite ?`],
+			],
+			[
+[`Se reposer`],
+[`Repartir`],
+			],
+			[	// index 2
+[2],
+[3],
+			],
+
+		],	// Fin C16 >11
+		[	// C16 >12 :  Rejoindre Lagorad (NainsVille gobelins) -Gordaz blessé
+			[
+[`Vous courez après Lagorad qui, pour une raison quelconque, est parti faire diversion avec de grands gestes en direction de la tête du dragon, pendant que Gordaz et Kruto sont partis vers sa queue.`],
+[`Le dragon ne semble pas capable de cracher du feu. Ce n'est pas faute d'essayer, peut-être par réflexe, mais il ne sort de sa bouche que des étincelles. Vous repérez des cicatrices au niveau de la gorge du dragon, comme si on l'avait opéré. Peut-être pour lui enlever des glandes de produits inflammables.`],
+[`Pendant que vous réfléchissez à ça, notamment pour ne pas paniquer du fait d'être devant un dragon à l'allure menaçante, vous l'entendez hurler. Il tourne la tête vers Gordaz et Kruto, que vous voyez en train de couper la cheville du dragon avec leurs haches, afin de le libérer de sa chaîne.`],
+[`Pour attirer le dragon vers lui plutôt que les deux autres nains, Lagorad lui envoie une hachette dans l'œil, puis se met à courir à l'opposé. Le dragon hurle de douleur alors qu'il tire sur sa chaîne pour se rapprocher du nain, et finalement la cheville cède et le dragon explose le mur avec sa tête, créant une ouverture vers l'extérieur.`],
+[`La liberté lui seyant plus que de manger quelques nains, celui-ci se prépare au décollage. Lagorad vous crie dessus pour vous sortir de votre contemplation et vous remettre dans l'action. Vous le rejoignez alors qu'il est avec Gordaz et Kruto, en train d'escalader la jambe du dragon.`],
+[`Alors qu'il s'envole en dehors de la montagne, créant un éboulis qui doit s'entendre à des kilomètres à la ronde, vous vous envolez également vers le désert.`],
+[`Vous êtes assez haut, mais vous ne pouvez pas rester avec le dragon plus longtemps car il continue de monter, donc vous sautez.`],
+[`Après une petite chute libre de quelques secondes, mais qui en paraît beaucoup plus, vous atterrissez dans une dune de sable, miraculeusement sans trop de mal.`],
+[`Vous cherchez vos compagnons pour vérifier qu'ils vont bien, et quand vous les trouvez, ils sont agenouillés autour de Gordaz.`],
+[`Lagorad vous dit, plein d'émotion dans la voix :`],
+[`"Une chute pareille n'est qu'une broutille pour les nains aguerris que nous sommes, mais le coup porté par la statue de fer que Gordaz a reçu, c'est ça qui l'a mortellement blessé. Il a pu encaisser tous nos déboires dans les grottes, mais il a vécu sa dernière cascade..."`],
+[`Gordaz vous regarde, les yeux brumeux, et dit dans un dernier souffle :`],
+[`"Mûriz kar Mikha-Ïddou."`],
+[`Lagorad, Kruto, et vous-même répétez ce mantra, avant que la vie ne quitte Gordaz.`],
+[`Vous restez tous silencieux, le regard dans le vide. Vous ne savez pas pendant combien de temps vous restez ainsi, mais au bout d'un moment une question vous vient : devriez-vous prendre le temps de faire une sépulture pour Gordaz, selon les rites des nains ; ou reprendre la route de suite.`],
+			],
+			[
+[`Sépulture pour Gordaz`],
+[`Reprendre la route`],
+			],
+			[	// index 2
+[4],
+[5],
+			],
+
+		],	// Fin C16 >12
+		[	// C16 >13 :  Rejoindre Gordaz et Kruto (NainsVille gobelins) -Gordaz blessé
+			[
+[`Vous courez après Gordaz et Kruto, pendant que Lagorad semble vouloir faire diversion avec de grands gestes en direction de la tête du dragon.`],
+[`Vous arrivez proche de la jambe enchaînée du dragon. Les deux nains sortent leurs haches et se mettent à donner de grands coups dans sa cheville, dans l'idée de libérer le dragon de sa chaîne.`],
+[`Celui-ci hurle à chaque coup sur cette zone sensible, et tente de rapprocher sa tête de vous, mais Lagorad lui envoie une hachette dans l'œil.`],
+[`Le dragon hurle de douleur alors qu'il tire sur sa chaîne pour se rapprocher du nain, et finalement la cheville cède et le dragon explose le mur avec sa tête, créant une ouverture vers l'extérieur.
+La liberté lui seyant plus que de manger quelques nains, celui-ci se prépare au décollage. Les nains vous crient dessus pour vous sortir de votre contemplation et vous remettre dans l'action. Vous les rejoignez, en train d'escalader la jambe du dragon.`],
+[`Alors qu'il s'envole en dehors de la montagne, créant un éboulis qui doit s'entendre à des kilomètres à la ronde, vous vous envolez également vers le désert.`],
+[`Vous êtes assez haut, mais vous ne pouvez pas rester avec le dragon plus longtemps car il continue de monter, donc vous sautez.`],
+[`Après une petite chute libre de quelques secondes, mais qui en paraît beaucoup plus, vous atterrissez dans une dune de sable, miraculeusement sans trop de mal.`],
+[`Vous cherchez vos compagnons pour vérifier qu'ils vont bien, et quand vous les trouvez, ils sont agenouillés autour de Gordaz.`],
+[`Lagorad vous dit, plein d'émotion dans la voix :`],
+[`"Une chute pareille n'est qu'une broutille pour les nains aguerris que nous sommes, mais le coup porté par la statue de fer que Gordaz a reçu, c'est ça qui l'a mortellement blessé. Il a pu encaisser tous nos déboires dans les grottes, mais il a vécu sa dernière cascade..."`],
+[`Gordaz vous regarde, les yeux brumeux, et dit dans un dernier souffle :`],
+[`"Mûriz kar Mikha-Ïddou."`],
+[`Lagorad, Kruto, et vous-même répétez ce mantra, avant que la vie ne quitte Gordaz.`],
+[`Vous restez tous silencieux, le regard dans le vide. Vous ne savez pas pendant combien de temps vous restez ainsi, mais au bout d'un moment une question vous vient : devriez-vous prendre le temps de faire une sépulture pour Gordaz, selon les rites des nains ; ou reprendre la route de suite.`],
+			],
+			[
+[`Sépulture pour Gordaz`],
+[`Reprendre la route`],
+			],
+			[	// index 2
+[4],
+[5],
+			],
+
+		],	// Fin C16 >13
+		[	// C16 >14 : Vous les avez rencontrés (Atlante)
+			[
+[`Vous répondez au Roi qu'effectivement, vous avez déjà croisé la route de personnes se disant "Disciples de Mikha-Ïddou", bien que vous n'en sachiez pas beaucoup plus. Le Roi vous explique :`],
+[`"Qu'ils soient des nains ou des elfes, les Disciples de Mikha-Ïddou préfèrent garder le secret de la Mission du Porteur d'Épée, même à celui-ci. Certains elfes étaient là au tout début des cycles de l'Épée, mais la plupart des Disciples d'aujourd'hui sont les descendant de ceux qui ont permis la création même de ces cycles, et sauvegardés notre monde du cataclysme par cette action.
+La Mission en elle-même nous est inconnue, mais sa résultante est d'une importance primordiale pour nous, ainsi que pour toutes les créatures de ce monde, car si la Mission n'est pas menée à bien, cela signifie tout simplement la fin."`],
+[`Le Roi vous laisse digérer toutes ces informations sur le fait que vous devez accomplir une Mission inconnue censée sauver le monde de la destruction. Puis, vous répondez :`],
+[`"Mais apparemment, il y a aussi une histoire de prophétie, avec le Roi-Sorcier que je dois rejoindre. Où est-ce que ça prend place dans toute cette histoire ?"`],
+[`"Je n'ai jamais entendu parler de cette prophétie concernant le Roi-Sorcier, je sais simplement que celui-ci n'est pas un allié à nous." vous répond le Roi. "Un choix s'impose donc à vous, et nous vous porterons assistance quelle que soit votre décision : souhaitez-vous que nous vous remettions sur le chemin de la Mission et des Disciples de Mikha-Ïddou ; ou préférez-vous continuer sur celui de cette “prophétie” et rejoindre le Roi-Sorcier ?"`],
+			],
+			[
+[`Les Diciples de Mikha-Ïddou`],
+[`Le Roi-Sorcier`],
+			],
+			[	// index 2
+[6],
+[7],
+			],
+
+		],	// Fin C16 >14
+		[	// C16 >15 : Vous ne les avez pas rencontrés (Atlante)
+			[
+[`Vous répondez au Roi que vous n'en avez jamais entendu parler, et le Roi vous explique :`],
+[`"Qu'ils soient des nains ou des elfes, les Disciples de Mikha-Ïddou préfèrent garder le secret de la Mission du Porteur d'Épée, même à celui-ci. Certains elfes étaient là au tout début des cycles de l'Épée, mais la plupart des Disciples d'aujourd'hui sont les descendant de ceux qui ont permis la création même de ces cycles, et sauvegardés notre monde du cataclysme par cette action.
+La Mission en elle-même nous est inconnue, mais sa résultante est d'une importance primordiale pour nous, ainsi que pour toutes les créatures de ce monde, car si la Mission n'est pas menée à bien, cela signifie tout simplement la fin."`],
+[`Le Roi vous laisse digérer toutes ces informations sur le fait que vous devez accomplir une Mission inconnue censée sauver le monde de la destruction. Puis, vous répondez :`],
+[`"Mais apparemment, il y a aussi une histoire de prophétie, avec le Roi-Sorcier que je dois rejoindre. Où est-ce que ça prend place dans toute cette histoire ?"`],
+[`"Je n'ai jamais entendu parler de cette prophétie concernant le Roi-Sorcier, je sais simplement que celui-ci n'est pas un allié à nous." vous répond le Roi. "Un choix s'impose donc à vous, et nous vous porterons assistance quelle que soit votre décision : souhaitez-vous que nous vous remettions sur le chemin de la Mission et des Disciples de Mikha-Ïddou ; ou préférez-vous continuer sur celui de cette “prophétie” et rejoindre le Roi-Sorcier ?"`],
+			],
+			[
+[`Les Diciples de Mikha-Ïddou`],
+[`Le Roi-Sorcier`],
+			],
+			[	// index 2
+[6],
+[7],
+			],
+
+		],	// Fin C16 >15
+		[	// C16 >16 : Entrer dans le Temple (île)
+			[
+[`Vous entrez dans le Temple, toujours attiré par cette aura envoûtante. Vous arrivez dans une salle cylindrique, une sorte de puits d'où monte une lumière rouge vacillante. Un escalier longeant les murs descend dans les profondeurs.`],
+[`Vous prenez la tête de la marche, en vous collant contre le mur car, à force de tourner, le tournis vous guette.`],
+[`Vous remarquez soudain que la prochaine marche vous semble bizarre, et vous vous souvenez que vous êtes dans un temple dans la jungle, et qu'il peut y avoir des pièges dans ce genre d'endroit.`],
+[`Vous pouvez tout de même avancer sur cette marche, car c'est peut-être juste dans votre tête ; ou par sûreté, vous pouvez sauter par-dessus directement sur la suivante ?`],
+			],
+			[
+[`Marcher normalement`],
+[`Sauter sur la marche suivante`],
+			],
+			[	// index 2
+[8],
+[9],
+			],
+
+		],	// Fin C16 >16
+		[	// C16 >17 : Retourner au bateau (île)
+			[
+[`Vous n'aimez pas le fait d'être attiré ici, ni l'étrange sensation que ce lieu vous fait ressentir, donc vous décidez de faire demi-tour pour retourner au bateau.`],
+[`Cela ne semble pas du goût des squelettes animés, armés de sabres, sortant de terre devant vous alors que vous commenciez à vous éloigner du temple.`],
+[`Un combat commence entre vos matelots et les squelettes, mais en plus d'être immortels, les squelettes sont très nombreux et vous encerclent, vous forçant à entrer dans le Temple.`],
+[`Vous cédez donc, et pénétrez dans le Temple de Ixarós. Vous arrivez dans une salle cylindrique, une sorte de puits d'où monte une lumière rouge vacillante. Un escalier longeant les murs descend dans les profondeurs.`],
+[`Vous prenez la tête de la marche, en vous collant contre le mur car, à force de tourner, le tournis vous guette.`],
+[`Vous remarquez soudain que la prochaine marche vous semble bizarre, et vous vous souvenez que vous êtes dans un temple dans la jungle, et qu'il peut y avoir des pièges dans ce genre d'endroit.`],
+[`Vous pouvez tout de même avancer sur cette marche, car c'est peut-être juste dans votre tête ; ou par sûreté, vous pouvez sauter par-dessus directement sur la suivante ?`],
+			],
+			[
+[`Marcher normalement`],
+[`Sauter sur la marche suivante`],
+			],
+			[	// index 2
+[8],
+[9],
+			],
+
+		],	// Fin C16 >17
+		[	// C16 >18 : Entrée de gauche (Labyrinthe)
+			[
+[`Vous avancez dans le labyrinthe, mais celui-ci consiste pour le moment en un unique couloir qui slalome : étrange pour un labyrinthe.`],
+[`Vous arrivez enfin à une intersection, devant laquelle se trouvent deux jumeaux, dont l'unique différence est que l'un est habillé en bleu et l'autre en rouge.`],
+[`Le bleu vous dit :`],
+[`"Je suis enchanté de vous rencontrer, voyageur."`],
+[`"Pas moi." répond le rouge.`],
+[`"Sachez que la sortie est derrière moi." poursuit le bleu.`],
+[`"Derrière moi aussi." dit le rouge. "Mais faites attention aux monstres."`],
+[`"Pour le coup, il y en a aussi de mon côté."`],
+[`Vous ne comprenez pas trop l'intérêt derrière tout ça, mais apparemment vous devez choisir un côté.`],
+			],
+			[
+[`Le bleu`],
+[`Le rouge`],
+			],
+			[	// index 2
+[10],
+[11],
+			],
+
+		],	// Fin C16 >18
+		[	// C16 >19 : Entrée de droite (Labyrinthe)
+			[
+[`Vous avancez dans le labyrinthe, mais celui-ci consiste pour le moment en un unique couloir qui slalome : étrange pour un labyrinthe.`],
+[`Vous arrivez enfin à une intersection, devant laquelle se trouve ce qui ne peut être qu'un sphinx en train de dormir.`],
+[`Il se réveille en vous entendant arriver, et s'assoit.`],
+[`"Bonjour voyageur, ou bonsoir, si tu souhaites être orienté dans la direction de la sortie, il te faudra répondre à mon énigme."`],
+[`"Très bien, allons-y." répondez-vous, plus ou moins sûr de vous.`],
+[`"J'ai la main verte et retourne la terre, mais avant de créer, il me faut détruire, et là où je m'exprime le mieux c'est en extérieur : qui suis-je ?"`],
+[`Vous réfléchissez, et deux réponses vous viennent en tête.`],
+			],
+			[
+[`Un jardinier`],
+[`Hulk`],
+			],
+			[	// index 2
+[12],
+[13],
+			],
+
+		],	// Fin C16 >19
+
+	],	// Fin Chapitre 16
 ]	// Fin  textU4
 
 
