@@ -3598,8 +3598,8 @@ La Mission en elle-même nous est inconnue, mais sa résultante est d'une import
 [`Se cacher derrière une dune`],
 			],
 			[	// index 2
-[2],
-[4],
+[24],
+[25],
 			],
 
 		],	// Fin C17 >5
@@ -3760,6 +3760,528 @@ La Mission en elle-même nous est inconnue, mais sa résultante est d'une import
 
 	],	// Fin Chapitre 17
 
+	[	// Chapitre 18
+		[	// C18 >0 : Prendre part au combat (Elfes-Nains)
+			[
+[`Voyant que vous désirez rester avec eux, Galijal vous tend une épée.`],
+[`Quand le dragaki est à portée, des elfes archers tirent une première salve de flèches, que le dragon atomise d'un jet de flammes.`],
+[`Ensuite, il se met à battre des ailes pour créer une sorte de tempête de sable dans laquelle vous êtes enfermés. Vous ne voyez plus grand-chose, et encore moins vos ennemis. Les archers rangent leurs arcs, maintenant inutiles, et sortent leurs épées, en épiant de tous côtés.`],
+[`Vous entendez un cri et, en vous retournant, vous voyez que Gordaz a une épée qui lui traverse le torse. Elle lui a été enfoncée par derrière. Le dragaki la retire avant de disparaître dans la tempête, laissant le corps de Gordaz tomber sans vie.`],
+[`Lagorad et Kruto, d'abord figés de stupeur, partent à sa poursuite et vous les suivez. Vous remarquez que les elfes vous suivent également, et qu'ils se sont bandé les yeux, ne se repérant qu'à l'ouïe.`],
+[`Le dragaki se retrouve encerclé et ne peut plus faire l'assassin. Un combat fait rage, et même s'il se défend bien malgré un clair désavantage numérique, il décide de prendre la fuite.`],
+[`C'est une victoire bien amère, car plusieurs Disciples de Mikha-Ïddou sont tombés, dont Gordaz.`],
+[`Par respect pour eux, ils sont transportés à travers le désert quand vous reprenez votre route avec hâte. Il ne reste plus beaucoup de distance à parcourir mais, comme vous venez de le vivre, des dangers peuvent encore arriver.`],
+[`D'ailleurs, vous commencez à sentir des vibrations dans le sol, et vous voyez sur les visages de vos compagnons qu'ils les ont également remarquées, et que ça ne leur plaît guère.`],
+[`Vous pouvez vous arrêter et rester immobile ; ou vous mettre à courir.`],
+			],
+			[
+[`Vous arrêter`],
+[`Vous mettre à courir`],
+			],
+			[	// index 2
+[0],
+[1],
+			],
+
+		],	// Fin C18 >0
+		[	// C18 >1 : Se cacher derrière une dune (Elfes-Nains)
+			[
+[`Vous courez vous mettre à l'abri derrière une dune d'où vous pouvez observer la scène.`],
+[`Quand le dragaki est à portée, des elfes archers tirent une première salve de flèches, que le dragon atomise d'un jet de flammes.`],
+[`Ensuite, il se met à battre des ailes pour créer une sorte de tempête de sable dans laquelle vous êtes enfermés. Vous ne voyez plus grand-chose, que ce soit vos ennemis ou vos alliés.`],
+[`Vous entendez un cri d'agonie, suivi de cris de rage. Puis, des bruits du métal qui s'entrechoque, et finalement la tempête s'arrête et vous voyez le dragaki et sa monture s'éloigner.`],
+[`Vous vous rapprochez de vos compagnons et, malgré la victoire, il n'y a pas de cris de joie. En regardant tout autour, vous voyez plusieurs Disciples de Mikha-Ïddou morts au combat, dont Gordaz.`],
+[`Par respect pour eux, ils sont transportés à travers le désert quand vous reprenez votre route avec hâte. Il ne reste plus beaucoup de distance à parcourir mais, comme vous venez de le vivre, des dangers peuvent encore arriver.`],
+[`D'ailleurs, vous commencez à sentir des vibrations dans le sol, et vous voyez sur les visages de vos compagnons qu'ils les ont également remarquées, et que ça ne leur plaît guère.`],
+[`Vous pouvez vous arrêter et rester immobile ; ou vous mettre à courir.`],
+			],
+			[
+[`Vous arrêter`],
+[`Vous mettre à courir`],
+			],
+			[	// index 2
+[0],
+[1],
+			],
+
+		],	// Fin C18 >1
+		[	// C18 >2 : Prendre part au combat (Elfes)
+			[
+[`Voyant que vous désirez rester avec eux, Galijal vous tend une épée.`],
+[`Quand le dragaki est à portée, des elfes archers tirent une première salve de flèches, que le dragon atomise d'un jet de flammes.`],
+[`Ensuite, il se met à battre des ailes pour créer une sorte de tempête de sable dans laquelle vous êtes enfermés. Vous ne voyez plus grand-chose, et encore moins vos ennemis. Les archers rangent leurs arcs, maintenant inutiles, et sortent leurs épées, en épiant de tous côtés.`],
+[`Vous entendez un cri et, en vous retournant, vous voyez qu'un des elfes a une épée qui lui traverse le torse. Elle lui a été enfoncée par derrière. Le dragaki la retire avant de disparaître dans la tempête, laissant le corps de l'elfe tomber sans vie.`],
+[`Vous remarquez que les elfes rôdent dans la tempête avec les yeux bandés, ne se repérant qu'à l'ouïe.`],
+[`Le dragaki se retrouve encerclé et ne peut plus faire l'assassin. Un combat fait rage, et même s'il se défend bien malgré un clair désavantage numérique, il décide de prendre la fuite.`],
+[`C'est une victoire bien amère, car plusieurs Disciples de Mikha-Ïddou sont tombés.`],
+[`Par respect pour eux, ils sont transportés à travers le désert quand vous reprenez votre route avec hâte. Il ne reste plus beaucoup de distance à parcourir mais, comme vous venez de le vivre, des dangers peuvent encore arriver.`],
+[`D'ailleurs, vous commencez à sentir des vibrations dans le sol, et vous voyez sur les visages de vos compagnons qu'ils les ont également remarquées, et que ça ne leur plaît guère.`],
+[`Vous pouvez vous arrêter et rester immobile ; ou vous mettre à courir.`],
+			],
+			[
+[`Vous arrêter`],
+[`Vous mettre à courir`],
+			],
+			[	// index 2
+[2],
+[3],
+			],
+
+		],	// Fin C18 >2
+		[	// C18 >3 : Prendre part au combat (Elfes + gobelinsElfes)
+			[
+[`Voyant que vous désirez rester avec eux, Galijal vous tend une épée.`],
+[`Quand le dragaki est à portée, des elfes archers tirent une première salve de flèches, que le dragon atomise d'un jet de flammes.`],
+[`Ensuite, il se met à battre des ailes pour créer une sorte de tempête de sable dans laquelle vous êtes enfermés. Vous ne voyez plus grand-chose, et encore moins vos ennemis. Les archers rangent leurs arcs, maintenant inutiles, et sortent leurs épées, en épiant de tous côtés.`],
+[`Vous entendez un cri et, en vous retournant, vous voyez qu'un des elfes a une épée qui lui traverse le torse. Elle lui a été enfoncée par derrière. Le dragaki la retire avant de disparaître dans la tempête, laissant le corps de l'elfe tomber sans vie.`],
+[`Vous remarquez que les elfes rôdent dans la tempête avec les yeux bandés, ne se repérant qu'à l'ouïe.`],
+[`Le dragaki est encerclé et ne peut plus faire l'assassin. Un combat fait rage et, même s'il est clairement en désavantage numérique, les elfes ne sont finalement pas assez nombreux pour gagner. Il est beaucoup trop fort, et les elfes tombent un à un, jusqu'à ce que même Galijal succombe.`],
+[`Le dragaki s'approche de vous et vous êtes tétanisé par la peur. Il retire son casque et vous découvrez qu'il s'agit d'un elfe qui se met à vous parler :`],
+[`"Je suis désolé de la manière dont nous nous rencontrons, mais je vous assure que je ne vous veux aucun mal."`],
+[`Vous regardez autour de vous les corps de tous les Disciples de Mikha-Ïddou décédés, et vous en doutez un peu, alors que le dragaki continue :`],
+[`"Permettez-moi de me présenter, je suis le Comte de Nin-nëpie'tro. Je travaille avec le Roi-Sorcier, qui m'a demandé de vous ramener à Anck-Maär, afin d'accomplir sa prophétie."`],
+[`Vous avez repris un peu de courage, ou en tout cas assez pour lui dire :`],
+[`"J'étais déjà en cours d'une Mission importante avec les Disciples de Mikha-Ïddou. Ça n'aurait pas pu attendre ? Et vous n'étiez pas obligé de.."`],
+[`Vous n'arrivez pas à finir votre phrase, votre gorge se serre alors que vous alliez énoncer ce que vous ne pouvez encore accepter, et vous tombez à genoux.`],
+[`"Je suis..désolé pour vos amis. Malheureusement, nos desseins sont exclusifs, et seul l'un de nos plans peut être exécuté au final. À présent, je vais vous demander de venir avec moi."`],
+[`À la fin de sa phrase, le dragaki vous tend la main. Souhaitez-vous la prendre et partir avec lui ; ou partir en courant à l'opposé pour tenter de lui échapper ?`],
+			],
+			[
+[`Partir avec le dragaki`],
+[`Tenter d'échapper au dragaki`],
+			],
+			[	// index 2
+[4],
+[5],
+			],
+
+		],	// Fin C18 >3
+		[	// C18 >4 : Se cacher derrière une dune (Elfes) 
+			[
+[`Vous courez vous mettre à l'abri derrière une dune d'où vous pouvez observer la scène.`],
+[`Quand le dragaki est à portée, des elfes archers tirent une première salve de flèches, que le dragon atomise d'un jet de flammes.`],
+[`Ensuite, il se met à battre des ailes pour créer une sorte de tempête de sable dans laquelle vous êtes enfermés. Vous ne voyez plus grand-chose, que ce soit vos ennemis ou vos alliés.`],
+[`Vous entendez un cri d'agonie, suivi de cris de rage. Puis, des bruits du métal qui s'entrechoque, et finalement la tempête s'arrête et vous voyez le dragaki et sa monture s'éloigner.`],
+[`Vous vous rapprochez de vos compagnons et, malgré la victoire, il n'y a pas de cris de joie. En regardant tout autour, vous voyez plusieurs Disciples de Mikha-Ïddou morts au combat.`],
+[`Par respect pour eux, ils sont transportés à travers le désert quand vous reprenez votre route avec hâte. Il ne reste plus beaucoup de distance à parcourir mais, comme vous venez de le vivre, des dangers peuvent encore arriver.`],
+[`D'ailleurs, vous commencez à sentir des vibrations dans le sol, et vous voyez sur les visages de vos compagnons qu'ils les ont également remarquées, et que ça ne leur plaît guère.`],
+[`Vous pouvez vous arrêter et rester immobile ; ou vous mettre à courir.`],
+			],
+			[
+[`Vous arrêter`],
+[`Vous mettre à courir`],
+			],
+			[	// index 2
+[2],
+[3],
+			],
+
+		],	// Fin C18 >4
+		[	// C18 >5 : Se cacher derrière une dune (Elfes + gobelinsElfes)
+			[
+[`Vous courez vous mettre à l'abri derrière une dune d'où vous pouvez observer la scène.`],
+[`Quand le dragaki est à portée, des elfes archers tirent une première salve de flèches, que le dragon atomise d'un jet de flammes.`],
+[`Ensuite, il se met à battre des ailes pour créer une sorte de tempête de sable dans laquelle vous êtes enfermés. Vous ne voyez plus grand-chose, que ce soit vos ennemis ou vos alliés.`],
+[`Vous entendez un cri d'agonie, suivi de cris de rage. Puis, des bruits du métal qui s'entrechoque, et finalement la tempête s'arrête et vous voyez le dragaki seul, debout au milieu de tous les elfes morts.`],
+[`Le dragaki s'approche de vous et vous êtes tétanisé par la peur. Il retire son casque et vous découvrez qu'il s'agit d'un elfe qui se met à vous parler :`],
+[`"Je suis désolé de la manière dont nous nous rencontrons, mais je vous assure que je ne vous veux aucun mal."`],
+[`Vous regardez autour de vous les corps de tous les Disciples de Mikha-Ïddou décédés, et vous en doutez un peu, alors que le dragaki continue :`],
+[`"Permettez-moi de me présenter, je suis le Comte de Nin-nëpie'tro. Je travaille avec le Roi-Sorcier, qui m'a demandé de vous ramener à Anck-Maär, afin d'accomplir sa prophétie."`],
+[`Vous avez repris un peu de courage, ou en tout cas assez pour lui dire :`],
+[`"J'étais déjà en cours d'une Mission importante avec les Disciples de Mikha-Ïddou. Ça n'aurait pas pu attendre ? Et vous n'étiez pas obligé de.."`],
+[`Vous n'arrivez pas à finir votre phrase, votre gorge se serre alors que vous alliez énoncer ce que vous ne pouvez encore accepter, et vous tombez à genoux.`],
+[`"Je suis..désolé pour vos amis. Malheureusement, nos desseins sont exclusifs, et seul l'un de nos plans peut être exécuté au final. À présent, je vais vous demander de venir avec moi."`],
+[`À la fin de sa phrase, le dragaki vous tend la main. Souhaitez-vous la prendre et partir avec lui ; ou partir en courant à l'opposé pour tenter de lui échapper ?`],
+			],
+			[
+[`Partir avec le dragaki`],
+[`Tenter d'échapper au dragaki`],
+			],
+			[	// index 2
+[4],
+[5],
+			],
+
+		],	// Fin C18 >5
+		[	// C18 >6 : Prendre part au combat (Nains)
+			[
+[`Voyant que vous désirez rester avec eux, Lagorad vous presse l'épaule et, en souriant, vous demande d'aller vous mettre à l'abri : vous ne feriez que les gêner. Vous voyez que malgré le sourire, il a l'air plutôt soucieux de ce qui arrive.`],
+[`Vous allez donc vous mettre à l'abri derrière une dune d'où vous pouvez observer la scène.`],
+[`Au moment où le dragon atterrit, en lançant un jet de flammes sur les nains, Lagorad et Kruto, qui ne craignent pas le feu, foncent sur le dragon. Vous ne voyez que trop tard le dragaki arriver derrière Gordaz et, le temps que vous mettez à lui crier de faire attention, l'épée lui a déjà transpercé le torse.`],
+[`Son cri d'agonie agit comme un déclencheur de rage chez les deux autres nains, et alors que le dragaki retire son épée et que le corps sans vie de Gordaz tombe au sol, Lagorad et Kruto lui foncent dessus.`],
+[`C'est un combat acharné, et finalement le dragaki préfère fuir, ce qu'il n'arrive à faire qu'en évitant de peu un coup de hache qui lui aurait tranché la tête.`],
+[`C'est une victoire bien amère, mais vous n'avez pas le temps de vous morfondre. Lagorad soulève le corps de Gordaz sur son épaule et dit :`],
+[`"Nous pleurerons Gordaz quand nous serons à l'abri. Il ne reste plus beaucoup de distance à parcourir, mais ça ne veut pas dire que nous sommes déjà hors de danger."`],
+[`Il reprend la route, et vous le suivez avec Kruto.`],
+[`Après quelques dunes, vous commencez à sentir des vibrations dans le sol, et vous voyez sur les visages de vos compagnons qu'ils les ont également remarquées, et que ça ne leur plaît guère.`],
+[`Vous pouvez vous arrêter et rester immobile ; ou vous mettre à courir.`],
+			],
+			[
+[`Vous arrêter`],
+[`Vous mettre à courir`],
+			],
+			[	// index 2
+[6],
+[7],
+			],
+
+		],	// Fin C18 >6
+		[	// C18 >7 : Se cacher derrière une dune (Nains)
+			[
+[`Vous courez vous mettre à l'abri derrière une dune d'où vous pouvez observer la scène.`],
+[`Au moment où le dragon atterrit, en lançant un jet de flammes sur les nains, Lagorad et Kruto, qui ne craignent pas le feu, foncent sur le dragon. Vous ne voyez que trop tard le dragaki arriver derrière Gordaz et, le temps que vous mettez à lui crier de faire attention, l'épée lui a déjà transpercé le torse.`],
+[`Son cri d'agonie agit comme un déclencheur de rage chez les deux autres nains, et alors que le dragaki retire son épée et que le corps sans vie de Gordaz tombe au sol, Lagorad et Kruto lui foncent dessus.`],
+[`C'est un combat acharné, et finalement le dragaki préfère fuir, ce qu'il n'arrive à faire qu'en évitant de peu un coup de hache qui lui aurait tranché la tête.`],
+[`C'est une victoire bien amère, mais vous n'avez pas le temps de vous morfondre. Lagorad soulève le corps de Gordaz sur son épaule et dit :`],
+[`"Nous pleurerons Gordaz quand nous serons à l'abri. Il ne reste plus beaucoup de distance à parcourir, mais ça ne veut pas dire que nous sommes déjà hors de danger."`],
+[`Il reprend la route, et vous le suivez avec Kruto.`],
+[`Après quelques dunes, vous commencez à sentir des vibrations dans le sol, et vous voyez sur les visages de vos compagnons qu'ils les ont également remarquées, et que ça ne leur plaît guère.`],
+[`Vous pouvez vous arrêter et rester immobile ; ou vous mettre à courir.`],
+			],
+			[
+[`Vous arrêter`],
+[`Vous mettre à courir`],
+			],
+			[	// index 2
+[6],
+[7],
+			],
+
+		],	// Fin C18 >7
+		[	// C18 >8 : Prendre part au combat (Elfes-Nains -Gordaz)
+			[
+[`Voyant que vous désirez rester avec eux, Galijal vous tend une épée.`],
+[`Quand le dragaki est à portée, des elfes archers tirent une première salve de flèches, que le dragon atomise d'un jet de flammes.`],
+[`Ensuite, il se met à battre des ailes pour créer une sorte de tempête de sable dans laquelle vous êtes enfermés. Vous ne voyez plus grand-chose, et encore moins vos ennemis. Les archers rangent leurs arcs, maintenant inutiles, et sortent leurs épées, en épiant de tous côtés.`],
+[`Vous entendez un cri et, en vous retournant, vous voyez qu'un des elfes a une épée qui lui traverse le torse. Elle lui a été enfoncée par derrière. Le dragaki la retire avant de disparaître dans la tempête, laissant le corps de l'elfe tomber sans vie.`],
+[`Lagorad et Kruto, d'abord figés de stupeur, partent à sa poursuite et vous les suivez. Vous remarquez que les elfes vous suivent également, et qu'ils se sont bandé les yeux, ne se repérant qu'à l'ouïe.`],
+[`Le dragaki se retrouve encerclé et ne peut plus faire l'assassin. Un combat fait rage, et même s'il se défend bien malgré un clair désavantage numérique, il décide de prendre la fuite.`],
+[`C'est une victoire bien amère, car plusieurs Disciples de Mikha-Ïddou sont tombés, dont Gordaz.`],
+[`Par respect pour eux, ils sont transportés à travers le désert quand vous reprenez votre route avec hâte. Il ne reste plus beaucoup de distance à parcourir mais, comme vous venez de le vivre, des dangers peuvent encore arriver.`],
+[`D'ailleurs, vous commencez à sentir des vibrations dans le sol, et vous voyez sur les visages de vos compagnons qu'ils les ont également remarquées, et que ça ne leur plaît guère.`],
+[`Vous pouvez vous arrêter et rester immobile ; ou vous mettre à courir.`],
+			],
+			[
+[`Vous arrêter`],
+[`Vous mettre à courir`],
+			],
+			[	// index 2
+[0],
+[1],
+			],
+
+		],	// Fin C18 >8
+		[	// C18 >9 : Se cacher derrière une dune (Elfes-Nains -Gordaz)
+			[
+[`Vous courez vous mettre à l'abri derrière une dune d'où vous pouvez observer la scène.`],
+[`Quand le dragaki est à portée, des elfes archers tirent une première salve de flèches, que le dragon atomise d'un jet de flammes.`],
+[`Ensuite, il se met à battre des ailes pour créer une sorte de tempête de sable dans laquelle vous êtes enfermés. Vous ne voyez plus grand-chose, que ce soit vos ennemis ou vos alliés.`],
+[`Vous entendez un cri d'agonie, suivi de cris de rage. Puis, des bruits du métal qui s'entrechoque, et finalement la tempête s'arrête et vous voyez le dragaki et sa monture s'éloigner.`],
+[`Vous vous rapprochez de vos compagnons et, malgré la victoire, il n'y a pas de cris de joie. En regardant tout autour, vous voyez plusieurs Disciples de Mikha-Ïddou morts au combat.`],
+[`Par respect pour eux, ils sont transportés à travers le désert quand vous reprenez votre route avec hâte. Il ne reste plus beaucoup de distance à parcourir mais, comme vous venez de le vivre, des dangers peuvent encore arriver.`],
+[`D'ailleurs, vous commencez à sentir des vibrations dans le sol, et vous voyez sur les visages de vos compagnons qu'ils les ont également remarquées, et que ça ne leur plaît guère.`],
+[`Vous pouvez vous arrêter et rester immobile ; ou vous mettre à courir.`],
+			],
+			[
+[`Vous arrêter`],
+[`Vous mettre à courir`],
+			],
+			[	// index 2
+[0],
+[1],
+			],
+
+		],	// Fin C18 >9
+		[	// C18 >10 : Continuer à marcher de nuit (Désert)
+			[
+[`Vous préférez continuer à marcher, vous disant que le plus vite vous arriverez à Fordété le mieux ce sera. De plus, vous ne savez pas trop ce qu'il peut y avoir dans ce désert, donc vous n'avez pas envie d'y traîner trop longtemps.`],
+[`Justement, alors que vous prenez une petite pause après avoir grimpé une dune, le sol bouge sous vos pieds et vous vous retrouvez sur une grosse bestiole qui sort du sable.`],
+[`Vous perdez l'équilibre et tombez. En vous relevant alors que la bestiole se tourne vers vous, vous découvrez qu'il s'agit d'un scorpion géant.`],
+[`Instinctivement, vous pensez à deux solutions : combattre ; ou fuir.`],
+			],
+			[
+[`Combattre`],
+[`Fuir`],
+			],
+			[	// index 2
+[8],
+[9],
+			],
+
+		],	// Fin C18 >10
+		[	// C18 >11 : S'arrêter pour la nuit (Désert)
+			[
+[`Vous n'avez vraiment pas envie de marcher de nuit, car vous ne savez pas quel genre de danger vous pourriez croiser. Vous décidez donc de dormir en haut d'une dune.`],
+[`Après une nuit bien fraîche et peu reposante, vous reprenez la route, et croisez une caravane de gens du désert. Ils sont très sympathiques et vous proposent l'hospitalité.`],
+[`Pendant que vous buvez une infusion à l'abri d'une de leur tente, ils vous demandent dans quelle direction vous allez, et si vous souhaitez faire un bout de voyage ensemble.`],
+			],
+			[
+[`Accepter la proposition`],
+[`Refuser la proposition`],
+			],
+			[	// index 2
+[10],
+[11],
+			],
+
+		],	// Fin C18 >1
+		[	// C18 >12 : Passer entre ses pattes (île)
+			[
+[`Vous sautez entre les pattes du crabe géant pour éviter le coup, mais il recule, et alors que vous êtes encore à terre, le crabe vous assène un nouveau coup de pince. Cette fois, vous l'évitez en roulant sur le côté, et sa pince reste coincée dans le sable un moment, et c'est tout ce qu'il vous faut pour avoir le temps de vous relever et de fuir.`],
+[`Vous entendez alors une grosse explosion, et la terre se met à trembler. Le crabe se barre dans la mer, et vous courez vers les deux canots.`],
+[`Vous voyez une épaisse fumée s'élever dans les airs depuis le centre de l'île, et des gros cailloux incandescents commencent à tomber du ciel. Vous n'avez pas fait tout ce chemin pour mourir dans une explosion volcanique, vous devez quitter cette île.`],
+[`Parmi les deux canots face à vous, lequel prendrez-vous ?`],
+			],
+			[
+[`Celui de gauche`],
+[`Celui de droite`],
+			],
+			[	// index 2
+[12],
+[13],
+			],
+
+		],	// Fin C18 >12
+		[	// C18 >13 : Grimper dans un arbre (île)
+			[
+[`Vous évitez le coup de pince en plongeant sur le coté, puis, vous relevant prestement, vous escaladez le premier cocotier que vous trouvez.`],
+[`D'un coup de pince, le crabe coupe votre palmier, et vous tombez sur lui. Vous accrochant en haut de sa carapace, il n'arrive pas à vous atteindre avec ses pinces. Il s'agite dans tous les sens pour vous faire tomber, et s'arrête d'un coup.`],
+[`Vous entendez alors une grosse explosion, et la terre se met à trembler. Le crabe se barre dans la mer, et vous sautez de son dos. Après une roulade dans le sable, vous courez vers les deux canots.`],
+[`Vous voyez une épaisse fumée s'élever dans les airs depuis le centre de l'île, et des gros cailloux incandescents commencent à tomber du ciel. Vous n'avez pas fait tout ce chemin pour mourir dans une explosion volcanique, vous devez quitter cette île.`],
+[`Parmi les deux canots face à vous, lequel prendrez-vous ?`],
+			],
+			[
+[`Celui de gauche`],
+[`Celui de droite`],
+			],
+			[	// index 2
+[12],
+[13],
+			],
+
+		],	// Fin C18 >13
+		[	// C18 >14 : Saisir l'orbe (Temple)
+			[
+[`Vous vous dîtes qu'après tout, vous êtes le Porteur d'Épée, et c'est pour ça que l'Orbe vous a attiré ici. Elle reconnaît votre valeur et souhaite vous aider, c'est certain.`],
+[`Vous vous approchez du piédestal et saisissez la Relique de Ixarós. Vous observez les mouvements à l'intérieur de l'Orbe, et ressentez un plaisir à nul autre pareil.`],
+[`Soudain, vous entendez une grosse explosion à l'extérieur, et le sol se met à trembler. Une fissure se crée au milieu de la pièce et vous courez vers l'escalier tandis que le piédestal sombre dans le gouffre qui vient d'apparaître.`],
+[`Au moment d'emprunter la première marche, vous trébuchez et laisser tomber l'Orbe. Vous souhaitez aller la récupérer alors qu'elle roule dangereusement proche de la faille, mais Foramir vous retient.`],
+[`"Tout s'effondre, il faut vite sortir d'ici !" crie-t-il, avant de vous forcer à passer devant lui et monter les marches en vitesse.`],
+[`Une fois dehors, vous courez à travers la jungle jusqu'à la plage. Pour vous mettre à l'abri des gros cailloux incandescents qui commencent à tomber du ciel, vous devez rejoindre le navire, et vous avez le choix entre 2 canots. Lequel prendrez-vous ?`],
+			],
+			[
+[`Celui de gauche`],
+[`Celui de droite`],
+			],
+			[	// index 2
+[12],
+[13],
+			],
+
+		],	// Fin C18 >14
+		[	// C18 >15 : Laisser l'orbe (Temple)
+			[
+[`Vous vous dites que la sensation que vous fait ressentir l'Orbe n'est pas naturelle. Et alors que vous luttez pour vous défaire de son emprise, Foramir s'approche du piédestal et se saisit de la Relique de Ixarós.`],
+[`Soudain, vous entendez une grosse explosion à l'extérieur, et le sol se met à trembler. Une fissure se crée au milieu de la pièce et vous courez vers l'escalier tandis que le piédestal sombre dans le gouffre qui vient d'apparaître.`],
+[`Au moment d'emprunter la première marche, vous voyez que Foramir trébuche et laisse tomber l'Orbe qui roule dangereusement proche de la faille. Foramir essaie d'aller la récupérer, mais vous le retenez et lui dites :`],
+[`"Tout s'effondre, il faut vite sortir d'ici !"`],
+[`Vous le faites passer devant lui et remontez les marches en vitesse.`],
+[`Une fois dehors, vous courez à travers la jungle jusqu'à la plage. Pour vous mettre à l'abri des gros cailloux incandescents qui commencent à tomber du ciel, vous devez rejoindre le navire, et vous avez le choix entre 2 canots. Lequel prendrez-vous ?`],
+			],
+			[
+[`Celui de gauche`],
+[`Celui de droite`],
+			],
+			[	// index 2
+[12],
+[13],
+			],
+
+		],	// Fin C18 >15
+		[	// C18 >16 : Aller tout droit (Le bleu - Labyrinthe, gauche)
+			[
+[`Vous continuez tout droit et arrivez à une intersection en “T”. Vous y avancez et voyez à votre gauche un fantôme “en drap” se faire courser par une sorte de boule jaune avec une bouche.`],
+[`Vous reculez, car vous ne souhaitez pas vous mêler à ces affaires, et au moment où les créatures arrivent à l'intersection elles tournent vers vous. Vous vous mettez à courir, et prenez finalement l'autre chemin, où vos poursuivants ne vous suivent pas.`],
+[`Soudain, vous vous rendez compte que les dalles sur lesquelles vous marchez commencent à s'effondrer et vous êtes obligé de courir pour ne pas tomber dans le néant.`],
+[`Vous courez ainsi jusqu'à arriver à une nouvelle intersection.`],
+			],
+			[
+[`Gauche`],
+[`Droite`],
+			],
+			[	// index 2
+[14],
+[15],
+			],
+
+		],	// Fin C18 >16
+		[	// C18 >17 : Tourner à droite (Le bleu - Labyrinthe, gauche)
+			[
+[`Vous tournez à droite et continuez sur ce chemin.`],
+[`Soudain, vous vous rendez compte que les dalles sur lesquelles vous marchez commencent à s'effondrer et vous êtes obligé de courir pour ne pas tomber dans le néant.`],
+[`Vous courez ainsi jusqu'à arriver à une nouvelle intersection.`],
+			],
+			[
+[`Gauche`],
+[`Droite`],
+			],
+			[	// index 2
+[14],
+[15],
+			],
+
+		],	// Fin C18 >17
+		[	// C18 >18 : Aller tout droit (Le rouge - Labyrinthe, gauche)
+			[
+[`Vous décidez de continuer tout droit et, après un virage, vous tombez sur une femme aux cheveux de serpents. Vous connaissez le mythe et, heureusement, elle est de dos, mais vous n'attendez pas qu'elle se retourne pour vous-même faire demi-tour et prendre la fuite.`],
+[`Vous l'entendez vous poursuivre alors que vous prenez l'autre chemin où, après un virage, vous voyez cette fois un minotaure face à vous. Il commence à vous foncer dessus, et vous savez que la gorgone vous suit, donc vous vous baissez et plongez sur le côté.`],
+[`Le minotaure vous passe à côté, et vous n'osez pas regarder en arrière malgré les bruits de lutte. Vous vous relevez et continuez votre fuite.`],
+[`Vous courez ainsi jusqu'à arriver à une nouvelle intersection.`],
+			],
+			[
+[`Gauche`],
+[`Droite`],
+			],
+			[	// index 2
+[14],
+[15],
+			],
+
+		],	// Fin C18 >18
+		[	// C18 >19 : Tourner à gauche (Le rouge - Labyrinthe, gauche)
+			[
+[`Vous tournez à gauche et, au détour d'un virage, vous tombez face à un minotaure. Vous faites rapidement demi-tour alors qu'il commence déjà à vous charger.`],
+[`Vous l'entendez s'écraser contre le mur, quand il n'a sûrement pas réussi à freiner avant le virage, et vous prenez l'autre chemin. Cette fois, vous tombez face à une femme aux cheveux de serpents. Vous connaissez le mythe et, heureusement, elle est de dos, mais quand elle entend le minotaure qui continue à vous charger elle se retourne. Vous baissez la tête et courez pour lui passer à côté en plongeant au sol, et quand vous vous relevez vous entendez des bruits de lutte, mais n'osez pas regarder en arrière.`],
+[`Vous continuez à courir jusqu'à arriver à une nouvelle intersection.`],
+			],
+			[
+[`Gauche`],
+[`Droite`],
+			],
+			[	// index 2
+[14],
+[15],
+			],
+
+		],	// Fin C18 >19
+		[	// C18 >20 : Allez par ici (Un jardinier - Labyrinthe, droite)
+			[
+[`Vous choisissez l'une des directions, tandis que l'étrange chat disparaît en fondu.`],
+[`L'ambiance s'assombrit, et vous entendez du bruit dans la haie. Soudain, quelques chose vous attrape les jambes, vous fait tomber et vous attire dans la haie.`],
+[`C'est une sorte de liane, ou de racine. Elle n'est heureusement pas si solide que ça, et en alliant la force de vos jambes et de vos bras, vous arrivez à vous libérer.`],
+[`Vous vous relevez et revenez sur vos pas, pour finalement choisir l'autre direction.`],
+[`Vous avancez alors dans une ambiance tout aussi sombre, mais la haie a laissé place à un champ de maïs. Vous entendez du mouvement dedans, et des rires d'enfants.`],
+[`Ça ne vous plaît pas trop, et vous accélérez le pas jusqu'à atteindre une nouvelle intersection.`],
+			],
+			[
+[`Gauche`],
+[`Droite`],
+			],
+			[	// index 2
+[14],
+[15],
+			],
+
+		],	// Fin C18 >20
+		[	// C18 >21 : Allez par là (Un jardinier - Labyrinthe, droite)
+			[
+[`Vous choisissez l'une des directions, tandis que l'étrange chat disparaît en fondu.`],
+[`L'ambiance s'assombrit, et la haie laisse place à un champ de maïs. Vous entendez du mouvement dedans, et des rires d'enfants.`],
+[`Ça ne vous plaît pas trop, et vous accélérez les pas jusqu'à atteindre une nouvelle intersection.`],
+			],
+			[
+[`Gauche`],
+[`Droite`],
+			],
+			[	// index 2
+[14],
+[15],
+			],
+
+		],	// Fin C18 >21
+		[	// C18 >22 : Continuer tout droit ( Hulk - Labyrinthe, droite)
+			[
+[`Vous n'avez pas trop confiance dans cette ouverture qui vient d'apparaître, donc préférez continuer tout droit.`],
+[`Apparemment, on veut vraiment vous faire prendre l'autre chemin, parce qu'encore une fois les briques se mettent à bouger et ferme l'accès devant vous. Vous prenez donc l'ouverture dans le mur.`],
+[`Après quelques pas, vous entendez encore les briques bouger, et en regardant derrière vous, pensant encore une fois voir un mur se créé à la place de l'ouverture, vous voyez que les murs se rapprochent en fait très rapidement.`],
+[`Vous commencez à accélérer pour ne pas “maigrir un grand coup”, et continuez à courir jusqu'à arriver à une nouvelle intersection.`],
+			],
+			[
+[`Gauche`],
+[`Droite`],
+			],
+			[	// index 2
+[14],
+[15],
+			],
+
+		],	// Fin C18 >22
+		[	// C18 >23 : Tourner à gauche ( Hulk - Labyrinthe, droite)
+			[
+[`Vous passez par l'ouverture dans le mur, et après quelques pas, vous entendez encore les briques bouger. Vous regardez derrière vous, pensant voir l'ouverture se reboucher, mais en réalité vous voyez que les murs se rapprochent très rapidement.`],
+[`Vous commencez à accélérer pour ne pas “maigrir un grand coup”, et continuez à courir jusqu'à arriver à une nouvelle intersection.`],
+			],
+			[
+[`Gauche`],
+[`Droite`],
+			],
+			[	// index 2
+[14],
+[15],
+			],
+
+		],	// Fin C18 >23
+		[	// C18 >24 : Prendre part au combat (Nains -Gordaz)
+			[
+[`Voyant que vous désirez rester avec eux, Lagorad vous presse l'épaule et, en souriant, vous demande d'aller vous mettre à l'abri : vous ne feriez que les gêner. Vous voyez que malgré le sourire, il a l'air plutôt soucieux de ce qui arrive.`],
+[`Vous allez donc vous mettre à l'abri derrière une dune d'où vous pouvez observer la scène.`],
+[`Au moment où le dragon atterrit, en lançant un jet de flammes sur les nains, Lagorad et Kruto, qui ne craignent pas le feu, foncent sur le dragon. Vous ne voyez que trop tard le dragaki arriver derrière eux. Le temps que vous mettez à leur crier de faire attention, l'épée a déjà transpercé le torse de Kruto.`],
+[`Lagorad attaque dans un cri de rage, mais il ne fait pas le poids face au dragaki, et succombe lui aussi.`],
+[`Le dragaki s'approche de vous et vous êtes tétanisé par la peur. Il retire son casque et vous découvrez qu'il s'agit d'un elfe qui se met à vous parler :`],
+[`"Je suis désolé de la manière dont nous nous rencontrons, mais je vous assure que je ne vous veux aucun mal."`],
+[`Vous regardez les corps sans vie de Lagorad et Kruto, et en doutez un peu, alors que le dragaki continue :`],
+[`"Permettez-moi de me présenter, je suis le Comte de Nin-nëpie'tro. Je travaille avec le Roi-Sorcier, qui m'a demandé de vous ramener à Anck-Maär, afin d'accomplir sa prophétie."`],
+[`Vous avez repris un peu de courage, ou en tout cas assez pour lui dire :`],
+[`"J'étais déjà en cours d'une Mission importante avec les Disciples de Mikha-Ïddou. Ça n'aurait pas pu attendre ? Et vous n'étiez pas obligé de.."`],
+[`Vous n'arrivez pas à finir votre phrase, votre gorge se serre alors que vous alliez énoncer ce que vous ne pouvez encore accepter, et vous tombez à genoux.`],
+[`"Je suis..désolé pour vos amis. Malheureusement, nos desseins sont exclusifs, et seul l'un de nos plans peut être exécuté au final. À présent, je vais vous demander de venir avec moi."`],
+[`À la fin de sa phrase, le dragaki vous tend la main. Souhaitez-vous la prendre et partir avec lui ; ou partir en courant à l'opposé pour tenter de lui échapper ?`],
+			],
+			[
+[`Partir avec le dragaki`],
+[`Tenter d'échapper au dragaki`],
+			],
+			[	// index 2
+[4],
+[5],
+			],
+		],	// Fin C18 >24
+		[	// C18 >25 : Se cacher derrière une dune (Nains -Gordaz)
+			[
+[`Vous allez donc vous mettre à l'abri derrière une dune d'où vous pouvez observer la scène.`],
+[`Au moment où le dragon atterrit, en lançant un jet de flammes sur les nains, Lagorad et Kruto, qui ne craignent pas le feu, foncent sur le dragon. Vous ne voyez que trop tard le dragaki arriver derrière eux. Le temps que vous mettez à leur crier de faire attention, l'épée a déjà transpercé le torse de Kruto.`],
+[`Lagorad attaque dans un cri de rage, mais il ne fait pas le poids face au dragaki, et succombe lui aussi.`],
+[`Le dragaki s'approche de vous et vous êtes tétanisé par la peur. Il retire son casque et vous découvrez qu'il s'agit d'un elfe qui se met à vous parler :`],
+[`"Je suis désolé de la manière dont nous nous rencontrons, mais je vous assure que je ne vous veux aucun mal."`],
+[`Vous regardez les corps sans vie de Lagorad et Kruto, et en doutez un peu, alors que le dragaki continue :`],
+[`"Permettez-moi de me présenter, je suis le Comte de Nin-nëpie'tro. Je travaille avec le Roi-Sorcier, qui m'a demandé de vous ramener à Anck-Maär, afin d'accomplir sa prophétie."`],
+[`Vous avez repris un peu de courage, ou en tout cas assez pour lui dire :`],
+[`"J'étais déjà en cours d'une Mission importante avec les Disciples de Mikha-Ïddou. Ça n'aurait pas pu attendre ? Et vous n'étiez pas obligé de.."`],
+[`Vous n'arrivez pas à finir votre phrase, votre gorge se serre alors que vous alliez énoncer ce que vous ne pouvez encore accepter, et vous tombez à genoux.`],
+[`"Je suis..désolé pour vos amis. Malheureusement, nos desseins sont exclusifs, et seul l'un de nos plans peut être exécuté au final. À présent, je vais vous demander de venir avec moi."`],
+[`À la fin de sa phrase, le dragaki vous tend la main. Souhaitez-vous la prendre et partir avec lui ; ou partir en courant à l'opposé pour tenter de lui échapper ?`],
+			],
+			[
+[`Partir avec le dragaki`],
+[`Tenter d'échapper au dragaki`],
+			],
+			[	// index 2
+[4],
+[5],
+			],
+
+		],	// Fin C18 >25
+	],	// Fin Chapitre 18
 ]	// Fin  textU4
 
 
