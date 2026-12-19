@@ -4033,8 +4033,8 @@ La Mission en elle-même nous est inconnue, mais sa résultante est d'une import
 [`Parmi les deux canots face à vous, lequel prendrez-vous ?`],
 			],
 			[
-[`Celui de gauche`],
-[`Celui de droite`],
+[`Canot de gauche`],
+[`Canot de droite`],
 			],
 			[	// index 2
 [12],
@@ -4051,8 +4051,8 @@ La Mission en elle-même nous est inconnue, mais sa résultante est d'une import
 [`Parmi les deux canots face à vous, lequel prendrez-vous ?`],
 			],
 			[
-[`Celui de gauche`],
-[`Celui de droite`],
+[`Canot de gauche`],
+[`Canot de droite`],
 			],
 			[	// index 2
 [12],
@@ -4070,8 +4070,8 @@ La Mission en elle-même nous est inconnue, mais sa résultante est d'une import
 [`Une fois dehors, vous courez à travers la jungle jusqu'à la plage. Pour vous mettre à l'abri des gros cailloux incandescents qui commencent à tomber du ciel, vous devez rejoindre le navire, et vous avez le choix entre 2 canots. Lequel prendrez-vous ?`],
 			],
 			[
-[`Celui de gauche`],
-[`Celui de droite`],
+[`Canot de gauche`],
+[`Canot de droite`],
 			],
 			[	// index 2
 [12],
@@ -4089,8 +4089,8 @@ La Mission en elle-même nous est inconnue, mais sa résultante est d'une import
 [`Une fois dehors, vous courez à travers la jungle jusqu'à la plage. Pour vous mettre à l'abri des gros cailloux incandescents qui commencent à tomber du ciel, vous devez rejoindre le navire, et vous avez le choix entre 2 canots. Lequel prendrez-vous ?`],
 			],
 			[
-[`Celui de gauche`],
-[`Celui de droite`],
+[`Canot de gauche`],
+[`Canot de droite`],
 			],
 			[	// index 2
 [12],
@@ -4282,6 +4282,378 @@ La Mission en elle-même nous est inconnue, mais sa résultante est d'une import
 
 		],	// Fin C18 >25
 	],	// Fin Chapitre 18
+
+	[	// Chapitre 19
+		[	// C19 >0 : Vous arrêter (Elfes-Nains)
+			[
+[`Vous restez immobiles, comme le reste de vos compagnons. Les vibrations deviennent de plus en plus fortes et vous sentez comme un énorme objet passer sous vos pieds.`],
+[`Puis, il sort du sable devant vous, et il est gigantesque. Le ver des sables, avec sa gueule pleine de dents en forme de longues épingles, se tourne vers vous. Il s'approche doucement, comme pour vous analyser.`],
+[`Soudain, il se retourne. Vous voyez derrière lui un nuage de fumée avancer vers vous : c'est quelqu'un à dos de dromadaire qui galope. Il tient un objet qu'il tend vers le ver des sables, il en sort une lumière blanche éblouissante. Le ver ne semble pas apprécier et recule pour retourner dans son trou.`],
+[`La rencontre avec cette créature monstrueuse s'est beaucoup mieux passée que prévu, et vous reprenez tous votre souffle.`],
+[`L'inconnu au dromadaire arrive jusqu'à vous et vous ne voyez que ses yeux orange très clair, tout le reste de son corps est enroulé dans du tissu et des turbans. Galijal l'accueille chaleureusement.`],
+[`"Je n'ai jamais été aussi heureux de te voir." lui dit Galijal, avant de vous faire signe d'approcher. "Porteur d'Épée, je vous présente Gand'gar, un Touazhen qui arpente ce désert depuis bien avant ma naissance."`],
+[`Vous hochez la tête mutuellement, puis vous le suivez à travers le désert.`],
+[`Au bout d'un moment, vous pensez voir quelque chose devant vous, une sorte de bâtiment, mais un peu flou, ou éthéré. Vous avez l'impression que c'est un mirage, ou qu'un voile quelconque vous empêche de bien le voir.`],
+[`Plus vous approchez et mieux vous le voyez. Cela ressemble à l'idée que vous vous faites d'un palais de maharadja.`],
+[`"Un sortilège protège Fordété pour ne pas être repéré de trop loin, on ne peut commencer à l'apercevoir qu'à partir de quelques centaines de mètres. Dans cet immense désert, si vous ne savez pas vraiment où chercher, vous avez peu de chances de trouver Fordété."`],
+[`Vous passez la grande porte de Fordété et des elfes viennent tout de suite vous accueillir. Voyant que vous êtes éreinté par votre voyage, ils vous demandent ce dont vous avez besoin en priorité.`],
+			],
+			[
+[`De manger`],
+[`De dormir`],
+			],
+			[	// index 2
+[0],
+[1],
+			],
+
+		],	// Fin C19 >0
+		[	// C19 >1 : Vous mettre à courir (Elfes-Nains)
+			[
+[`Paniqué, vous vous mettez à courir, aussi vite que le sable vous le permet. En voulant regarder derrière vous ce que font vos compagnons, vous trébuchez et dévalez la dune en roulé-boulé.`],
+[`Arrivé en bas, vous ne percevez plus les vibrations, mais quand vous relevez la tête, vous êtes face à un gigantesque ver des sables.`],
+[`Il s'approche doucement de vous, avec sa gueule pleine de dents en forme de longues épingles, et commence à vous analyser.`],
+[`Soudain, il se redresse et semble observer quelque chose derrière vous. En vous retournant, vous voyez un nuage de fumée avancer vers vous : c'est quelqu'un à dos de dromadaire qui galope. Il tient un objet qu'il tend vers le ver des sables, il en sort une lumière blanche éblouissante. Le ver ne semble pas apprécier et recule pour retourner dans son trou.`],
+[`La rencontre avec cette créature monstrueuse s'est beaucoup mieux passée que prévu, et vous reprenez votre souffle.`],
+[`Alors que vos compagnons vous rejoignent, l'inconnu au dromadaire arrive jusqu'à vous et vous ne voyez que ses yeux orange très clair, tout le reste de son corps est enroulé dans du tissu et des turbans. Galijal l'accueille chaleureusement.`],
+[`"Je n'ai jamais été aussi heureux de te voir." lui dit Galijal, avant de vous faire signe d'approcher. "Porteur d'Épée, je vous présente Gand'gar, un Touazhen qui arpente ce désert depuis bien avant ma naissance."`],
+[`Vous hochez la tête mutuellement, puis vous le suivez à travers le désert.`],
+[`Au bout d'un moment, vous pensez voir quelque chose devant vous, une sorte de bâtiment, mais un peu flou, ou éthéré. Vous avez l'impression que c'est un mirage, ou qu'un voile quelconque vous empêche de bien le voir.`],
+[`Plus vous approchez et mieux vous le voyez. Cela ressemble à l'idée que vous vous faites d'un palais de maharadja.`],
+[`"Un sortilège protège Fordété pour ne pas être repéré de trop loin, on ne peut commencer à l'apercevoir qu'à partir de quelques centaines de mètres. Dans cet immense désert, si vous ne savez pas vraiment où chercher, vous avez peu de chances de trouver Fordété."`],
+[`Vous passez la grande porte de Fordété et des elfes viennent tout de suite vous accueillir. Voyant que vous êtes éreinté par votre voyage, ils vous demandent ce dont vous avez besoin en priorité.`],
+			],
+			[
+[`De manger`],
+[`De dormir`],
+			],
+			[	// index 2
+[0],
+[1],
+			],
+
+		],	// Fin C19 >1
+		[	// C19 >2 : Vous arrêter (Elfes)
+			[
+[`Vous restez immobiles, comme le reste de vos compagnons. Les vibrations deviennent de plus en plus fortes et vous sentez comme un énorme objet passer sous vos pieds.`],
+[`Puis, il sort du sable devant vous, et il est gigantesque. Le ver des sables, avec sa gueule pleine de dents en forme de longues épingles, se tourne vers vous. Il s'approche doucement, comme pour vous analyser.`],
+[`Soudain, il se retourne. Vous voyez derrière lui un nuage de fumée avancer vers vous : c'est quelqu'un à dos de dromadaire qui galope. Il tient un objet qu'il tend vers le ver des sables, il en sort une lumière blanche éblouissante. Le ver ne semble pas apprécier et recule pour retourner dans son trou.`],
+[`La rencontre avec cette créature monstrueuse s'est beaucoup mieux passée que prévu, et vous reprenez tous votre souffle.`],
+[`L'inconnu au dromadaire arrive jusqu'à vous et vous ne voyez que ses yeux orange très clair, tout le reste de son corps est enroulé dans du tissu et des turbans. Galijal l'accueille chaleureusement.`],
+[`"Je n'ai jamais été aussi heureux de te voir." lui dit Galijal, avant de vous faire signe d'approcher. "Porteur d'Épée, je vous présente Gand'gar, un Touazhen qui arpente ce désert depuis bien avant ma naissance."`],
+[`Vous hochez la tête mutuellement, puis vous le suivez à travers le désert.`],
+[`Au bout d'un moment, vous pensez voir quelque chose devant vous, une sorte de bâtiment, mais un peu flou, ou éthéré. Vous avez l'impression que c'est un mirage, ou qu'un voile quelconque vous empêche de bien le voir.`],
+[`Plus vous approchez et mieux vous le voyez. Cela ressemble à l'idée que vous vous faites d'un palais de maharadja.`],
+[`"Un sortilège protège Fordété pour ne pas être repéré de trop loin, on ne peut commencer à l'apercevoir qu'à partir de quelques centaines de mètres. Dans cet immense désert, si vous ne savez pas vraiment où chercher, vous avez peu de chances de trouver Fordété."`],
+[`Vous passez la grande porte de Fordété et des elfes viennent tout de suite vous accueillir. Voyant que vous êtes éreinté par votre voyage, ils vous demandent ce dont vous avez besoin en priorité.`],
+			],
+			[
+[`De manger`],
+[`De dormir`],
+			],
+			[	// index 2
+[2],
+[3],
+			],
+
+		],	// Fin C19 >2
+		[	// C19 >3 : Vous mettre à courir (Elfes)
+			[
+[`Paniqué, vous vous mettez à courir, aussi vite que le sable vous le permet. En voulant regarder derrière vous ce que font vos compagnons, vous trébuchez et dévalez la dune en roulé-boulé.`],
+[`Arrivé en bas, vous ne percevez plus les vibrations, mais quand vous relevez la tête, vous êtes face à un gigantesque ver des sables.`],
+[`Il s'approche doucement de vous, avec sa gueule pleine de dents en forme de longues épingles, et commence à vous analyser.`],
+[`Soudain, il se redresse et semble observer quelque chose derrière vous. En vous retournant, vous voyez un nuage de fumée avancer vers vous : c'est quelqu'un à dos de dromadaire qui galope. Il tient un objet qu'il tend vers le ver des sables, il en sort une lumière blanche éblouissante. Le ver ne semble pas apprécier et recule pour retourner dans son trou.`],
+[`La rencontre avec cette créature monstrueuse s'est beaucoup mieux passée que prévu, et vous reprenez votre souffle.`],
+[`Alors que vos compagnons vous rejoignent, l'inconnu au dromadaire arrive jusqu'à vous et vous ne voyez que ses yeux orange très clair, tout le reste de son corps est enroulé dans du tissu et des turbans. Galijal l'accueille chaleureusement.`],
+[`"Je n'ai jamais été aussi heureux de te voir." lui dit Galijal, avant de vous faire signe d'approcher. "Porteur d'Épée, je vous présente Gand'gar, un Touazhen qui arpente ce désert depuis bien avant ma naissance."`],
+[`Vous hochez la tête mutuellement, puis vous le suivez à travers le désert.`],
+[`Au bout d'un moment, vous pensez voir quelque chose devant vous, une sorte de bâtiment, mais un peu flou, ou éthéré. Vous avez l'impression que c'est un mirage, ou qu'un voile quelconque vous empêche de bien le voir.`],
+[`Plus vous approchez et mieux vous le voyez. Cela ressemble à l'idée que vous vous faites d'un palais de maharadja.`],
+[`"Un sortilège protège Fordété pour ne pas être repéré de trop loin, on ne peut commencer à l'apercevoir qu'à partir de quelques centaines de mètres. Dans cet immense désert, si vous ne savez pas vraiment où chercher, vous avez peu de chances de trouver Fordété."`],
+[`Vous passez la grande porte de Fordété et des elfes viennent tout de suite vous accueillir. Voyant que vous êtes éreinté par votre voyage, ils vous demandent ce dont vous avez besoin en priorité.`],
+			],
+			[
+[`De manger`],
+[`De dormir`],
+			],
+			[	// index 2
+[2],
+[3],
+			],
+
+		],	// Fin C19 >3
+		[	// C19 >4 : Partir avec le dragaki (Dragaki)
+			[
+[`Vous vous résignez et prenez la main du comte. Une fois bien installé derrière lui sur le dragon, il décolle, et vous ne pouvez vous empêcher de trouver ça cool malgré la situation.`],
+[`Vous volez pendant un long moment, d'abord au-dessus du désert, puis de la mer, et finalement vous voyez une immense ville au loin. C'est une cité à étages, construite le long d'une colline et surmontée d'un grand château aux tours pointues.`],
+[`Vous atterrissez sur la place devant l'entrée du château et ,après être descendu, le comte vous dit solennellement :`],
+[`"Bienvenue, Porteur d'Épée, dans la majestueuse cité d'Anck-Maär."`],
+[`Vous suivez le comte et arrivez dans un hall d'entrée aussi impressionnant que le château. Des serviteurs viennent vers vous et, voyant que vous êtes éreinté par votre voyage, ils vous demandent ce dont vous avez besoin en priorité.`],
+			],
+			[
+[`De manger`],
+[`De dormir`],
+			],
+			[	// index 2
+[6],
+[7],
+			],
+
+		],	// Fin C19 >4
+		[	// C19 >5 : Tenter d'échapper au dragaki (Dragaki)
+			[
+[`Vous ne pouvez vous résigner à abandonner votre Mission, vous faites demi-tour et prenez la fuite aussi vite que le sable vous le permet. En regardant derrière vous ce que fait le dragaki, vous trébuchez et tombez. Vous relevez la tête, et il est déjà devant vous.`],
+[`Il vous retend la main pour vous aider à vous relever, et cette fois, vous vous résignez à prendre la main du comte.`],
+[`Une fois bien installé derrière lui sur le dragon, il décolle, et vous ne pouvez vous empêcher de trouver ça cool malgré la situation.`],
+[`Vous volez pendant un long moment, d'abord au-dessus du désert, puis de la mer, et finalement vous voyez une immense ville au loin. C'est une cité à étages, construite le long d'une colline et surmontée d'un grand château aux tours pointues.`],
+[`Vous atterrissez sur la place devant l'entrée du château et ,après être descendu, le comte vous dit solennellement :`],
+[`"Bienvenue, Porteur d'Épée, dans la majestueuse cité d'Anck-Maär."`],
+[`Vous suivez le comte et arrivez dans un hall d'entrée aussi impressionnant que le château. Des serviteurs viennent vers vous et, voyant que vous êtes éreinté par votre voyage, ils vous demandent ce dont vous avez besoin en priorité.`],
+			],
+			[
+[`De manger`],
+[`De dormir`],
+			],
+			[	// index 2
+[6],
+[7],
+			],
+
+		],	// Fin C19 >5
+		[	// C19 >6 : Vous arrêter (Nains)
+			[
+[`Vous restez immobiles, comme le reste de vos compagnons. Les vibrations deviennent de plus en plus fortes et vous sentez comme un énorme objet passer sous vos pieds.`],
+[`Puis, il sort du sable devant vous, et il est gigantesque. Le ver des sables, avec sa gueule pleine de dents en forme de longues épingles, se tourne vers vous. Il s'approche doucement, comme pour vous analyser.`],
+[`Soudain, il se retourne. Vous voyez derrière lui un nuage de fumée avancer vers vous : c'est quelqu'un à dos de dromadaire qui galope. Il tient un objet qu'il tend vers le ver des sables, il en sort une lumière blanche éblouissante. Le ver ne semble pas apprécier et recule pour retourner dans son trou.`],
+[`La rencontre avec cette créature monstrueuse s'est beaucoup mieux passée que prévu, et vous reprenez tous votre souffle.`],
+[`L'inconnu au dromadaire arrive jusqu'à vous et vous ne voyez que ses yeux orange très clair, tout le reste de son corps est enroulé dans du tissu et des turbans. Lagorad l'accueille chaleureusement.`],
+[`"Ah, mon frère ! J'ai jamais été aussi heureux de te voir." lui dit Lagorad, avant de vous faire signe d'approcher. "Porteur d'Épée, je te présente Gand'gar, un Touazhen qui arpente ce désert depuis la nuit des temps."`],
+[`Vous hochez la tête mutuellement, puis vous le suivez à travers le désert.`],
+[`Au bout d'un moment, vous pensez voir quelque chose devant vous, une sorte de bâtiment, mais un peu flou, ou éthéré. Vous avez l'impression que c'est un mirage, ou qu'un voile quelconque vous empêche de bien le voir.`],
+[`Plus vous approchez et mieux vous le voyez. Cela ressemble à l'idée que vous vous faites d'un palais de maharadja.`],
+[`"Un puissant sortilège ancestral protège Fordété d'être repéré de trop loin. Ce n'est qu'une fois qu'on est assez proche qu'on peut commencer à l'apercevoir. Dans cet immense désert, si vous ne savez pas vraiment où chercher, vous avez peu de chances de tomber dessus."`],
+[`Vous passez la grande porte de Fordété et des elfes viennent tout de suite vous accueillir. Voyant que vous êtes éreinté par votre voyage, ils vous demandent ce dont vous avez besoin en priorité.`],
+			],
+			[
+[`De manger`],
+[`De dormir`],
+			],
+			[	// index 2
+[4],
+[5],
+			],
+
+		],	// Fin C19 >6
+		[	// C19 >7 : Vous mettre à courir (Nains)
+			[
+[`Paniqué, vous vous mettez à courir, aussi vite que le sable vous le permet. En voulant regarder derrière vous ce que font vos compagnons, vous trébuchez et dévalez la dune en roulé-boulé.`],
+[`Arrivé en bas, vous ne percevez plus les vibrations, mais quand vous relevez la tête, vous êtes face à un gigantesque ver des sables.`],
+[`Il s'approche doucement de vous, avec sa gueule pleine de dents en forme de longues épingles, et commence à vous analyser.`],
+[`Soudain, il se redresse et semble observer quelque chose derrière vous. En vous retournant, vous voyez un nuage de fumée avancer vers vous : c'est quelqu'un à dos de dromadaire qui galope. Il tient un objet qu'il tend vers le ver des sables, il en sort une lumière blanche éblouissante. Le ver ne semble pas apprécier et recule pour retourner dans son trou.`],
+[`La rencontre avec cette créature monstrueuse s'est beaucoup mieux passée que prévu, et vous reprenez votre souffle.`],
+[`Alors que vos compagnons vous rejoignent, l'inconnu au dromadaire arrive jusqu'à vous et vous ne voyez que ses yeux orange très clair, tout le reste de son corps est enroulé dans du tissu et des turbans. Lagorad l'accueille chaleureusement.`],
+[`"Ah, mon frère ! J'ai jamais été aussi heureux de te voir." lui dit Lagorad, avant de vous faire signe d'approcher. "Porteur d'Épée, je te présente Gand'gar, un Touazhen qui arpente ce désert depuis la nuit des temps."`],
+[`Vous hochez la tête mutuellement, puis vous le suivez à travers le désert.`],
+[`Au bout d'un moment, vous pensez voir quelque chose devant vous, une sorte de bâtiment, mais un peu flou, ou éthéré. Vous avez l'impression que c'est un mirage, ou qu'un voile quelconque vous empêche de bien le voir.`],
+[`Plus vous approchez et mieux vous le voyez. Cela ressemble à l'idée que vous vous faites d'un palais de maharadja.`],
+[`"Un puissant sortilège ancestral protège Fordété d'être repéré de trop loin. Ce n'est qu'une fois qu'on est assez proche qu'on peut commencer à l'apercevoir. Dans cet immense désert, si vous ne savez pas vraiment où chercher, vous avez peu de chances de tomber dessus."`],
+[`Vous passez la grande porte de Fordété et des elfes viennent tout de suite vous accueillir. Voyant que vous êtes éreinté par votre voyage, ils vous demandent ce dont vous avez besoin en priorité.`],
+			],
+			[
+[`De manger`],
+[`De dormir`],
+			],
+			[	// index 2
+[4],
+[5],
+			],
+
+		],	// Fin C19 >7
+		[	// C19 >8 : Combattre (Désert)
+			[
+[`Vous essayez de dégainer l'Épée, mais celle-ci reste coincée dans son fourreau. Quand le scorpion se prépare à vous attraper avec sa pince vous n'avez qu'une solution : l'esquiver.`],
+[`Vous sautez entre ses jambes et vous retrouvez sous le scorpion. Ne sachant pas trop comment vous en sortir, vous tentez l'absurde, et vous portez un coup d'estoc dans l'abdomen du scorpion, avec le fourreau encore sur l'épée.`],
+[`Le résultat n'est pas vraiment ce à quoi vous vous attendiez : une onde de choc sort de l'Épée et propulse le scorpion très loin. Celui-ci ne revient pas demander son reste, et vous restez allongé là pour le reste de la nuit.`],
+[`Elle fut fraîche, et au matin vous n'êtes que peu reposé. Vous reprenez tout de même votre marche, continuant dans ce que vous espérez être la bonne direction.`],
+[`À un moment, vous voyez un nuage de fumée avancer vers vous : c'est quelqu'un à dos de dromadaire qui galope.`],
+[`Il s'arrête à votre niveau et vous ne voyez que ses yeux orange très clair, tout le reste de son corps est enroulé dans du tissu et des turbans.`],
+[`Il vous tend la main pour que vous montiez derrière lui et ,vous ne savez pas pourquoi, mais vous lui faites confiance.`],
+[`Vous avancez à dos de dromadaire pendant un certain temps, et par moment vous pensez voir quelque chose devant vous, une sorte de bâtiment, mais un peu flou, ou éthéré. Vous avez l'impression que c'est un mirage, ou qu'un voile quelconque vous empêche de bien le voir.`],
+[`Plus vous approchez et mieux vous le voyez. Cela ressemble à l'idée que vous vous faites d'un palais de maharadja.`],
+[`Vous passez la grande porte de ce palais, et des elfes viennent tout de suite vous accueillir. Ils vous souhaitent la bienvenue à Fordété et, voyant que vous êtes éreinté par votre voyage, il vous demande ce dont vous avez besoin en priorité.`],
+			],
+			[
+[`De manger`],
+[`De dormir`],
+			],
+			[	// index 2
+[8],
+[9],
+			],
+
+		],	// Fin C19 >8
+		[	// C19 >9 : Fuir (Désert)
+			[
+[`Vous faites demi-tour et courez aussi vite que le sable vous le permet. Finalement, vous tombez, et le scorpion géant vous rattrape.`],
+[`Vous vous relevez prestement et, bien que vous n'arriviez pas à dégainer l'Épée, coincée dans son fourreau, vous vous en servez en vous mettant en position défensive.`],
+[`Le scorpion attaque avec un coup de queue et vous bloquez le dard avec l'Épée. L'effet de cette parade est beaucoup plus formidable que ce à quoi vous vous attendiez : une onde de choc sort de l'Épée et propulse le scorpion très loin. Celui-ci ne revient pas demander son reste, et vous restez allongé là pour le reste de la nuit.`],
+[`Elle fut fraîche, et au matin vous n'êtes que peu reposé. Vous reprenez tout de même votre marche, continuant dans ce que vous espérez être la bonne direction.`],
+[`À un moment, vous voyez un nuage de fumée avancer vers vous : c'est quelqu'un à dos de dromadaire qui galope.`],
+[`Il s'arrête à votre niveau et vous ne voyez que ses yeux orange très clair, tout le reste de son corps est enroulé dans du tissu et des turbans.`],
+[`Il vous tend la main pour que vous montiez derrière lui et ,vous ne savez pas pourquoi, mais vous lui faites confiance.`],
+[`Vous avancez à dos de dromadaire pendant un certain temps, et par moment vous pensez voir quelque chose devant vous, une sorte de bâtiment, mais un peu flou, ou éthéré. Vous avez l'impression que c'est un mirage, ou qu'un voile quelconque vous empêche de bien le voir.`],
+[`Plus vous approchez et mieux vous le voyez. Cela ressemble à l'idée que vous vous faites d'un palais de maharadja.`],
+[`Vous passez la grande porte de ce palais, et des elfes viennent tout de suite vous accueillir. Ils vous souhaitent la bienvenue à Fordété et, voyant que vous êtes éreinté par votre voyage, il vous demande ce dont vous avez besoin en priorité.`],
+			],
+			[
+[`De manger`],
+[`De dormir`],
+			],
+			[	// index 2
+[8],
+[9],
+			],
+
+		],	// Fin C19 >9
+		[	// C19 >10 : Accepter la proposition (Désert) 
+			[
+[`Vous acceptez volontiers et, après avoir fini votre collation, la tente est pliée et la caravane des gens du désert repart.`],
+[`Vous marchez ensemble un certain temps, dans ce que vous espérez être la bonne direction, et à un moment vous voyez un nuage de fumée avancer vers vous : c'est quelqu'un à dos de dromadaire qui galope.`],
+[`Il s'arrête à votre niveau et vous ne voyez que ses yeux orange très clair, tout le reste de son corps est enroulé dans du tissu et des turbans.`],
+[`Il vous tend la main pour que vous montiez derrière lui. Vous regardez votre nouvel ami et il vous fait signe que vous pouvez lui faire confiance. Vous prenez donc la main tendue et dites au revoir aux gens du désert pendant que vous vous éloignez à dos de dromadaire.`],
+[`Vous avancez comme ça pendant un certain temps, et par moment vous pensez voir quelque chose devant vous, une sorte de bâtiment, mais un peu flou, ou éthéré. Vous avez l'impression que c'est un mirage, ou qu'un voile quelconque vous empêche de bien le voir.`],
+[`Plus vous approchez et mieux vous le voyez. Cela ressemble à l'idée que vous vous faites d'un palais de maharadja.`],
+[`Vous passez la grande porte de ce palais, et des elfes viennent tout de suite vous accueillir. Ils vous souhaitent la bienvenue à Fordété et, voyant que vous êtes éreinté par votre voyage, il vous demande ce dont vous avez besoin en priorité.`],
+			],
+			[
+[`De manger`],
+[`De dormir`],
+			],
+			[	// index 2
+[8],
+[9],
+			],
+
+		],	// Fin C19 >10
+		[	// C19 >11 : Refuser la proposition (Désert)
+			[
+[`Vous refusez poliment et, après avoir fini votre collation et remercié les gens du désert, vous reprenez votre marche à travers les dunes, avançant dans ce que vous espérez être la bonne direction.`],
+[`À un moment, vous voyez un nuage de fumée avancer vers vous : c'est quelqu'un à dos de dromadaire qui galope.`],
+[`Il s'arrête à votre niveau et vous ne voyez que ses yeux orange très clair, tout le reste de son corps est enroulé dans du tissu et des turbans.`],
+[`Il vous tend la main pour que vous montiez derrière lui et ,vous ne savez pas pourquoi, mais vous lui faites confiance.`],
+[`Vous avancez à dos de dromadaire pendant un certain temps, et par moment vous pensez voir quelque chose devant vous, une sorte de bâtiment, mais un peu flou, ou éthéré. Vous avez l'impression que c'est un mirage, ou qu'un voile quelconque vous empêche de bien le voir.`],
+[`Plus vous approchez et mieux vous le voyez. Cela ressemble à l'idée que vous vous faites d'un palais de maharadja.`],
+[`Vous passez la grande porte de ce palais, et des elfes viennent tout de suite vous accueillir. Ils vous souhaitent la bienvenue à Fordété et, voyant que vous êtes éreinté par votre voyage, il vous demande ce dont vous avez besoin en priorité.`],
+			],
+			[
+[`De manger`],
+[`De dormir`],
+			],
+			[	// index 2
+[8],
+[9],
+			],
+
+		],	// Fin C19 >11
+		[	// C19 >12 : Canot de gauche (île)
+			[
+[`Tous ensemble, vous poussez le canot de gauche à l'eau, puis vous ramez jusqu'au navire, pendant que certains prient pour qu'aucun projectile du volcan ne vous tombe dessus.`],
+[`Arrivé sur le navire, le faible nombre de membres d'équipage suffit à se mettre très vite en marche.`],
+[`La suite du voyage se passe agréablement, et vous vous félicitez d'être en vie, tout en ayant une pensée pour tous ceux qui n'ont pas survécu à cette aventure.`],
+[`Foramir vous indique que le voyage est presque terminé, et vous voyez en effet la ville d'Anck-Maär approcher. C'est une cité à étages, construite le long d'une colline et surmontée d'un grand château aux tours pointues.`],
+[`Au-dessus de vous passe un dragon, et vous voyez que quelqu'un le monte. Foramir a les yeux qui pétillent en le voyant et vous dit :`],
+[`"C'est un dragaki, un chevaucheur de dragon. Petit, je rêvais d'en devenir un, mais pouvoir m'en approcher aussi près, cela réveille déjà mon âme d'enfant."`],
+[`Vous débarquez au port, où des émissaires du Roi-Sorcier vous accueillent et vous souhaitent la bienvenue à Anck-Maär. Ils vous font monter dans une diligence avec Foramir et vous remontez toute la ville jusqu'au château.`],
+[`Après avoir passé les portes et être arrivé dans un hall d'entrée aussi impressionnant que le château, des serviteurs viennent et, voyant que vous êtes éreinté par votre voyage, il vous demande ce dont vous avez besoin en priorité.`],
+			],
+			[
+[`De manger`],
+[`De dormir`],
+			],
+			[	// index 2
+[10],
+[11],
+			],
+
+		],	// Fin C19 >12
+		[	// C19 >13 : Canot de droite (île)
+			[
+[`Tous ensemble, vous poussez le canot de droite à l'eau, puis vous ramez jusqu'au navire, pendant que certains prient pour qu'aucun projectile du volcan ne vous tombe dessus.`],
+[`À un moment, vous remarquez que le bateau fuit, donc vous ramez plus vite, mais pas assez vite. Vous coulez avant d'arriver au navire, donc vous devez finir le trajet à la nage. Vous voyez certains de vos compagnons se faire emporter sous l'eau : une créature rôde sous la surface. Vous accélérez pour lui échapper et arrivé finalement sain et sauf sur le navire.`],
+[`Le faible nombre de membres d'équipage suffit à se mettre très vite en marche.`],
+[`La suite du voyage se passe agréablement, et vous vous félicitez d'être en vie, tout en ayant une pensée pour tous ceux qui n'ont pas survécu à cette aventure.`],
+[`Foramir vous indique que le voyage est presque terminé, et vous voyez en effet la ville d'Anck-Maär approcher. C'est une cité à étages, construite le long d'une colline et surmontée d'un grand château aux tours pointues.`],
+[`Au-dessus de vous passe un dragon, et vous voyez que quelqu'un le monte. Foramir a les yeux qui pétillent en le voyant et vous dit :`],
+[`"C'est un dragaki, un chevaucheur de dragon. Petit, je rêvais d'en devenir un, mais pouvoir m'en approcher aussi près, cela réveille déjà mon âme d'enfant."`],
+[`Vous débarquez au port, où des émissaires du Roi-Sorcier vous accueillent et vous souhaitent la bienvenue à Anck-Maär. Ils vous font monter dans une diligence avec Foramir et vous remontez toute la ville jusqu'au château.`],
+[`Après avoir passé les portes et être arrivé dans un hall d'entrée aussi impressionnant que le château, des serviteurs viennent et, voyant que vous êtes éreinté par votre voyage, il vous demande ce dont vous avez besoin en priorité.`],
+			],
+			[
+[`De manger`],
+[`De dormir`],
+			],
+			[	// index 2
+[10],
+[11],
+			],
+
+		],	// Fin C19 >13
+		[	// C19 >14 : Gauche (Labyrinthe)
+			[
+[`Vous courez à travers le dédale face à vous, et vous voyez le labyrinthe reprendre son design initial. Vous arrivez finalement dans un espace circulaire où se trouve au centre une montgolfière prête à décoller.`],
+[`Vous décrochez son amarre, sautez dans le panier et décollez en actionnant le brûleur.`],
+[`Une fois en l'air, vous vous souvenez que vous ne savez pas piloter ce type de véhicule. Vous commencez à paniquer un peu et vous entendez quelqu'un vous parler :`],
+[`"Vous avez réussi à échapper au Labyrinthe de la Folie, c'est très impressionnant."`],
+[`Vous vous tournez vers l'origine de la voix et voyez un elfe chevauchant un dragon, il est en armure complète et a ôté son casque pour pouvoir vous parler. Voyant votre visage paniqué, il continue :`],
+[`"Ne vous inquiétez pas, je vais vous aider. Accrochez ceci au panier et je vous tracterai jusqu'à notre destination. Vous avez pris assez de hauteur, donc n'actionnez plus le brûleur pour le moment."`],
+[`Il vous lance un grappin que vous accrochez au panier, puis il vous tracte effectivement avec son dragon. Vous vous êtes calmé et pouvez apprécier ce moment à sa juste coolitude. Surtout que face à vous apparaît une immense ville, bâtie en étages le long d'une colline et surmontée d'un grand château aux tours pointues.`],
+[`Vous atterrissez justement sur la place devant le château, après avoir fait des tours le temps d'atteindre la bonne altitude. Ce chevaucheur de dragon est vraiment un professionnel.`],
+[`Une fois sorti de la montgolfière, il vient vers vous et vous le remerciez.`],
+[`"Mais tout le plaisir est pour moi, Porteur d'Épée." vous répond-il. "Je me permets de me présenter : je suis le Comte de Nin-nëpie'tro, pour vous servir."`],
+[`Il fait une révérence, avant de continuer, solennellement :`],
+[`"Et je vous souhaite la bienvenue à Anck-Maär."`],
+[`Vous y êtes enfin, et vous allez pouvoir rencontrer le Roi-Sorcier.`],
+[`Vous suivez le comte et arrivez dans un hall d'entrée aussi impressionnant que le château. Des serviteurs viennent vers vous et, voyant que vous êtes éreinté par votre voyage, ils vous demandent ce dont vous avez besoin en priorité.`],
+			],
+			[
+[`De manger`],
+[`De dormir`],
+			],
+			[	// index 2
+[12],
+[13],
+			],
+
+		],	// Fin C19 >14
+		[	// C19 >15 : Droite (Labyrinthe)
+			[
+[`Vous courez à travers le dédale face à vous, et vous voyez le labyrinthe reprendre son design initial. Vous arrivez finalement dans un espace circulaire où se trouve au centre une montgolfière prête à décoller.`],
+[`Vous décrochez son amarre, sautez dans le panier et décollez en actionnant le brûleur.`],
+[`Une fois en l'air, vous vous souvenez que vous ne savez pas piloter ce type de véhicule. Vous commencez à paniquer un peu et vous entendez quelqu'un vous parler :`],
+[`"Vous avez réussi à échapper au Labyrinthe de la Folie, c'est très impressionnant."`],
+[`Vous vous tournez vers l'origine de la voix et voyez un elfe chevauchant un dragon, il est en armure complète et a ôté son casque pour pouvoir vous parler. Voyant votre visage paniqué, il continue :`],
+[`"Ne vous inquiétez pas, je vais vous aider. Accrochez ceci au panier et je vous tracterai jusqu'à notre destination. Vous avez pris assez de hauteur, donc n'actionnez plus le brûleur pour le moment."`],
+[`Il vous lance un grappin que vous accrochez au panier, puis il vous tracte effectivement avec son dragon. Vous vous êtes calmé et pouvez apprécier ce moment à sa juste coolitude. Surtout que face à vous apparaît une immense ville, bâtie en étages le long d'une colline et surmontée d'un grand château aux tours pointues.`],
+[`Vous atterrissez justement sur la place devant le château, après avoir fait des tours le temps d'atteindre la bonne altitude. Ce chevaucheur de dragon est vraiment un professionnel.`],
+[`Une fois sorti de la montgolfière, il vient vers vous et vous le remerciez.`],
+[`"Mais tout le plaisir est pour moi, Porteur d'Épée." vous répond-il. "Je me permets de me présenter : je suis le Comte de Nin-nëpie'tro, pour vous servir."`],
+[`Il fait une révérence, avant de continuer, solennellement :`],
+[`"Et je vous souhaite la bienvenue à Anck-Maär."`],
+[`Vous y êtes enfin, et vous allez pouvoir rencontrer le Roi-Sorcier.`],
+[`Vous suivez le comte et arrivez dans un hall d'entrée aussi impressionnant que le château. Des serviteurs viennent vers vous et, voyant que vous êtes éreinté par votre voyage, ils vous demandent ce dont vous avez besoin en priorité.`],
+			],
+			[
+[`De manger`],
+[`De dormir`],
+			],
+			[	// index 2
+[12],
+[13],
+			],
+
+		],	// Fin C19 >15
+
+	],	// Fin Chapitre 19
 ]	// Fin  textU4
 
 
