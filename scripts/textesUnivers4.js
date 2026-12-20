@@ -5001,224 +5001,391 @@ Vous avez encore la liberté de ne pas aller au bout de la Mission, et d'utilise
 [`Parler avec Lagorad`],
 			],
 			[	// index 2
-[0],
-[1],
+[0, "pense"],
+[3, "boisson"],
 			],
 
 		],	// Fin C21 >0
 		[	// C21 >1 : Non, mais j'en ai peut-être entendu parler (Elfes-Nains)
 			[
 [`Oui, vous avez peut-être entendu des Disciples de Mikha-Ïddou mentionner le Cycles, mais je vais maintenant vous conter les évènements depuis leur commencement, afin d'être sûr que vous ayez toutes les informations au moment de faire votre ultime choix." vous dit Iluzhem.`],
-
+[`"Il y a cela de nombreux Cycles de l'Épée, à une époque où les Hommes ne peuplaient pas encore ce monde, nous avons découvert qu'un cataclysme allait détruire notre planète. Je faisais à ce moment parti du groupe qui fonda plus tard Fordété, un groupe de curieux qui étudiait notre monde par le biais des sciences et des arts de la magie.
+Un astronome parmi nous découvrit que notre soleil allait entrer dans un cycle explosif, et qu'une violente tempête solaire risquait prochainement de nous toucher. Les vents solaires seraient si puissants qu'ils éjecteraient tout l'air de notre planète, nous laissant à la merci du vide spatial.
+Des recherches furent entreprises pour tenter de remédier à cela. Nous avons rapidement vu que notre science était trop limitée pour nous y aider, et nous nous sommes donc tourné vers la magie.
+Mes frères nains, maîtres de la forge, ont confectionné une machine qui, à l'aide de runes et d'une multitude d'enchantements, pouvait théoriquement créer un bouclier autour de la planète. Mais malheureusement, elle demandait une quantité astronomique d'énergie pour fonctionner.
+Nous avons donc prié les dieux, afin qu'au moins l'un d'eux nous vienne en aide. Finalement, Mikha-Ïddou accepta, malgré le sacrifice que cela allait lui demander." Iluzhem fait une pause, ému, puis récite son mantra en fermant les yeux :`],
+[`"Alüriy aj Mikha-Ïddou." Puis, en vous regardant, il vous explique :`],
+[`"Cela signifie : “Loué soit Mikha-Ïddou”, une phrase que l'on récite en l'honneur de ce dieu, et pour garder en mémoire son sacrifice.
+En effet, même la puissance d'un dieu ne peut alimenter le bouclier que plusieurs heures tout au plus, protégeant la planète au plus fort de la tempête, mais après cela, le risque qu'il ne reste plus rien de lui était trop grand. 
+Nous étions face a deux problèmes : d'une part, nous voulions pouvoir sauver Mikha-Ïddou, et nous avons donc créé la plus grandiose œuvre elfe et naine : l'Épée que vous détenez. À la suite d'un rituel complexe, nous avons fait de l'Épée une ancre à laquelle Mikha-Ïddou est relié. Mais en faisant cela, son sacrifice a été de perdre sa liberté, car il ne vit à présent qu'à travers l'Épée.
+Notre deuxième problème fut résolu par le premier, car nous pensions, et ça s'est révélé exact plus d'une fois, que même si nous arrivions à empêcher la tempête solaire de nous détruire une fois, il était possible que ce phénomène soit cyclique et que l'on doive réitérer cet exploit de multiples fois dans le futur. Grâce au fait d'être protégé dans l'épée, Mikha-Ïddou peut se recharger entre chaque cataclysme. C'est donc son deuxième sacrifice, il est à présent enfermé dans ce cycle, le “Cycle de l'Épée”. Le but de son existence n'est plus que de se reposer des siècles durant, pour au final à chaque fois frôler la mort et nous sauver."`],
+[`Iluzhem vous laisse dans le silence avec ce flot d'informations, et finalement une question vous vient en tête :`],
+[`"Pardonnez-moi mais, qu'est-ce que je viens faire dans toute cette histoire ? Pourquoi l'Épée se trouvait dans mon monde et m'a transporté ici ?"`],
+[`"Vous êtes perspicace." vous répond Iluzhem. "Il me reste en effet une partie du Cycle de l'Épée à vous expliquer.
+À la fin d'un cycle, après que l'Épée ait déchargé toute son énergie, ou presque, dans la machine pour créer un bouclier, elle disparaît. La première fois, nous ne savions pas où elle était partie, mais quand elle est revenue, au moment où nous avions besoin d'elle, elle avait ramené avec elle un Homme. Le premier Porteur d'Épée, mais également le premier des Hommes à fouler notre monde.
+En effet, pour se ressourcer, l'Épée a besoin de se retrouver dans un monde dénué de magie, mais de ce fait, ce monde ne lui permet pas d'être autonome et ce n'est que par l'action d'une personne qu'elle peut revenir ici.
+Vous n'êtes donc pas le premier, loin de là, et suivant votre décision, vous ne serez pas le dernier non plus."`],
+[`"Attendez un peu." lui dites-vous. "Vous avez dit qu'il n'y avait pas d'humains ici avant, et que c'est l'Épée qui les avait amené. Mais aujourd'hui il y en a plein. Est-ce que ça signifie que je ne pourrais pas rentrer chez moi ?"`],
+[`"Nous arrivons effectivement à la partie concernant le dilemme du Porteur d'Épée. Vous avez peut-être remarqué que l'Épée est liée à vous : on ne peut vous la retirer sans votre consentement. C'est pourquoi c'est à vous que revient le choix ultime d'activer ou non la machine. Car, en activant la machine, vous permettrez de sauver cette planète, mais en même temps vous serez obligé de rester ici, l'Épée repartant seule.
+Vous avez encore la liberté de ne pas aller au bout de la Mission, et d'utiliser les pouvoirs de l'Épée pour retourner chez vous. Sachez seulement qu'en faisant ça, c'est cette planète entière, et tous ses habitants, que vous sacrifierez."`],
+[`Vous êtes encore sous le choc quand Iluzhem reprend la parole :`],
+[`"Je sais que cela fait beaucoup, mais la tempête solaire est prévue prochainement, il me faudra donc bientôt votre réponse. Pour vous aider à prendre la bonne décision, vous pouvez discuter avec Galijal, ou Lagorad. En tout cas, cela a beaucoup aidé vos prédécesseurs."`],
 			],
 			[
-[` ?`],
-[` ?`],
+[`Parler avec Galijal`],
+[`Parler avec Lagorad`],
 			],
 			[	// index 2
-[0],
-[1],
+[0, "pense"],
+[3, "boisson"],
 			],
 
 		],	// Fin C21 >1
 		[	// C21 >2 : Oui, je connais l'histoire (Elfes)
 			[
-[`"
-`],
+[`"Ah, peut-être avez-vous eu certaines informations en discutant avec Galijal ou Lagorad, et vous pensez maintenant savoir de quoi il s'agit ? Ou peut-être que d'une quelconque manière, vous connaissez effectivement déjà l'histoire ?" vous dit Iluzhem en vous souriant.`],
+[`"Néanmoins, laissez-moi reprendre les évènements depuis leur commencement, afin d'être sûr que vous ayez toutes les informations au moment de faire votre ultime choix." continue t-il.`],
+[`"Il y a cela de nombreux Cycles de l'Épée, à une époque où les Hommes ne peuplaient pas encore ce monde, nous avons découvert qu'un cataclysme allait détruire notre planète. Je faisais à ce moment parti du groupe qui fonda plus tard Fordété, un groupe de curieux qui étudiait notre monde par le biais des sciences et des arts de la magie.
+Un astronome parmi nous découvrit que notre soleil allait entrer dans un cycle explosif, et qu'une violente tempête solaire risquait prochainement de nous toucher. Les vents solaires seraient si puissants qu'ils éjecteraient tout l'air de notre planète, nous laissant à la merci du vide spatial.
+Des recherches furent entreprises pour tenter de remédier à cela. Nous avons rapidement vu que notre science était trop limitée pour nous y aider, et nous nous sommes donc tourné vers la magie.
+Mes frères nains, maîtres de la forge, ont confectionné une machine qui, à l'aide de runes et d'une multitude d'enchantements, pouvait théoriquement créer un bouclier autour de la planète. Mais malheureusement, elle demandait une quantité astronomique d'énergie pour fonctionner.
+Nous avons donc prié les dieux, afin qu'au moins l'un d'eux nous vienne en aide. Finalement, Mikha-Ïddou accepta, malgré le sacrifice que cela allait lui demander." Iluzhem fait une pause, ému, puis récite son mantra en fermant les yeux :`],
+[`"Alüriy aj Mikha-Ïddou." Puis, en vous regardant, il vous explique :`],
+[`"Cela signifie : “Loué soit Mikha-Ïddou”, une phrase que l'on récite en l'honneur de ce dieu, et pour garder en mémoire son sacrifice.
+En effet, même la puissance d'un dieu ne peut alimenter le bouclier que plusieurs heures tout au plus, protégeant la planète au plus fort de la tempête, mais après cela, le risque qu'il ne reste plus rien de lui était trop grand. 
+Nous étions face a deux problèmes : d'une part, nous voulions pouvoir sauver Mikha-Ïddou, et nous avons donc créé la plus grandiose œuvre elfe et naine : l'Épée que vous détenez. À la suite d'un rituel complexe, nous avons fait de l'Épée une ancre à laquelle Mikha-Ïddou est relié. Mais en faisant cela, son sacrifice a été de perdre sa liberté, car il ne vit à présent qu'à travers l'Épée.
+Notre deuxième problème fut résolu par le premier, car nous pensions, et ça s'est révélé exact plus d'une fois, que même si nous arrivions à empêcher la tempête solaire de nous détruire une fois, il était possible que ce phénomène soit cyclique et que l'on doive réitérer cet exploit de multiples fois dans le futur. Grâce au fait d'être protégé dans l'épée, Mikha-Ïddou peut se recharger entre chaque cataclysme. C'est donc son deuxième sacrifice, il est à présent enfermé dans ce cycle, le “Cycle de l'Épée”. Le but de son existence n'est plus que de se reposer des siècles durant, pour au final à chaque fois frôler la mort et nous sauver."`],
+[`Iluzhem vous laisse dans le silence avec ce flot d'informations, et finalement une question vous vient en tête :`],
+[`"Pardonnez-moi mais, qu'est-ce que je viens faire dans toute cette histoire ? Pourquoi l'Épée se trouvait dans mon monde et m'a transporté ici ?"`],
+[`"Vous êtes perspicace." vous répond Iluzhem. "Il me reste en effet une partie du Cycle de l'Épée à vous expliquer.
+À la fin d'un cycle, après que l'Épée ait déchargé toute son énergie, ou presque, dans la machine pour créer un bouclier, elle disparaît. La première fois, nous ne savions pas où elle était partie, mais quand elle est revenue, au moment où nous avions besoin d'elle, elle avait ramené avec elle un Homme. Le premier Porteur d'Épée, mais également le premier des Hommes à fouler notre monde.
+En effet, pour se ressourcer, l'Épée a besoin de se retrouver dans un monde dénué de magie, mais de ce fait, ce monde ne lui permet pas d'être autonome et ce n'est que par l'action d'une personne qu'elle peut revenir ici.
+Vous n'êtes donc pas le premier, loin de là, et suivant votre décision, vous ne serez pas le dernier non plus."`],
+[`"Attendez un peu." lui dites-vous. "Vous avez dit qu'il n'y avait pas d'humains ici avant, et que c'est l'Épée qui les avait amené. Mais aujourd'hui il y en a plein. Est-ce que ça signifie que je ne pourrais pas rentrer chez moi ?"`],
+[`"Nous arrivons effectivement à la partie concernant le dilemme du Porteur d'Épée. Vous avez peut-être remarqué que l'Épée est liée à vous : on ne peut vous la retirer sans votre consentement. C'est pourquoi c'est à vous que revient le choix ultime d'activer ou non la machine. Car, en activant la machine, vous permettrez de sauver cette planète, mais en même temps vous serez obligé de rester ici, l'Épée repartant seule.
+Vous avez encore la liberté de ne pas aller au bout de la Mission, et d'utiliser les pouvoirs de l'Épée pour retourner chez vous. Sachez seulement qu'en faisant ça, c'est cette planète entière, et tous ses habitants, que vous sacrifierez."`],
+[`Vous êtes encore sous le choc quand Iluzhem reprend la parole :`],
+[`"Je sais que cela fait beaucoup, mais la tempête solaire est prévue prochainement, il me faudra donc bientôt votre réponse. Pour vous aider à prendre la bonne décision, vous pouvez discuter avec Galijal, ou Lagorad. En tout cas, cela a beaucoup aidé vos prédécesseurs."`],
 			],
 			[
-[` ?`],
-[` ?`],
+[`Parler avec Galijal`],
+[`Parler avec Lagorad`],
 			],
 			[	// index 2
-[0],
-[1],
+[0, "pense"],
+[3, "boisson"],
 			],
 
 		],	// Fin C21 >2
 		[	// C21 >3 : Non, mais j'en ai peut-être entendu parler (Elfes)
 			[
-[`"
-`],
+[`Oui, vous avez peut-être entendu des Disciples de Mikha-Ïddou mentionner le Cycles, mais je vais maintenant vous conter les évènements depuis leur commencement, afin d'être sûr que vous ayez toutes les informations au moment de faire votre ultime choix." vous dit Iluzhem.`],
+[`"Il y a cela de nombreux Cycles de l'Épée, à une époque où les Hommes ne peuplaient pas encore ce monde, nous avons découvert qu'un cataclysme allait détruire notre planète. Je faisais à ce moment parti du groupe qui fonda plus tard Fordété, un groupe de curieux qui étudiait notre monde par le biais des sciences et des arts de la magie.
+Un astronome parmi nous découvrit que notre soleil allait entrer dans un cycle explosif, et qu'une violente tempête solaire risquait prochainement de nous toucher. Les vents solaires seraient si puissants qu'ils éjecteraient tout l'air de notre planète, nous laissant à la merci du vide spatial.
+Des recherches furent entreprises pour tenter de remédier à cela. Nous avons rapidement vu que notre science était trop limitée pour nous y aider, et nous nous sommes donc tourné vers la magie.
+Mes frères nains, maîtres de la forge, ont confectionné une machine qui, à l'aide de runes et d'une multitude d'enchantements, pouvait théoriquement créer un bouclier autour de la planète. Mais malheureusement, elle demandait une quantité astronomique d'énergie pour fonctionner.
+Nous avons donc prié les dieux, afin qu'au moins l'un d'eux nous vienne en aide. Finalement, Mikha-Ïddou accepta, malgré le sacrifice que cela allait lui demander." Iluzhem fait une pause, ému, puis récite son mantra en fermant les yeux :`],
+[`"Alüriy aj Mikha-Ïddou." Puis, en vous regardant, il vous explique :`],
+[`"Cela signifie : “Loué soit Mikha-Ïddou”, une phrase que l'on récite en l'honneur de ce dieu, et pour garder en mémoire son sacrifice.
+En effet, même la puissance d'un dieu ne peut alimenter le bouclier que plusieurs heures tout au plus, protégeant la planète au plus fort de la tempête, mais après cela, le risque qu'il ne reste plus rien de lui était trop grand. 
+Nous étions face a deux problèmes : d'une part, nous voulions pouvoir sauver Mikha-Ïddou, et nous avons donc créé la plus grandiose œuvre elfe et naine : l'Épée que vous détenez. À la suite d'un rituel complexe, nous avons fait de l'Épée une ancre à laquelle Mikha-Ïddou est relié. Mais en faisant cela, son sacrifice a été de perdre sa liberté, car il ne vit à présent qu'à travers l'Épée.
+Notre deuxième problème fut résolu par le premier, car nous pensions, et ça s'est révélé exact plus d'une fois, que même si nous arrivions à empêcher la tempête solaire de nous détruire une fois, il était possible que ce phénomène soit cyclique et que l'on doive réitérer cet exploit de multiples fois dans le futur. Grâce au fait d'être protégé dans l'épée, Mikha-Ïddou peut se recharger entre chaque cataclysme. C'est donc son deuxième sacrifice, il est à présent enfermé dans ce cycle, le “Cycle de l'Épée”. Le but de son existence n'est plus que de se reposer des siècles durant, pour au final à chaque fois frôler la mort et nous sauver."`],
+[`Iluzhem vous laisse dans le silence avec ce flot d'informations, et finalement une question vous vient en tête :`],
+[`"Pardonnez-moi mais, qu'est-ce que je viens faire dans toute cette histoire ? Pourquoi l'Épée se trouvait dans mon monde et m'a transporté ici ?"`],
+[`"Vous êtes perspicace." vous répond Iluzhem. "Il me reste en effet une partie du Cycle de l'Épée à vous expliquer.
+À la fin d'un cycle, après que l'Épée ait déchargé toute son énergie, ou presque, dans la machine pour créer un bouclier, elle disparaît. La première fois, nous ne savions pas où elle était partie, mais quand elle est revenue, au moment où nous avions besoin d'elle, elle avait ramené avec elle un Homme. Le premier Porteur d'Épée, mais également le premier des Hommes à fouler notre monde.
+En effet, pour se ressourcer, l'Épée a besoin de se retrouver dans un monde dénué de magie, mais de ce fait, ce monde ne lui permet pas d'être autonome et ce n'est que par l'action d'une personne qu'elle peut revenir ici.
+Vous n'êtes donc pas le premier, loin de là, et suivant votre décision, vous ne serez pas le dernier non plus."`],
+[`"Attendez un peu." lui dites-vous. "Vous avez dit qu'il n'y avait pas d'humains ici avant, et que c'est l'Épée qui les avait amené. Mais aujourd'hui il y en a plein. Est-ce que ça signifie que je ne pourrais pas rentrer chez moi ?"`],
+[`"Nous arrivons effectivement à la partie concernant le dilemme du Porteur d'Épée. Vous avez peut-être remarqué que l'Épée est liée à vous : on ne peut vous la retirer sans votre consentement. C'est pourquoi c'est à vous que revient le choix ultime d'activer ou non la machine. Car, en activant la machine, vous permettrez de sauver cette planète, mais en même temps vous serez obligé de rester ici, l'Épée repartant seule.
+Vous avez encore la liberté de ne pas aller au bout de la Mission, et d'utiliser les pouvoirs de l'Épée pour retourner chez vous. Sachez seulement qu'en faisant ça, c'est cette planète entière, et tous ses habitants, que vous sacrifierez."`],
+[`Vous êtes encore sous le choc quand Iluzhem reprend la parole :`],
+[`"Je sais que cela fait beaucoup, mais la tempête solaire est prévue prochainement, il me faudra donc bientôt votre réponse. Pour vous aider à prendre la bonne décision, vous pouvez discuter avec Galijal, ou Lagorad. En tout cas, cela a beaucoup aidé vos prédécesseurs."`],
 			],
 			[
-[` ?`],
-[` ?`],
+[`Parler avec Galijal`],
+[`Parler avec Lagorad`],
 			],
 			[	// index 2
-[0],
-[1],
+[0, "pense"],
+[3, "boisson"],
 			],
 
 		],	// Fin C21 >3
 		[	// C21 >4 : Oui, je connais l'histoire (Nains)
 			[
-[`"
-`],
+[`"Ah, peut-être avez-vous eu certaines informations en discutant avec Galijal ou Lagorad, et vous pensez maintenant savoir de quoi il s'agit ? Ou peut-être que d'une quelconque manière, vous connaissez effectivement déjà l'histoire ?" vous dit Iluzhem en vous souriant.`],
+[`"Néanmoins, laissez-moi reprendre les évènements depuis leur commencement, afin d'être sûr que vous ayez toutes les informations au moment de faire votre ultime choix." continue t-il.`],
+[`"Il y a cela de nombreux Cycles de l'Épée, à une époque où les Hommes ne peuplaient pas encore ce monde, nous avons découvert qu'un cataclysme allait détruire notre planète. Je faisais à ce moment parti du groupe qui fonda plus tard Fordété, un groupe de curieux qui étudiait notre monde par le biais des sciences et des arts de la magie.
+Un astronome parmi nous découvrit que notre soleil allait entrer dans un cycle explosif, et qu'une violente tempête solaire risquait prochainement de nous toucher. Les vents solaires seraient si puissants qu'ils éjecteraient tout l'air de notre planète, nous laissant à la merci du vide spatial.
+Des recherches furent entreprises pour tenter de remédier à cela. Nous avons rapidement vu que notre science était trop limitée pour nous y aider, et nous nous sommes donc tourné vers la magie.
+Mes frères nains, maîtres de la forge, ont confectionné une machine qui, à l'aide de runes et d'une multitude d'enchantements, pouvait théoriquement créer un bouclier autour de la planète. Mais malheureusement, elle demandait une quantité astronomique d'énergie pour fonctionner.
+Nous avons donc prié les dieux, afin qu'au moins l'un d'eux nous vienne en aide. Finalement, Mikha-Ïddou accepta, malgré le sacrifice que cela allait lui demander." Iluzhem fait une pause, ému, puis récite son mantra en fermant les yeux :`],
+[`"Alüriy aj Mikha-Ïddou." Puis, en vous regardant, il vous explique :`],
+[`"Cela signifie : “Loué soit Mikha-Ïddou”, une phrase que l'on récite en l'honneur de ce dieu, et pour garder en mémoire son sacrifice.
+En effet, même la puissance d'un dieu ne peut alimenter le bouclier que plusieurs heures tout au plus, protégeant la planète au plus fort de la tempête, mais après cela, le risque qu'il ne reste plus rien de lui était trop grand. 
+Nous étions face a deux problèmes : d'une part, nous voulions pouvoir sauver Mikha-Ïddou, et nous avons donc créé la plus grandiose œuvre elfe et naine : l'Épée que vous détenez. À la suite d'un rituel complexe, nous avons fait de l'Épée une ancre à laquelle Mikha-Ïddou est relié. Mais en faisant cela, son sacrifice a été de perdre sa liberté, car il ne vit à présent qu'à travers l'Épée.
+Notre deuxième problème fut résolu par le premier, car nous pensions, et ça s'est révélé exact plus d'une fois, que même si nous arrivions à empêcher la tempête solaire de nous détruire une fois, il était possible que ce phénomène soit cyclique et que l'on doive réitérer cet exploit de multiples fois dans le futur. Grâce au fait d'être protégé dans l'épée, Mikha-Ïddou peut se recharger entre chaque cataclysme. C'est donc son deuxième sacrifice, il est à présent enfermé dans ce cycle, le “Cycle de l'Épée”. Le but de son existence n'est plus que de se reposer des siècles durant, pour au final à chaque fois frôler la mort et nous sauver."`],
+[`Iluzhem vous laisse dans le silence avec ce flot d'informations, et finalement une question vous vient en tête :`],
+[`"Pardonnez-moi mais, qu'est-ce que je viens faire dans toute cette histoire ? Pourquoi l'Épée se trouvait dans mon monde et m'a transporté ici ?"`],
+[`"Vous êtes perspicace." vous répond Iluzhem. "Il me reste en effet une partie du Cycle de l'Épée à vous expliquer.
+À la fin d'un cycle, après que l'Épée ait déchargé toute son énergie, ou presque, dans la machine pour créer un bouclier, elle disparaît. La première fois, nous ne savions pas où elle était partie, mais quand elle est revenue, au moment où nous avions besoin d'elle, elle avait ramené avec elle un Homme. Le premier Porteur d'Épée, mais également le premier des Hommes à fouler notre monde.
+En effet, pour se ressourcer, l'Épée a besoin de se retrouver dans un monde dénué de magie, mais de ce fait, ce monde ne lui permet pas d'être autonome et ce n'est que par l'action d'une personne qu'elle peut revenir ici.
+Vous n'êtes donc pas le premier, loin de là, et suivant votre décision, vous ne serez pas le dernier non plus."`],
+[`"Attendez un peu." lui dites-vous. "Vous avez dit qu'il n'y avait pas d'humains ici avant, et que c'est l'Épée qui les avait amené. Mais aujourd'hui il y en a plein. Est-ce que ça signifie que je ne pourrais pas rentrer chez moi ?"`],
+[`"Nous arrivons effectivement à la partie concernant le dilemme du Porteur d'Épée. Vous avez peut-être remarqué que l'Épée est liée à vous : on ne peut vous la retirer sans votre consentement. C'est pourquoi c'est à vous que revient le choix ultime d'activer ou non la machine. Car, en activant la machine, vous permettrez de sauver cette planète, mais en même temps vous serez obligé de rester ici, l'Épée repartant seule.
+Vous avez encore la liberté de ne pas aller au bout de la Mission, et d'utiliser les pouvoirs de l'Épée pour retourner chez vous. Sachez seulement qu'en faisant ça, c'est cette planète entière, et tous ses habitants, que vous sacrifierez."`],
+[`Vous êtes encore sous le choc quand Iluzhem reprend la parole :`],
+[`"Je sais que cela fait beaucoup, mais la tempête solaire est prévue prochainement, il me faudra donc bientôt votre réponse. Pour vous aider à prendre la bonne décision, vous pouvez discuter avec Galijal, ou Lagorad. En tout cas, cela a beaucoup aidé vos prédécesseurs."`],
 			],
 			[
-[` ?`],
-[` ?`],
+[`Parler avec Galijal`],
+[`Parler avec Lagorad`],
 			],
 			[	// index 2
-[0],
-[1],
+[0, "pense"],
+[3, "boisson"],
 			],
 
 		],	// Fin C21 >4
 		[	// C21 >5 : Non, mais j'en ai peut-être entendu parler (Nains)
 			[
-[`"
-`],
+[`Oui, vous avez peut-être entendu des Disciples de Mikha-Ïddou mentionner le Cycles, mais je vais maintenant vous conter les évènements depuis leur commencement, afin d'être sûr que vous ayez toutes les informations au moment de faire votre ultime choix." vous dit Iluzhem.`],
+[`"Il y a cela de nombreux Cycles de l'Épée, à une époque où les Hommes ne peuplaient pas encore ce monde, nous avons découvert qu'un cataclysme allait détruire notre planète. Je faisais à ce moment parti du groupe qui fonda plus tard Fordété, un groupe de curieux qui étudiait notre monde par le biais des sciences et des arts de la magie.
+Un astronome parmi nous découvrit que notre soleil allait entrer dans un cycle explosif, et qu'une violente tempête solaire risquait prochainement de nous toucher. Les vents solaires seraient si puissants qu'ils éjecteraient tout l'air de notre planète, nous laissant à la merci du vide spatial.
+Des recherches furent entreprises pour tenter de remédier à cela. Nous avons rapidement vu que notre science était trop limitée pour nous y aider, et nous nous sommes donc tourné vers la magie.
+Mes frères nains, maîtres de la forge, ont confectionné une machine qui, à l'aide de runes et d'une multitude d'enchantements, pouvait théoriquement créer un bouclier autour de la planète. Mais malheureusement, elle demandait une quantité astronomique d'énergie pour fonctionner.
+Nous avons donc prié les dieux, afin qu'au moins l'un d'eux nous vienne en aide. Finalement, Mikha-Ïddou accepta, malgré le sacrifice que cela allait lui demander." Iluzhem fait une pause, ému, puis récite son mantra en fermant les yeux :`],
+[`"Alüriy aj Mikha-Ïddou." Puis, en vous regardant, il vous explique :`],
+[`"Cela signifie : “Loué soit Mikha-Ïddou”, une phrase que l'on récite en l'honneur de ce dieu, et pour garder en mémoire son sacrifice.
+En effet, même la puissance d'un dieu ne peut alimenter le bouclier que plusieurs heures tout au plus, protégeant la planète au plus fort de la tempête, mais après cela, le risque qu'il ne reste plus rien de lui était trop grand. 
+Nous étions face a deux problèmes : d'une part, nous voulions pouvoir sauver Mikha-Ïddou, et nous avons donc créé la plus grandiose œuvre elfe et naine : l'Épée que vous détenez. À la suite d'un rituel complexe, nous avons fait de l'Épée une ancre à laquelle Mikha-Ïddou est relié. Mais en faisant cela, son sacrifice a été de perdre sa liberté, car il ne vit à présent qu'à travers l'Épée.
+Notre deuxième problème fut résolu par le premier, car nous pensions, et ça s'est révélé exact plus d'une fois, que même si nous arrivions à empêcher la tempête solaire de nous détruire une fois, il était possible que ce phénomène soit cyclique et que l'on doive réitérer cet exploit de multiples fois dans le futur. Grâce au fait d'être protégé dans l'épée, Mikha-Ïddou peut se recharger entre chaque cataclysme. C'est donc son deuxième sacrifice, il est à présent enfermé dans ce cycle, le “Cycle de l'Épée”. Le but de son existence n'est plus que de se reposer des siècles durant, pour au final à chaque fois frôler la mort et nous sauver."`],
+[`Iluzhem vous laisse dans le silence avec ce flot d'informations, et finalement une question vous vient en tête :`],
+[`"Pardonnez-moi mais, qu'est-ce que je viens faire dans toute cette histoire ? Pourquoi l'Épée se trouvait dans mon monde et m'a transporté ici ?"`],
+[`"Vous êtes perspicace." vous répond Iluzhem. "Il me reste en effet une partie du Cycle de l'Épée à vous expliquer.
+À la fin d'un cycle, après que l'Épée ait déchargé toute son énergie, ou presque, dans la machine pour créer un bouclier, elle disparaît. La première fois, nous ne savions pas où elle était partie, mais quand elle est revenue, au moment où nous avions besoin d'elle, elle avait ramené avec elle un Homme. Le premier Porteur d'Épée, mais également le premier des Hommes à fouler notre monde.
+En effet, pour se ressourcer, l'Épée a besoin de se retrouver dans un monde dénué de magie, mais de ce fait, ce monde ne lui permet pas d'être autonome et ce n'est que par l'action d'une personne qu'elle peut revenir ici.
+Vous n'êtes donc pas le premier, loin de là, et suivant votre décision, vous ne serez pas le dernier non plus."`],
+[`"Attendez un peu." lui dites-vous. "Vous avez dit qu'il n'y avait pas d'humains ici avant, et que c'est l'Épée qui les avait amené. Mais aujourd'hui il y en a plein. Est-ce que ça signifie que je ne pourrais pas rentrer chez moi ?"`],
+[`"Nous arrivons effectivement à la partie concernant le dilemme du Porteur d'Épée. Vous avez peut-être remarqué que l'Épée est liée à vous : on ne peut vous la retirer sans votre consentement. C'est pourquoi c'est à vous que revient le choix ultime d'activer ou non la machine. Car, en activant la machine, vous permettrez de sauver cette planète, mais en même temps vous serez obligé de rester ici, l'Épée repartant seule.
+Vous avez encore la liberté de ne pas aller au bout de la Mission, et d'utiliser les pouvoirs de l'Épée pour retourner chez vous. Sachez seulement qu'en faisant ça, c'est cette planète entière, et tous ses habitants, que vous sacrifierez."`],
+[`Vous êtes encore sous le choc quand Iluzhem reprend la parole :`],
+[`"Je sais que cela fait beaucoup, mais la tempête solaire est prévue prochainement, il me faudra donc bientôt votre réponse. Pour vous aider à prendre la bonne décision, vous pouvez discuter avec Galijal, ou Lagorad. En tout cas, cela a beaucoup aidé vos prédécesseurs."`],
 			],
 			[
-[` ?`],
-[` ?`],
+[`Parler avec Galijal`],
+[`Parler avec Lagorad`],
 			],
 			[	// index 2
-[0],
-[1],
+[0, "pense"],
+[3, "boisson"],
 			],
 
 		],	// Fin C21 >5
 		[	// C21 >6 : Oui, je connais l'histoire (Désert)
 			[
-[`"
-`],
+[`"Ah, peut-être avez-vous eu certaines informations en discutant avec Galijal ou Lagorad, et vous pensez maintenant savoir de quoi il s'agit ? Ou peut-être que d'une quelconque manière, vous connaissez effectivement déjà l'histoire ?" vous dit Iluzhem en vous souriant.`],
+[`"Néanmoins, laissez-moi reprendre les évènements depuis leur commencement, afin d'être sûr que vous ayez toutes les informations au moment de faire votre ultime choix." continue t-il.`],
+[`"Il y a cela de nombreux Cycles de l'Épée, à une époque où les Hommes ne peuplaient pas encore ce monde, nous avons découvert qu'un cataclysme allait détruire notre planète. Je faisais à ce moment parti du groupe qui fonda plus tard Fordété, un groupe de curieux qui étudiait notre monde par le biais des sciences et des arts de la magie.
+Un astronome parmi nous découvrit que notre soleil allait entrer dans un cycle explosif, et qu'une violente tempête solaire risquait prochainement de nous toucher. Les vents solaires seraient si puissants qu'ils éjecteraient tout l'air de notre planète, nous laissant à la merci du vide spatial.
+Des recherches furent entreprises pour tenter de remédier à cela. Nous avons rapidement vu que notre science était trop limitée pour nous y aider, et nous nous sommes donc tourné vers la magie.
+Mes frères nains, maîtres de la forge, ont confectionné une machine qui, à l'aide de runes et d'une multitude d'enchantements, pouvait théoriquement créer un bouclier autour de la planète. Mais malheureusement, elle demandait une quantité astronomique d'énergie pour fonctionner.
+Nous avons donc prié les dieux, afin qu'au moins l'un d'eux nous vienne en aide. Finalement, Mikha-Ïddou accepta, malgré le sacrifice que cela allait lui demander." Iluzhem fait une pause, ému, puis récite son mantra en fermant les yeux :`],
+[`"Alüriy aj Mikha-Ïddou." Puis, en vous regardant, il vous explique :`],
+[`"Cela signifie : “Loué soit Mikha-Ïddou”, une phrase que l'on récite en l'honneur de ce dieu, et pour garder en mémoire son sacrifice.
+En effet, même la puissance d'un dieu ne peut alimenter le bouclier que plusieurs heures tout au plus, protégeant la planète au plus fort de la tempête, mais après cela, le risque qu'il ne reste plus rien de lui était trop grand. 
+Nous étions face a deux problèmes : d'une part, nous voulions pouvoir sauver Mikha-Ïddou, et nous avons donc créé la plus grandiose œuvre elfe et naine : l'Épée que vous détenez. À la suite d'un rituel complexe, nous avons fait de l'Épée une ancre à laquelle Mikha-Ïddou est relié. Mais en faisant cela, son sacrifice a été de perdre sa liberté, car il ne vit à présent qu'à travers l'Épée.
+Notre deuxième problème fut résolu par le premier, car nous pensions, et ça s'est révélé exact plus d'une fois, que même si nous arrivions à empêcher la tempête solaire de nous détruire une fois, il était possible que ce phénomène soit cyclique et que l'on doive réitérer cet exploit de multiples fois dans le futur. Grâce au fait d'être protégé dans l'épée, Mikha-Ïddou peut se recharger entre chaque cataclysme. C'est donc son deuxième sacrifice, il est à présent enfermé dans ce cycle, le “Cycle de l'Épée”. Le but de son existence n'est plus que de se reposer des siècles durant, pour au final à chaque fois frôler la mort et nous sauver."`],
+[`Iluzhem vous laisse dans le silence avec ce flot d'informations, et finalement une question vous vient en tête :`],
+[`"Pardonnez-moi mais, qu'est-ce que je viens faire dans toute cette histoire ? Pourquoi l'Épée se trouvait dans mon monde et m'a transporté ici ?"`],
+[`"Vous êtes perspicace." vous répond Iluzhem. "Il me reste en effet une partie du Cycle de l'Épée à vous expliquer.
+À la fin d'un cycle, après que l'Épée ait déchargé toute son énergie, ou presque, dans la machine pour créer un bouclier, elle disparaît. La première fois, nous ne savions pas où elle était partie, mais quand elle est revenue, au moment où nous avions besoin d'elle, elle avait ramené avec elle un Homme. Le premier Porteur d'Épée, mais également le premier des Hommes à fouler notre monde.
+En effet, pour se ressourcer, l'Épée a besoin de se retrouver dans un monde dénué de magie, mais de ce fait, ce monde ne lui permet pas d'être autonome et ce n'est que par l'action d'une personne qu'elle peut revenir ici.
+Vous n'êtes donc pas le premier, loin de là, et suivant votre décision, vous ne serez pas le dernier non plus."`],
+[`"Attendez un peu." lui dites-vous. "Vous avez dit qu'il n'y avait pas d'humains ici avant, et que c'est l'Épée qui les avait amené. Mais aujourd'hui il y en a plein. Est-ce que ça signifie que je ne pourrais pas rentrer chez moi ?"`],
+[`"Nous arrivons effectivement à la partie concernant le dilemme du Porteur d'Épée. Vous avez peut-être remarqué que l'Épée est liée à vous : on ne peut vous la retirer sans votre consentement. C'est pourquoi c'est à vous que revient le choix ultime d'activer ou non la machine. Car, en activant la machine, vous permettrez de sauver cette planète, mais en même temps vous serez obligé de rester ici, l'Épée repartant seule.
+Vous avez encore la liberté de ne pas aller au bout de la Mission, et d'utiliser les pouvoirs de l'Épée pour retourner chez vous. Sachez seulement qu'en faisant ça, c'est cette planète entière, et tous ses habitants, que vous sacrifierez."`],
+[`Vous êtes encore sous le choc quand Iluzhem reprend la parole :`],
+[`"Je sais que cela fait beaucoup, mais la tempête solaire est prévue prochainement, il me faudra donc bientôt votre réponse. Pour vous aider à prendre la bonne décision, vous pouvez discuter avec un de nos elfes philosophes, ou de nos maîtres nains. En tout cas, cela a beaucoup aidé vos prédécesseurs."`],
 			],
 			[
-[` ?`],
-[` ?`],
+[`Parler avec un elfe philosophe`],
+[`Parler avec un maître nain`],
 			],
 			[	// index 2
-[0],
-[1],
+[6],
+[7],
 			],
 
 		],	// Fin C21 >6
 		[	// C21 >7 : Non, mais j'en ai peut-être entendu parler (Désert)
 			[
-[`"
-`],
+[`Oui, vous avez peut-être entendu des Disciples de Mikha-Ïddou mentionner le Cycles, mais je vais maintenant vous conter les évènements depuis leur commencement, afin d'être sûr que vous ayez toutes les informations au moment de faire votre ultime choix." vous dit Iluzhem.`],
+[`"Il y a cela de nombreux Cycles de l'Épée, à une époque où les Hommes ne peuplaient pas encore ce monde, nous avons découvert qu'un cataclysme allait détruire notre planète. Je faisais à ce moment parti du groupe qui fonda plus tard Fordété, un groupe de curieux qui étudiait notre monde par le biais des sciences et des arts de la magie.
+Un astronome parmi nous découvrit que notre soleil allait entrer dans un cycle explosif, et qu'une violente tempête solaire risquait prochainement de nous toucher. Les vents solaires seraient si puissants qu'ils éjecteraient tout l'air de notre planète, nous laissant à la merci du vide spatial.
+Des recherches furent entreprises pour tenter de remédier à cela. Nous avons rapidement vu que notre science était trop limitée pour nous y aider, et nous nous sommes donc tourné vers la magie.
+Mes frères nains, maîtres de la forge, ont confectionné une machine qui, à l'aide de runes et d'une multitude d'enchantements, pouvait théoriquement créer un bouclier autour de la planète. Mais malheureusement, elle demandait une quantité astronomique d'énergie pour fonctionner.
+Nous avons donc prié les dieux, afin qu'au moins l'un d'eux nous vienne en aide. Finalement, Mikha-Ïddou accepta, malgré le sacrifice que cela allait lui demander." Iluzhem fait une pause, ému, puis récite son mantra en fermant les yeux :`],
+[`"Alüriy aj Mikha-Ïddou." Puis, en vous regardant, il vous explique :`],
+[`"Cela signifie : “Loué soit Mikha-Ïddou”, une phrase que l'on récite en l'honneur de ce dieu, et pour garder en mémoire son sacrifice.
+En effet, même la puissance d'un dieu ne peut alimenter le bouclier que plusieurs heures tout au plus, protégeant la planète au plus fort de la tempête, mais après cela, le risque qu'il ne reste plus rien de lui était trop grand. 
+Nous étions face a deux problèmes : d'une part, nous voulions pouvoir sauver Mikha-Ïddou, et nous avons donc créé la plus grandiose œuvre elfe et naine : l'Épée que vous détenez. À la suite d'un rituel complexe, nous avons fait de l'Épée une ancre à laquelle Mikha-Ïddou est relié. Mais en faisant cela, son sacrifice a été de perdre sa liberté, car il ne vit à présent qu'à travers l'Épée.
+Notre deuxième problème fut résolu par le premier, car nous pensions, et ça s'est révélé exact plus d'une fois, que même si nous arrivions à empêcher la tempête solaire de nous détruire une fois, il était possible que ce phénomène soit cyclique et que l'on doive réitérer cet exploit de multiples fois dans le futur. Grâce au fait d'être protégé dans l'épée, Mikha-Ïddou peut se recharger entre chaque cataclysme. C'est donc son deuxième sacrifice, il est à présent enfermé dans ce cycle, le “Cycle de l'Épée”. Le but de son existence n'est plus que de se reposer des siècles durant, pour au final à chaque fois frôler la mort et nous sauver."`],
+[`Iluzhem vous laisse dans le silence avec ce flot d'informations, et finalement une question vous vient en tête :`],
+[`"Pardonnez-moi mais, qu'est-ce que je viens faire dans toute cette histoire ? Pourquoi l'Épée se trouvait dans mon monde et m'a transporté ici ?"`],
+[`"Vous êtes perspicace." vous répond Iluzhem. "Il me reste en effet une partie du Cycle de l'Épée à vous expliquer.
+À la fin d'un cycle, après que l'Épée ait déchargé toute son énergie, ou presque, dans la machine pour créer un bouclier, elle disparaît. La première fois, nous ne savions pas où elle était partie, mais quand elle est revenue, au moment où nous avions besoin d'elle, elle avait ramené avec elle un Homme. Le premier Porteur d'Épée, mais également le premier des Hommes à fouler notre monde.
+En effet, pour se ressourcer, l'Épée a besoin de se retrouver dans un monde dénué de magie, mais de ce fait, ce monde ne lui permet pas d'être autonome et ce n'est que par l'action d'une personne qu'elle peut revenir ici.
+Vous n'êtes donc pas le premier, loin de là, et suivant votre décision, vous ne serez pas le dernier non plus."`],
+[`"Attendez un peu." lui dites-vous. "Vous avez dit qu'il n'y avait pas d'humains ici avant, et que c'est l'Épée qui les avait amené. Mais aujourd'hui il y en a plein. Est-ce que ça signifie que je ne pourrais pas rentrer chez moi ?"`],
+[`"Nous arrivons effectivement à la partie concernant le dilemme du Porteur d'Épée. Vous avez peut-être remarqué que l'Épée est liée à vous : on ne peut vous la retirer sans votre consentement. C'est pourquoi c'est à vous que revient le choix ultime d'activer ou non la machine. Car, en activant la machine, vous permettrez de sauver cette planète, mais en même temps vous serez obligé de rester ici, l'Épée repartant seule.
+Vous avez encore la liberté de ne pas aller au bout de la Mission, et d'utiliser les pouvoirs de l'Épée pour retourner chez vous. Sachez seulement qu'en faisant ça, c'est cette planète entière, et tous ses habitants, que vous sacrifierez."`],
+[`Vous êtes encore sous le choc quand Iluzhem reprend la parole :`],
+[`"Je sais que cela fait beaucoup, mais la tempête solaire est prévue prochainement, il me faudra donc bientôt votre réponse. Pour vous aider à prendre la bonne décision, vous pouvez discuter avec un de nos elfes philosophes, ou de nos maîtres nains. En tout cas, cela a beaucoup aidé vos prédécesseurs."`],
 			],
 			[
-[` ?`],
-[` ?`],
+[`Parler avec un elfe philosophe`],
+[`Parler avec un maître nain`],
 			],
 			[	// index 2
-[0],
-[1],
+[6],
+[7],
 			],
 
 		],	// Fin C21 >7
 		[	// C21 >8 : Oui, je connais l'histoire (Dragaki)
 			[
-[`"
-`],
+[`"Ah, vous connaissez l'histoire. C'est intéressant. Peut-être les vestiges d'une autre vie." dit-il, pensif. Puis il reprend la parole :`],
+[`"Quoi qu'il en soit, et pour faire bonne mesure avant de vous poser une ultime question, je vais tout de même vous expliquer le Cycle de l'Épée, et surtout ses dommages collatéraux.
+Vous l'avez sûrement compris, le Cycle concerne l'Épée dont vous avez la garde, et celui-ci consiste en une boucle. 
+L'Épée a été forgée ici, dans ce monde, afin d'empêcher un cataclysme. Après avoir été utilisée, elle s'est téléportée dans un autre monde, le nôtre, pour se régénérer et retrouver de la puissance, jusqu'à ce qu'elle soit de nouveau nécessaire à la protection de cette planète, pour empêcher le même cataclysme qui, lui aussi, revient de manière cyclique."`],
+[`Il fait une pause pour s'assurer que vous avez bien suivi. Deux questions vous viennent en tête, mais vous ne pouvez naturellement qu'en poser une à la fois : laquelle sera-t-elle ?`],
+[`La première : "D'accord, mais qu'est-ce que ce que je, nous, les Porteurs d'Épée, venons faire dans cette histoire ?"`],
+[`Ou la deuxième : "Vous avez dit avoir été un Porteur d'Épée, mais pourquoi ne l'êtes-vous plus ? Que s'est-il passé ?"`],
 			],
 			[
-[` ?`],
-[` ?`],
+[`La première`],
+[`La deuxième`],
 			],
 			[	// index 2
-[0],
-[1],
+[9],
+[10],
 			],
 
 		],	// Fin C21 >8
 		[	// C21 >9 : Non, mais j'en ai peut-être entendu parler (Dragaki)
 			[
-[`"
-`],
+[`"Oui, vous avez peut-être croisé des Disciples de Mikha-Ïddou qui ont mentionné le Cycle de l'Épée mais, pour faire bonne mesure avant de vous poser une ultime question, je vais vous expliquer ce qu'est ce Cycle, et surtout ses dommages collatéraux.
+Vous l'avez sûrement compris, le Cycle concerne l'Épée dont vous avez la garde, et celui-ci consiste en une boucle. 
+L'Épée a été forgée ici, dans ce monde, afin d'empêcher un cataclysme. Après avoir été utilisée, elle s'est téléportée dans un autre monde, le nôtre, pour se régénérer et retrouver de la puissance jusqu'à ce qu'elle soit de nouveau nécessaire à la protection de cette planète, pour empêcher le même cataclysme qui, lui aussi, revient de manière cyclique."`],
+[`Il fait une pause pour s'assurer que vous avez bien suivi. Deux questions vous viennent en tête, mais vous ne pouvez naturellement en poser qu'une à la fois : laquelle sera-t-elle ?`],
+[`La première : "D'accord, mais qu'est-ce que ce que je, nous, les Porteurs d'Épée, venons faire dans cette histoire ?"`],
+[`Ou la deuxième : "Vous avez dit avoir été un Porteur d'Épée, mais pourquoi ne l'êtes-vous plus ? Que s'est-il passé ?"`],
 			],
 			[
-[` ?`],
-[` ?`],
+[`La première`],
+[`La deuxième`],
 			],
 			[	// index 2
-[0],
-[1],
+[9],
+[10],
 			],
 
 		],	// Fin C21 >9
 		[	// C21 >10 : Oui, je connais l'histoire (île)
 			[
-[`"
-`],
+[`"Ah, vous connaissez l'histoire. C'est intéressant. Peut-être les vestiges d'une autre vie." dit-il, pensif. Puis il reprend la parole :`],
+[`"Quoi qu'il en soit, et pour faire bonne mesure avant de vous poser une ultime question, je vais tout de même vous expliquer le Cycle de l'Épée, et surtout ses dommages collatéraux.
+Vous l'avez sûrement compris, le Cycle concerne l'Épée dont vous avez la garde, et celui-ci consiste en une boucle. 
+L'Épée a été forgée ici, dans ce monde, afin d'empêcher un cataclysme. Après avoir été utilisée, elle s'est téléportée dans un autre monde, le nôtre, pour se régénérer et retrouver de la puissance, jusqu'à ce qu'elle soit de nouveau nécessaire à la protection de cette planète, pour empêcher le même cataclysme qui, lui aussi, revient de manière cyclique."`],
+[`Il fait une pause pour s'assurer que vous avez bien suivi. Deux questions vous viennent en tête, mais vous ne pouvez naturellement qu'en poser une à la fois : laquelle sera-t-elle ?`],
+[`La première : "D'accord, mais qu'est-ce que ce que je, nous, les Porteurs d'Épée, venons faire dans cette histoire ?"`],
+[`Ou la deuxième : "Vous avez dit avoir été un Porteur d'Épée, mais pourquoi ne l'êtes-vous plus ? Que s'est-il passé ?"`],
 			],
 			[
-[` ?`],
-[` ?`],
+[`La première`],
+[`La deuxième`],
 			],
 			[	// index 2
-[0],
-[1],
+[9],
+[10],
 			],
 
 		],	// Fin C21 >10
 		[	// C21 >11 : Non, mais j'en ai peut-être entendu parler (île)
 			[
-[`"
-`],
+[`"Oui, vous avez peut-être croisé des Disciples de Mikha-Ïddou qui ont mentionné le Cycle de l'Épée mais, pour faire bonne mesure avant de vous poser une ultime question, je vais vous expliquer ce qu'est ce Cycle, et surtout ses dommages collatéraux.
+Vous l'avez sûrement compris, le Cycle concerne l'Épée dont vous avez la garde, et celui-ci consiste en une boucle. 
+L'Épée a été forgée ici, dans ce monde, afin d'empêcher un cataclysme. Après avoir été utilisée, elle s'est téléportée dans un autre monde, le nôtre, pour se régénérer et retrouver de la puissance jusqu'à ce qu'elle soit de nouveau nécessaire à la protection de cette planète, pour empêcher le même cataclysme qui, lui aussi, revient de manière cyclique."`],
+[`Il fait une pause pour s'assurer que vous avez bien suivi. Deux questions vous viennent en tête, mais vous ne pouvez naturellement en poser qu'une à la fois : laquelle sera-t-elle ?`],
+[`La première : "D'accord, mais qu'est-ce que ce que je, nous, les Porteurs d'Épée, venons faire dans cette histoire ?"`],
+[`Ou la deuxième : "Vous avez dit avoir été un Porteur d'Épée, mais pourquoi ne l'êtes-vous plus ? Que s'est-il passé ?"`],
 			],
 			[
-[` ?`],
-[` ?`],
+[`La première`],
+[`La deuxième`],
 			],
 			[	// index 2
-[0],
-[1],
+[9],
+[10],
 			],
 
 		],	// Fin C21 >11
 		[	// C21 >12 : Oui, je connais l'histoire (Labyrinthe)
 			[
-[`"
-`],
+[`"Ah, vous connaissez l'histoire. C'est intéressant. Peut-être les vestiges d'une autre vie." dit-il, pensif. Puis il reprend la parole :`],
+[`"Quoi qu'il en soit, et pour faire bonne mesure avant de vous poser une ultime question, je vais tout de même vous expliquer le Cycle de l'Épée, et surtout ses dommages collatéraux.
+Vous l'avez sûrement compris, le Cycle concerne l'Épée dont vous avez la garde, et celui-ci consiste en une boucle. 
+L'Épée a été forgée ici, dans ce monde, afin d'empêcher un cataclysme. Après avoir été utilisée, elle s'est téléportée dans un autre monde, le nôtre, pour se régénérer et retrouver de la puissance, jusqu'à ce qu'elle soit de nouveau nécessaire à la protection de cette planète, pour empêcher le même cataclysme qui, lui aussi, revient de manière cyclique."`],
+[`Il fait une pause pour s'assurer que vous avez bien suivi. Deux questions vous viennent en tête, mais vous ne pouvez naturellement qu'en poser une à la fois : laquelle sera-t-elle ?`],
+[`La première : "D'accord, mais qu'est-ce que ce que je, nous, les Porteurs d'Épée, venons faire dans cette histoire ?"`],
+[`Ou la deuxième : "Vous avez dit avoir été un Porteur d'Épée, mais pourquoi ne l'êtes-vous plus ? Que s'est-il passé ?"`],
 			],
 			[
-[` ?`],
-[` ?`],
+[`La première`],
+[`La deuxième`],
 			],
 			[	// index 2
-[0],
-[1],
+[9],
+[10],
 			],
 
 		],	// Fin C21 >12
 		[	// C21 >13 : Non, mais j'en ai peut-être entendu parler (Labyrinthe)
 			[
-[`"
-`],
+[`"Oui, vous avez peut-être croisé des Disciples de Mikha-Ïddou qui ont mentionné le Cycle de l'Épée mais, pour faire bonne mesure avant de vous poser une ultime question, je vais vous expliquer ce qu'est ce Cycle, et surtout ses dommages collatéraux.
+Vous l'avez sûrement compris, le Cycle concerne l'Épée dont vous avez la garde, et celui-ci consiste en une boucle. 
+L'Épée a été forgée ici, dans ce monde, afin d'empêcher un cataclysme. Après avoir été utilisée, elle s'est téléportée dans un autre monde, le nôtre, pour se régénérer et retrouver de la puissance jusqu'à ce qu'elle soit de nouveau nécessaire à la protection de cette planète, pour empêcher le même cataclysme qui, lui aussi, revient de manière cyclique."`],
+[`Il fait une pause pour s'assurer que vous avez bien suivi. Deux questions vous viennent en tête, mais vous ne pouvez naturellement en poser qu'une à la fois : laquelle sera-t-elle ?`],
+[`La première : "D'accord, mais qu'est-ce que ce que je, nous, les Porteurs d'Épée, venons faire dans cette histoire ?"`],
+[`Ou la deuxième : "Vous avez dit avoir été un Porteur d'Épée, mais pourquoi ne l'êtes-vous plus ? Que s'est-il passé ?"`],
 			],
 			[
-[` ?`],
-[` ?`],
+[`La première`],
+[`La deuxième`],
 			],
 			[	// index 2
-[0],
-[1],
+[9],
+[10],
 			],
 
 		],	// Fin C21 >13
 
 	],	// Fin Chapitre 21
-
 	[	// Chapitre 22
 		[	// C22 >0 : Parler avec Galijal (Galijal)
 			[
-[`
-(Iluzhem vous laisse, et vous vous asseyez dans un fauteuil, avant de vous prendre la tête dans les mains.
-Au bout d'un moment, Galijal arrive, et s'assoit face à vous.
-"Je sais que ce qui vous est demandé n'est pas juste." finit-il par dire. "Je sais que le choix que l'on vous fait porter sur les épaules n'est pas juste. Mais c'est malheureusement nécessaire."
-"Je sais ce que moralement je devrais faire, mais..." commencez-vous à répondre, sans avoir la force de finir votre phrase.
-"Mais vous pensez à vos amis." finit pour vous Galijal, et vous hochez la tête.
-"J'ai accompagné nombre de Porteurs d'Épée avant vous, et pour aucun d'entre eux la décision ne fut aisée. Laissez-moi juste vous posez la question différemment : si vous choisissez de rentrer chez vous, pourrez-vous vivre en sachant ce que cela aura induit ?"
-À ce moment, un elfe arrive en courant et dit :
-"On vous demande d'urgence dans la salle de la machine, le catclysme.."
-Galijal se tourne vers vous et vous demande :
-"Porteur d'Épée, êtes-vous prêt à prendre la décision la plus importante de votre existence ?"
-`],
+[`Iluzhem vous laisse, et vous vous asseyez dans un fauteuil, avant de vous prendre la tête dans les mains.`],
+[`Au bout d'un moment, Galijal arrive et s'assoit face à vous.`],
+[`"Je sais que ce qui vous est demandé n'est pas juste." finit-il par dire. "Je sais que le choix que l'on vous fait porter sur les épaules n'est pas juste. Mais c'est malheureusement nécessaire."`],
+[`"Je sais ce que moralement je devrais faire, mais..." commencez-vous à répondre, sans avoir la force de finir votre phrase.`],
+[`"Mais vous pensez à vos amis et à votre famille." finit pour vous Galijal, et vous hochez la tête.`],
+[`"J'ai accompagné nombre de Porteurs d'Épée avant vous, et pour aucun d'entre eux la décision ne fut aisée. Laissez-moi juste vous poser la question différemment : si vous choisissez de rentrer chez vous, pourrez-vous vivre en sachant ce que cela aura induit ?"`],
+[`Quelques secondes après, un elfe arrive en courant et dit :`],
+[`"On vous demande d'urgence dans la salle de la machine, le cataclysme.."`],
+[`Galijal se tourne vers vous et vous demande :`],
+[`"Porteur d'Épée, êtes-vous prêt à prendre la décision la plus importante de votre existence ?"`],
 			],
 			[
 [`Oui`],
@@ -5230,20 +5397,235 @@ Galijal se tourne vers vous et vous demande :
 			],
 
 		],	// Fin C22 >0
+		[	// C22 >1 :  Bonus, surprises, easter egg quelconque
+			[
+[`
+(
+`],
+			],
+			[
+
+			],
+			[	// index 2
+
+			],
+
+		],	// Fin C22 >1
+		[	// C22 >2 : Parler avec Galijal (Galijal-Amis)
+			[
+[`Iluzhem vous laisse, et vous vous asseyez dans un fauteuil, avant de vous prendre la tête dans les mains.`],
+[`Au bout d'un moment, Galijal arrive et s'assoit face à vous.`],
+[`"Je sais que ce qui vous est demandé n'est pas juste." finit-il par dire. "Je sais que le choix que l'on vous fait porter sur les épaules n'est pas juste. Mais c'est malheureusement nécessaire."`],
+[`"Je sais ce que moralement je devrais faire, mais..." commencez-vous à répondre, sans avoir la force de finir votre phrase.`],
+[`"Mais vous pensez à vos amis." finit pour vous Galijal, et vous hochez la tête.`],
+[`"J'ai accompagné nombre de Porteurs d'Épée avant vous, et pour aucun d'entre eux la décision ne fut aisée. Laissez-moi juste vous poser la question différemment : si vous choisissez de rentrer chez vous, pourrez-vous vivre en sachant ce que cela aura induit ?"`],
+[`Quelques secondes après, un elfe arrive en courant et dit :`],
+[`"On vous demande d'urgence dans la salle de la machine, le cataclysme.."`],
+[`Galijal se tourne vers vous et vous demande :`],
+[`"Porteur d'Épée, êtes-vous prêt à prendre la décision la plus importante de votre existence ?"`],
+			],
+			[
+[`Oui`],
+[`Non`],
+			],
+			[	// index 2
+[0],
+[1],
+			],
+
+		],	// Fin C22 >2
+		[	// C22 >3 : Parler avec Lagorad (Lagorad)
+			[
+[`Iluzhem vous laisse, et vous vous asseyez dans un fauteuil, avant de vous prendre la tête dans les mains.`],
+[`Au bout d'un moment, Lagorad arrive et s'assoit face à vous. Il vous propose une choppe de bière ou un verre de vin, et dit :`],
+[`"Au choix, parce que je sais pas ce que tu préfères. Ou les deux, si tu veux ?"`],
+[`Vous refusez poliment, car vous ne pensez pas que l'alcool puisse être un bon conseiller alors que vous devez faire un choix qui peut changer votre vie, ainsi que celle de tous les habitants de cette planète.`],
+[`"Je sais que le choix que l'on te fait porter sur les épaules n'est pas juste. Mais c'est malheureusement nécessaire."`],
+[`"Je sais ce que moralement je devrais faire, mais..." commencez-vous à répondre, sans avoir la force de finir votre phrase.`],
+[`"Je sais, je sais..." vous dit Lagorad, en venant vous tapoter l'épaule en guise de réconfort.`],
+[`"Tu es le premier Porteurs d'Épée que je rencontre, mais je sais que pour aucun des précédents la décision fut facile. Laisse-moi juste te poser la question différemment : si tu choisis de rentrer chez toi, pourras-tu vivre en sachant ce que cela aura induit ?"`],
+[`Quelques secondes après, un elfe arrive en courant et dit :`],
+[`"On vous demande d'urgence dans la salle de la machine, le cataclysme.."`],
+[`Lagorad se tourne vers vous et vous demande :`],
+[`"Porteur d'Épée, es-tu prêt à prendre la décision la plus importante de ta vie ?"`],
+			],
+			[
+[`Oui`],
+[`Non`],
+			],
+			[	// index 2
+[2],
+[3],
+			],
+
+		],	// Fin C22 >3
+		[	// C22 >4 : Parler avec Galijal (Galijal-Famille)
+			[
+[`Iluzhem vous laisse, et vous vous asseyez dans un fauteuil, avant de vous prendre la tête dans les mains.`],
+[`Au bout d'un moment, Galijal arrive et s'assoit face à vous.`],
+[`"Je sais que ce qui vous est demandé n'est pas juste." finit-il par dire. "Je sais que le choix que l'on vous fait porter sur les épaules n'est pas juste. Mais c'est malheureusement nécessaire."`],
+[`"Je sais ce que moralement je devrais faire, mais..." commencez-vous à répondre, sans avoir la force de finir votre phrase.`],
+[`"Mais vous pensez à votre famille." finit pour vous Galijal, et vous hochez la tête.`],
+[`"J'ai accompagné nombre de Porteurs d'Épée avant vous, et pour aucun d'entre eux la décision ne fut aisée. Laissez-moi juste vous poser la question différemment : si vous choisissez de rentrer chez vous, pourrez-vous vivre en sachant ce que cela aura induit ?"`],
+[`Quelques secondes après, un elfe arrive en courant et dit :`],
+[`"On vous demande d'urgence dans la salle de la machine, le cataclysme.."`],
+[`Galijal se tourne vers vous et vous demande :`],
+[`"Porteur d'Épée, êtes-vous prêt à prendre la décision la plus importante de votre existence ?"`],
+			],
+			[
+[`Oui`],
+[`Non`],
+			],
+			[	// index 2
+[0],
+[1],
+			],
+
+		],	// Fin C22 >4
+		[	// C22 >5 : Parler avec Lagorad (Lagorad-Bière)
+			[
+[`Iluzhem vous laisse, et vous vous asseyez dans un fauteuil, avant de vous prendre la tête dans les mains.`],
+[`Au bout d'un moment, Lagorad arrive et s'assoit face à vous. Il vous propose une choppe de bière, et dit :`],
+[`"Je me suis souvenu que c'est ce que tu as bu à Marzeff."`],
+[`Vous refusez poliment, car vous ne pensez pas que l'alcool puisse être un bon conseiller alors que vous devez faire un choix qui peut changer votre vie, ainsi que celle de tous les habitants de cette planète.`],
+[`"Je sais que le choix que l'on te fait porter sur les épaules n'est pas juste. Mais c'est malheureusement nécessaire."`],
+[`"Je sais ce que moralement je devrais faire, mais..." commencez-vous à répondre, sans avoir la force de finir votre phrase.`],
+[`"Je sais, je sais..." vous dit Lagorad, en venant vous tapoter l'épaule en guise de réconfort.`],
+[`"Tu es le premier Porteurs d'Épée que je rencontre, mais je sais que pour aucun des précédents la décision fut facile. Laisse-moi juste te poser la question différemment : si tu choisis de rentrer chez toi, pourras-tu vivre en sachant ce que cela aura induit ?"`],
+[`Quelques secondes après, un elfe arrive en courant et dit :`],
+[`"On vous demande d'urgence dans la salle de la machine, le cataclysme.."`],
+[`Lagorad se tourne vers vous et vous demande :`],
+[`"Porteur d'Épée, es-tu prêt à prendre la décision la plus importante de ta vie ?"`],
+			],
+			[
+[`Oui`],
+[`Non`],
+			],
+			[	// index 2
+[2],
+[3],
+			],
+
+		],	// Fin C22 >5
+		[	// C22 >6 :  Parler avec un elfe philosophe
+			[
+[`Iluzhem vous laisse, et vous vous asseyez dans un fauteuil, avant de vous prendre la tête dans les mains.`],
+[`Au bout d'un moment, un elfe arrive et s'assoit face à vous.`],
+[`"Je sais que ce qui vous est demandé n'est pas juste." finit-il par dire. "Je sais que le choix que l'on vous fait porter sur les épaules n'est pas juste. Mais c'est malheureusement nécessaire."`],
+[`"Je sais ce que moralement je devrais faire, mais..." commencez-vous à répondre, sans avoir la force de finir votre phrase.`],
+[`"Mais vous pensez à vos amis et à votre famille." finit pour vous l'elfe, et vous hochez la tête.`],
+[`"J'ai accompagné nombre de Porteurs d'Épée avant vous, et pour aucun d'entre eux la décision ne fut aisée. Laissez-moi juste vous poser la question différemment : si vous choisissez de rentrer chez vous, pourrez-vous vivre en sachant ce que cela aura induit ?"`],
+[`Quelques secondes après, un elfe arrive en courant et dit :`],
+[`"On vous demande d'urgence dans la salle de la machine, le cataclysme.."`],
+[`L'elfe se tourne vers vous et vous demande :`],
+[`"Porteur d'Épée, êtes-vous prêt à prendre la décision la plus importante de votre existence ?"`],
+			],
+			[
+[`Oui`],
+[`Non`],
+			],
+			[	// index 2
+[4],
+[5],
+			],
+
+		],	// Fin C22 >6
+		[	// C22 >7 :  Parler avec un maître nain
+			[
+[`Iluzhem vous laisse, et vous vous asseyez dans un fauteuil, avant de vous prendre la tête dans les mains.`],
+[`Au bout d'un moment, un nain arrive et s'assoit face à vous. Il vous propose une choppe de bière ou un verre de vin, et dit :`],
+[`"Au choix, parce que je sais pas ce que tu préfères. Ou les deux, si tu veux ?"`],
+[`Vous refusez poliment, car vous ne pensez pas que l'alcool puisse être un bon conseiller alors que vous devez faire un choix qui peut changer votre vie, ainsi que celle de tous les habitants de cette planète.`],
+[`"Je sais que le choix que l'on te fait porter sur les épaules n'est pas juste. Mais c'est malheureusement nécessaire."`],
+[`"Je sais ce que moralement je devrais faire, mais..." commencez-vous à répondre, sans avoir la force de finir votre phrase.`],
+[`"Je sais, je sais..." vous dit le nain, en venant vous tapoter l'épaule en guise de réconfort.`],
+[`"Tu es le premier Porteurs d'Épée que je rencontre, mais je sais que pour aucun des précédents la décision fut facile. Laisse-moi juste te poser la question différemment : si tu choisis de rentrer chez toi, pourras-tu vivre en sachant ce que cela aura induit ?"`],
+[`Quelques secondes après, un elfe arrive en courant et dit :`],
+[`"On vous demande d'urgence dans la salle de la machine, le cataclysme.."`],
+[`Le nain se tourne vers vous et vous demande :`],
+[`"Porteur d'Épée, es-tu prêt à prendre la décision la plus importante de ta vie ?"`],
+			],
+			[
+[`Oui`],
+[`Non`],
+			],
+			[	// index 2
+[4],
+[5],
+			],
+
+		],	// Fin C22 >7
+		[	// C22 >8 : Parler avec Lagorad (Lagorad-Vin)
+			[
+[`Iluzhem vous laisse, et vous vous asseyez dans un fauteuil, avant de vous prendre la tête dans les mains.`],
+[`Au bout d'un moment, Lagorad arrive et s'assoit face à vous. Il vous propose un verre de vin, et dit :`],
+[`"Je me suis souvenu que c'est ce que tu as bu à Marzeff."`],
+[`Vous refusez poliment, car vous ne pensez pas que l'alcool puisse être un bon conseiller alors que vous devez faire un choix qui peut changer votre vie, ainsi que celle de tous les habitants de cette planète.`],
+[`"Je sais que le choix que l'on te fait porter sur les épaules n'est pas juste. Mais c'est malheureusement nécessaire."`],
+[`"Je sais ce que moralement je devrais faire, mais..." commencez-vous à répondre, sans avoir la force de finir votre phrase.`],
+[`"Je sais, je sais..." vous dit Lagorad, en venant vous tapoter l'épaule en guise de réconfort.`],
+[`"Tu es le premier Porteurs d'Épée que je rencontre, mais je sais que pour aucun des précédents la décision fut facile. Laisse-moi juste te poser la question différemment : si tu choisis de rentrer chez toi, pourras-tu vivre en sachant ce que cela aura induit ?"`],
+[`Quelques secondes après, un elfe arrive en courant et dit :`],
+[`"On vous demande d'urgence dans la salle de la machine, le cataclysme.."`],
+[`Lagorad se tourne vers vous et vous demande :`],
+[`"Porteur d'Épée, es-tu prêt à prendre la décision la plus importante de ta vie ?"`],
+			],
+			[
+[`Oui`],
+[`Non`],
+			],
+			[	// index 2
+[2],
+[3],
+			],
+
+		],	// Fin C22 >8
+		[	// C22 > 9 : La Première
+			[
+[`"C'est une très bonne question. Voyez-vous, L'Épée n'est pas autonome, elle a besoin d'un porteur, d'une part pour quitter notre monde et venir dans celui-ci, et d'autre part pour être amené à Fordété où elle doit être insérée dans la machine runique et protéger ce monde du cataclysme."`],
+[`Vous aimeriez lui poser deux autres questions mais, encore une fois, il va falloir choisir :`],
+[`La première : "Et donc, c'est ce que vous avez fait ? Et ce que je vais devoir faire ?"`],
+[`Ou la deuxième : "Pourquoi êtes-vous resté dans ce monde, alors que vous avez vraisemblablement fini votre mission ?"`],
+			],
+			[
+[`La première`],
+[`La deuxième`],
+			],
+			[	// index 2
+[6],
+[7],
+			],
+
+		],	// Fin C22 > 9
+		[	// C22 > 10 : La deuxième
+			[
+[`"Je l'ai effectivement été, car l'Épée n'est pas autonome et a besoin d'un porteur pour la guider. Et je ne le suis plus, car une fois son dessein accompli, l'Épée repart dans notre monde seule, laissant son porteur prisonnier de ce monde. J'imagine que c'est pour que celui-ci ne soit pas tenté d'utiliser ses pouvoirs alors qu'elle a besoin de se régénérer."`],
+[`Vous aimeriez lui poser deux autres questions mais, encore une fois, il va falloir choisir :`],
+[`La première : "C'est donc le destin qui m'attend ? Je dois sauver ce monde et y rester prisonnier ?"`],
+[`Ou la deuxième : "Et vous n'avez jamais trouvé de moyen de rentrer chez vous ?"`],
+			],
+			[
+[`La première`],
+[`La deuxième`],
+			],
+			[	// index 2
+[8],
+[9],
+			],
+
+		],	// Fin C22 > 10
 
 	],	// Fin Chapitre 22
 
 	[	// Chapitre 23
 		[	// C23 >0 : Oui (Galijal)
 			[
-[`
-(Vous hochez la tête et vous levez :
-"Oui, je pense avoir pris ma décision, même s'il est encore trop tôt pour le dire."
-Vous suivez Galijal qui vous mène à travers les couloirs du palis jusqu'à la cours intérieur. Il y a un immense dôme à l'intérieur duquel se trouve la fameuse machine également en forme de demi-sphère. En tendant son vrombissement, et en voyant ses vibrations, les runes illuminées et les arcs électriques, vous vous dites que la machine est déjà allumée.
-"Nous n'attendons plus que vous, Porteur d'Épée." vous dit Iluzhem. "Le temps presse, et il va falloir que vous preniez votre ultime décision. Vous pouvez à présent sortir l'Épée du fourreau et décider : allez-vous l'insérer dans la machine, nous sauvant tous encore une fois du cataclysme à venir, mais demeurant dans ce monde avec nous pour le restant de vos jours ; ou allez-vous nous abandonner à notre sort, en vous téléportant dans votre monde ?"
-Vous dégainez l'Épée pour la seconde fois depuis qu'elle vous a téléportée depuis le grenier de la Maison de la Sorcière. Cela vous paraît tellement lointain.
-Vous levez l'Épée au dessus de votre tête, prêt à faire votre ultime choix.
-`],
+[`Vous hochez la tête et vous levez :`],
+[`"Oui, je pense avoir pris ma décision, même s'il est encore trop tôt pour le dire."`],
+[`Vous suivez Galijal qui vous mène à travers les couloirs du palis jusqu'à la cours intérieur. Il y a un immense dôme à l'intérieur duquel se trouve la fameuse machine également en forme de demi-sphère. En tendant son vrombissement, et en voyant ses vibrations, les runes illuminées et les arcs électriques, vous vous dites que la machine est déjà allumée.`],
+[`"Nous n'attendons plus que vous, Porteur d'Épée." vous dit Iluzhem. "Le temps presse, et il va falloir que vous preniez votre ultime décision. Vous pouvez à présent sortir l'Épée du fourreau et décider : allez-vous l'insérer dans la machine, nous sauvant tous encore une fois du cataclysme à venir, mais demeurant dans ce monde avec nous pour le restant de vos jours ; ou allez-vous nous abandonner à notre sort, en vous téléportant dans votre monde ?"`],
+[`Vous dégainez l'Épée pour la seconde fois depuis qu'elle vous a téléportée depuis le grenier de la Maison de la Sorcière. Cela vous paraît tellement lointain.`],
+[`Vous levez l'Épée au dessus de votre tête, prêt à faire votre ultime choix.`],
 			],
 			[
 [`Insérer l'Épée dans la machine`],
@@ -5255,8 +5637,244 @@ Vous levez l'Épée au dessus de votre tête, prêt à faire votre ultime choix.
 			],
 
 		],	// Fin C23 >0
+		[	// C23 >1 : Non (Galijal)
+			[
+[`Vous vous levez et dites :`],
+[`"Non, pas du tout, mais je suppose que je vais bien devoir prendre une décision."`],
+[`"L'absence de décision est une décision." vous dit Galijal. "Mais c'est celle de prendre le risque de laisser d'autres décider à votre place."`],
+[`Vous suivez Galijal qui vous mène à travers les couloirs du palais jusqu'à la cour intérieure. Il y a un immense dôme à l'intérieur duquel se trouve la fameuse machine, également en forme de demi-sphère. En entendant son vrombissement et en voyant ses vibrations, les runes illuminées et les arcs électriques, vous vous dites que la machine est déjà allumée.`],
+[`"Nous n'attendons plus que vous, Porteur d'Épée." vous dit Iluzhem. "Le temps presse, et il va falloir que vous preniez votre ultime décision. Vous pouvez à présent sortir l'Épée du fourreau et décider : allez-vous l'insérer dans la machine, nous sauvant tous encore une fois du cataclysme à venir, mais demeurant dans ce monde avec nous pour le restant de vos jours ; ou allez-vous nous abandonner à notre sort, en vous téléportant dans votre monde ?"`],
+[`Vous dégainez l'Épée pour la seconde fois depuis qu'elle vous a téléporté dans ce monde, depuis le grenier de la Maison de la Sorcière. Cela vous paraît tellement lointain.`],
+[`Vous levez l'Épée au-dessus de votre tête, prêt à faire votre ultime choix.`],
+			],
+			[
+[`Insérer l'Épée dans la machine`],
+[`Vous téléporter dans votre monde`],
+			],
+			[	// index 2
+[0],
+[1],
+			],
+
+		],	// Fin C23 >1
+		[	// C23 >2 : Oui (Lagorad)
+			[
+[`Vous hochez la tête et vous levez :`],
+[`"Oui, je pense avoir pris ma décision, même s'il est encore trop tôt pour le dire."`],
+[`Vous suivez Lagorad qui vous mène à travers les couloirs du palis jusqu'à la cours intérieur. Il y a un immense dôme à l'intérieur duquel se trouve la fameuse machine également en forme de demi-sphère. En tendant son vrombissement, et en voyant ses vibrations, les runes illuminées et les arcs électriques, vous vous dites que la machine est déjà allumée.`],
+[`"Nous n'attendons plus que vous, Porteur d'Épée." vous dit Iluzhem. "Le temps presse, et il va falloir que vous preniez votre ultime décision. Vous pouvez à présent sortir l'Épée du fourreau et décider : allez-vous l'insérer dans la machine, nous sauvant tous encore une fois du cataclysme à venir, mais demeurant dans ce monde avec nous pour le restant de vos jours ; ou allez-vous nous abandonner à notre sort, en vous téléportant dans votre monde ?"`],
+[`Vous dégainez l'Épée pour la seconde fois depuis qu'elle vous a téléportée depuis le grenier de la Maison de la Sorcière. Cela vous paraît tellement lointain.`],
+[`Vous levez l'Épée au dessus de votre tête, prêt à faire votre ultime choix.`],
+			],
+			[
+[`Insérer l'Épée dans la machine`],
+[`Vous téléporter dans votre monde`],
+			],
+			[	// index 2
+[0],
+[1],
+			],
+
+		],	// Fin C23 >2
+		[	// C23 >3 : Non (Lagorad)
+			[
+[`Vous vous levez et dites :`],
+[`"Non, pas du tout, mais je suppose que je vais bien devoir prendre une décision."`],
+[`"J'ai bien peur que l'absence de décision soit une décision." vous dit Lagorad. "Et c'est celle de prendre le risque de laisser d'autres décider à votre place."`],
+[`Vous suivez Lagorad qui vous mène à travers les couloirs du palais jusqu'à la cour intérieure. Il y a un immense dôme à l'intérieur duquel se trouve la fameuse machine, également en forme de demi-sphère. En entendant son vrombissement et en voyant ses vibrations, les runes illuminées et les arcs électriques, vous vous dites que la machine est déjà allumée.`],
+[`"Nous n'attendons plus que vous, Porteur d'Épée." vous dit Iluzhem. "Le temps presse, et il va falloir que vous preniez votre ultime décision. Vous pouvez à présent sortir l'Épée du fourreau et décider : allez-vous l'insérer dans la machine, nous sauvant tous encore une fois du cataclysme à venir, mais demeurant dans ce monde avec nous pour le restant de vos jours ; ou allez-vous nous abandonner à notre sort, en vous téléportant dans votre monde ?"`],
+[`Vous dégainez l'Épée pour la seconde fois depuis qu'elle vous a téléporté dans ce monde, depuis le grenier de la Maison de la Sorcière. Cela vous paraît tellement lointain.`],
+[`Vous levez l'Épée au-dessus de votre tête, prêt à faire votre ultime choix.`],
+			],
+			[
+[`Insérer l'Épée dans la machine`],
+[`Vous téléporter dans votre monde`],
+			],
+			[	// index 2
+[0],
+[1],
+			],
+
+		],	// Fin C23 >3
+		[	// C23 >4 : Oui (Guide)
+			[
+[`Vous hochez la tête et vous levez :`],
+[`"Oui, je pense avoir pris ma décision, même s'il est encore trop tôt pour le dire."`],
+[`Vous suivez votre guide qui vous mène à travers les couloirs du palis jusqu'à la cours intérieur. Il y a un immense dôme à l'intérieur duquel se trouve la fameuse machine également en forme de demi-sphère. En tendant son vrombissement, et en voyant ses vibrations, les runes illuminées et les arcs électriques, vous vous dites que la machine est déjà allumée.`],
+[`"Nous n'attendons plus que vous, Porteur d'Épée." vous dit Iluzhem. "Le temps presse, et il va falloir que vous preniez votre ultime décision. Vous pouvez à présent sortir l'Épée du fourreau et décider : allez-vous l'insérer dans la machine, nous sauvant tous encore une fois du cataclysme à venir, mais demeurant dans ce monde avec nous pour le restant de vos jours ; ou allez-vous nous abandonner à notre sort, en vous téléportant dans votre monde ?"`],
+[`Vous dégainez l'Épée pour la seconde fois depuis qu'elle vous a téléportée depuis le grenier de la Maison de la Sorcière. Cela vous paraît tellement lointain.`],
+[`Vous levez l'Épée au dessus de votre tête, prêt à faire votre ultime choix.`],
+			],
+			[
+[`Insérer l'Épée dans la machine`],
+[`Vous téléporter dans votre monde`],
+			],
+			[	// index 2
+[0],
+[1],
+			],
+
+		],	// Fin C23 >4
+		[	// C23 >5 : Non (Guide)
+			[
+[`Vous vous levez et dites :`],
+[`"Non, pas du tout, mais je suppose que je vais bien devoir prendre une décision."`],
+[`"J'ai bien peur que l'absence de décision soit une décision." vous répond-on. "Et c'est celle de prendre le risque de laisser d'autres décider à votre place."`],
+[`Vous suivez votre guide qui vous mène à travers les couloirs du palais jusqu'à la cour intérieure. Il y a un immense dôme à l'intérieur duquel se trouve la fameuse machine, également en forme de demi-sphère. En entendant son vrombissement et en voyant ses vibrations, les runes illuminées et les arcs électriques, vous vous dites que la machine est déjà allumée.`],
+[`"Nous n'attendons plus que vous, Porteur d'Épée." vous dit Iluzhem. "Le temps presse, et il va falloir que vous preniez votre ultime décision. Vous pouvez à présent sortir l'Épée du fourreau et décider : allez-vous l'insérer dans la machine, nous sauvant tous encore une fois du cataclysme à venir, mais demeurant dans ce monde avec nous pour le restant de vos jours ; ou allez-vous nous abandonner à notre sort, en vous téléportant dans votre monde ?"`],
+[`Vous dégainez l'Épée pour la seconde fois depuis qu'elle vous a téléporté dans ce monde, depuis le grenier de la Maison de la Sorcière. Cela vous paraît tellement lointain.`],
+[`Vous levez l'Épée au-dessus de votre tête, prêt à faire votre ultime choix.`],
+			],
+			[
+[`Insérer l'Épée dans la machine`],
+[`Vous téléporter dans votre monde`],
+			],
+			[	// index 2
+[0],
+[1],
+			],
+
+		],	// Fin C23 >5
+		[	// C23 > 6 : La première (La première)
+			[
+[`"Oui, c'est ce que j'ai fait, il y a maintenant de nombreux siècles. Et non, ce n'est pas ce que vous allez faire, car en vous faisant venir ici, j'ai rompu le Cycle. Le cataclysme arrive, et cette fois, l'Épée ne sauvera pas ce monde."`],
+[`Alors que vous êtes sous le choc, le Roi-Sorcier continue :`],
+[`"Vous vous demandez peut-être pourquoi je suis resté dans ce monde après l'avoir sauvé ? C'est ça le dommage collatéral : après avoir fait son office, l'Épée se téléporte, laissant le Porteur d'Épée prisonnier de ce monde.
+C'est ce qui m'est arrivé, et je regrette chaque jour mon choix de sauver ce monde au lieu de m'enfuir.
+Car oui, une fois formé, un Porteur d'Épée peut utiliser l'immense pouvoir de l'Épée, et notamment celui de se téléporter dans d'autres Univers. J'ai passé des siècles à parfaire mes compétences et à acquérir autant de pouvoir que je l'ai pu, en attendant qu'un nouveau Porteur d'Épée n'apparaisse et que ma prophétie se réalise."`],
+[`Le Roi-Sorcier s'approche de vous, et vous pose une main sur l'épaule :`],
+[`"Je vais donc maintenant vous poser l'ultime question, de Porteur d'Épée à Porteur d'Épée : acceptez-vous de me prêter l'Épée afin que je puisse nous téléporter chez nous ?"`],
+			],
+			[
+[`Accepter de prêter l'Épée`],
+[`Refuser de prêter l'Épée`],
+			],
+			[	// index 2
+[2],
+[3],
+			],
+
+		],	// Fin C23 > 6
+		[	// C23 > 7 : La deuxième (La première)
+			[
+[`"Oui, j'ai effectivement rempli ma mission, il y a maintenant de nombreux siècles, mais c'est ça le dommage collatéral : après avoir fait son office, l'Épée se téléporte, laissant le Porteur d'Épée prisonnier de ce monde.
+C'est ce qui m'est arrivé, et je regrette chaque jour mon choix de sauver ce monde au lieu de m'enfuir.
+Car oui, une fois formé, un Porteur d'Épée peut utiliser l'immense pouvoir de l'Épée, et notamment celui de se téléporter dans d'autres Univers. J'ai passé des siècles à parfaire mes compétences et à acquérir autant de pouvoir que je l'ai pu, en attendant qu'un nouveau Porteur d'Épée n'apparaisse et que ma prophétie se réalise."`],
+[`Le Roi-Sorcier s'approche de vous, et vous pose une main sur l'épaule :`],
+[`"Je vais donc maintenant vous poser l'ultime question, de Porteur d'Épée à Porteur d'Épée : acceptez-vous de me prêter l'Épée afin que je puisse nous téléporter chez nous ?"`],
+			],
+			[
+[`Accepter de prêter l'Épée`],
+[`Refuser de prêter l'Épée`],
+			],
+			[	// index 2
+[2],
+[3],
+			],
+
+		],	// Fin C23 > 7
+		[	// C23 > 8 : La première (La deuxième)
+			[
+[`"Non, car en vous faisant venir ici, j'ai rompu le Cycle. Le cataclysme arrive, mais cette fois, l'Épée ne sauvera pas ce monde."`],
+[`Alors que vous êtes dans l'incompréhension, le Roi-Sorcier continue :`],
+[`"Je veux empêcher que ce qui m'est arrivé, et est arrivé à une multitude de Porteurs d'Épée avant moi, et dont les descendants humains peuplent ce monde à présent, vous arrive également, ainsi qu'à une multitude de Porteurs d'Épée dans le futur.
+Il n'y a pas un jour où je ne regrette pas mon choix de sauver ce monde au lieu de m'enfuir.
+Car oui, une fois formé, un Porteur d'Épée peut utiliser l'immense pouvoir de l'Épée, et notamment celui de se téléporter dans d'autres Univers. J'ai passé des siècles à parfaire mes compétences et à acquérir autant de pouvoir que je l'ai pu, en attendant qu'un nouveau Porteur d'Épée n'apparaisse et que ma prophétie se réalise."`],
+[`Le Roi-Sorcier s'approche de vous, et vous pose une main sur l'épaule :`],
+[`"Je vais donc maintenant vous poser l'ultime question, de Porteur d'Épée à Porteur d'Épée : acceptez-vous de me prêter l'Épée afin que je puisse nous téléporter chez nous ?"`],
+			],
+			[
+[`Accepter de prêter l'Épée`],
+[`Refuser de prêter l'Épée`],
+			],
+			[	// index 2
+[2],
+[3],
+			],
+
+		],	// Fin C23 > 8
+		[	// C23 > 9 : La deuxième (La deuxième)
+			[
+[`"J'ai passé des siècles à parfaire mes compétences et à acquérir autant de pouvoir que je l'ai pu, dans le but ultime de pouvoir m'enfuir. La seule solution que j'ai pu trouver, c'est d'attendre qu'un nouveau Porteur d'Épée n'apparaisse et que ma prophétie se réalise.
+C'est prophétie est ma promesse de rompre le Cycle. Le cataclysme arrive, et cette fois, l'Épée ne sauvera pas ce monde."`],
+[`Alors que vous êtes sous le choc, le Roi-Sorcier continue :`],
+[`"Il n'y a pas un jour où je ne regrette pas mon choix de sauver ce monde au lieu de m'enfuir.
+Car oui, une fois formé, un Porteur d'Épée peut utiliser l'immense pouvoir de l'Épée, et notamment celui de se téléporter dans d'autres Univers."`],
+[`Le Roi-Sorcier s'approche de vous, et vous pose une main sur l'épaule :`],
+[`"Je vais donc maintenant vous poser l'ultime question, de Porteur d'Épée à Porteur d'Épée : acceptez-vous de me prêter l'Épée afin que je puisse nous téléporter chez nous ?"`],
+			],
+			[
+[`Accepter de prêter l'Épée`],
+[`Refuser de prêter l'Épée`],
+			],
+			[	// index 2
+[2],
+[3],
+			],
+
+		],	// Fin C23 > 9
 
 	],	// Fin Chapitre 23
+	[	// Chapitre 24
+		[	// C24 >0 : Insérer l'Épée dans la machine
+			[
+[`"
+`],
+			],
+			[
+
+			],
+			[	// index 2
+
+			],
+
+		],	// Fin C24 >0
+		[	// C24 >1 : Insérer l'Épée dans la machine
+			[
+[`"
+`],
+			],
+			[
+
+			],
+			[	// index 2
+
+			],
+
+		],	// Fin C24 >1
+		[	// C24 >2 : Accepter de prêter l'Épée
+			[
+[`"
+`],
+			],
+			[
+
+			],
+			[	// index 2
+
+			],
+
+		],	// Fin C24 >2
+		[	// C24 >3 : Refuser de prêter l'Épée
+			[
+[`"
+`],
+			],
+			[
+
+			],
+			[	// index 2
+
+			],
+
+		],	// Fin C24 >3
+
+	],	// Fin Chapitre 24
+
+	[
+`https://moult-avent-ures.moultunivers-game.fr/_ _ _u_ _`
+	]
+
 ]	// Fin  textU4
 
 
