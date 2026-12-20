@@ -1627,12 +1627,12 @@ Vous marchez plusieurs heures, avant que vous arriviez au lieu de rendez-vous et
 
 	],	// Fin Chapitre 10
 	[	// Chapitre 11
-		[	// C11 >0 : Aller dans la Forêt (Elfes) Jour 
+		[	// C11 >0 : Aller dans la Forêt (Elfes) Nuit
 			[
-[`Vous ne savez pas si vous pourriez vraiment être efficace en reprenant la route dans votre état, donc vous préférez vous reposer encore un peu. Galijal comprend et vous laisse pour en informer le reste des elfes. À peine est-il parti que vous dormez déjà.`],
-[`Vous êtes réveillé par les rayons du soleil, et bien reposé, donc de bonne humeur. Vous vous redressez, et voyez que les elfes ont fait un feu et font chauffer des infusions. En vous approchant, un elfe vous propose une tasse remplie de leur breuvage. Vous en prenez une lampée, et pendant que son goût floral titille votre palet, le liquide chaud finit d'activer tout votre corps.`],
-[`Quelques minutes plus tard, tout le monde est prêt à partir.`],
-[`Vous parcourez la plaine pendant quelques kilomètres et arrivez à l'orée d'une forêt qui a l'air très ancienne. Il s'en dégage une atmosphère étrange, et vous ne sauriez dire si cela vous veut du bien ou du mal. Dans tous les cas, Galijal s'y enfonce, suivi de tous les elfes, donc vous y allez aussi.`],
+[`Vous ne pensez pas réussir à dormir avec la possibilité d'une nouvelle attaque de gobelins, donc vous préférez repartir de suite, ce qui semble plaire à Galijal.`],
+[`Celui-ci prévient tout le monde, et revient pour vous aider à avancer dans la pénombre.`],
+[`Vous parcourez la plaine pendant quelques kilomètres, qui au fur et à mesure vous ont sorti de la pénombre, comme si c'était du fait de s'éloigner du Marais.`],
+[`Vous arrivez à l'orée d'une forêt qui a l'air très ancienne. Il s'en dégage une atmosphère étrange, et vous ne sauriez dire si cela vous veut du bien ou du mal. Dans tous les cas, Galijal s'y enfonce, suivi de tous les elfes, donc vous y allez aussi.`],
 [`Vous marchez sur un sentier à peine visible, dans cette forêt à la végétation dense et aux rochers recouverts de mousse. Ce décor vous fait penser aux forêts de Bretagne, et vous vous attendez à voir apparaître Merlin, ou Gandalf.`],
 [`Ce qui vous met le plus mal à l'aise, c'est que les elfes non plus n'ont pas l'air à l'aise, toujours sur le qui-vive et sursautant au moindre craquement.`],
 [`Vous marchez comme ça un certain temps, et vous avez l'impression que votre esprit commence à vous échapper. Vous vous rendez soudain compte que vous êtes en train de fixer un symbole de spirale gravé sur un rocher. Vous ne savez pas combien de temps vous êtes resté planté là, mais en regardant autour de vous les elfes ne sont plus là.`],
@@ -1648,12 +1648,12 @@ Vous marchez plusieurs heures, avant que vous arriviez au lieu de rendez-vous et
 			],
 
 		],	// Fin C11 >0
-		[	// C11 >1 : Aller dans la Forêt (Elfes) Nuit
+		[	// C11 >1 : Aller dans la Forêt (Elfes) Jour 
 			[
-[`Vous ne pensez pas réussir à dormir avec la possibilité d'une nouvelle attaque de gobelins, donc vous préférez repartir de suite, ce qui semble plaire à Galijal.`],
-[`Celui-ci prévient tout le monde, et revient pour vous aider à avancer dans la pénombre.`],
-[`Vous parcourez la plaine pendant quelques kilomètres, qui au fur et à mesure vous ont sorti de la pénombre, comme si c'était du fait de s'éloigner du Marais.`],
-[`Vous arrivez à l'orée d'une forêt qui a l'air très ancienne. Il s'en dégage une atmosphère étrange, et vous ne sauriez dire si cela vous veut du bien ou du mal. Dans tous les cas, Galijal s'y enfonce, suivi de tous les elfes, donc vous y allez aussi.`],
+[`Vous ne savez pas si vous pourriez vraiment être efficace en reprenant la route dans votre état, donc vous préférez vous reposer encore un peu. Galijal comprend et vous laisse pour en informer le reste des elfes. À peine est-il parti que vous dormez déjà.`],
+[`Vous êtes réveillé par les rayons du soleil, et bien reposé, donc de bonne humeur. Vous vous redressez, et voyez que les elfes ont fait un feu et font chauffer des infusions. En vous approchant, un elfe vous propose une tasse remplie de leur breuvage. Vous en prenez une lampée, et pendant que son goût floral titille votre palet, le liquide chaud finit d'activer tout votre corps.`],
+[`Quelques minutes plus tard, tout le monde est prêt à partir.`],
+[`Vous parcourez la plaine pendant quelques kilomètres et arrivez à l'orée d'une forêt qui a l'air très ancienne. Il s'en dégage une atmosphère étrange, et vous ne sauriez dire si cela vous veut du bien ou du mal. Dans tous les cas, Galijal s'y enfonce, suivi de tous les elfes, donc vous y allez aussi.`],
 [`Vous marchez sur un sentier à peine visible, dans cette forêt à la végétation dense et aux rochers recouverts de mousse. Ce décor vous fait penser aux forêts de Bretagne, et vous vous attendez à voir apparaître Merlin, ou Gandalf.`],
 [`Ce qui vous met le plus mal à l'aise, c'est que les elfes non plus n'ont pas l'air à l'aise, toujours sur le qui-vive et sursautant au moindre craquement.`],
 [`Vous marchez comme ça un certain temps, et vous avez l'impression que votre esprit commence à vous échapper. Vous vous rendez soudain compte que vous êtes en train de fixer un symbole de spirale gravé sur un rocher. Vous ne savez pas combien de temps vous êtes resté planté là, mais en regardant autour de vous les elfes ne sont plus là.`],
@@ -4650,10 +4650,613 @@ La Mission en elle-même nous est inconnue, mais sa résultante est d'une import
 [12],
 [13],
 			],
-
 		],	// Fin C19 >15
-
 	],	// Fin Chapitre 19
+	[	// Chapitre 20
+		[	// C20 >0 : De manger (Elfes-Nains)
+			[
+[`Les elfes vous répondent qu'ils vont prévenir la cuisine, mais qu'en attendant un bain vous ferait le plus grand bien.`],
+[`Effectivement, toutes vos péripéties ont laissé sur vous une trace olfactive un peu musquée. Vous les suivez donc jusqu'à la salle des bains. Oui, au pluriel, car elle est énorme et ce n'est pas une simple baignoire qui s'y trouve, mais bien plusieurs bains, qui avec leur taille pourraient presque être considérés comme des piscines.`],
+[`Vous vous installez dans l'une d'elles, l'eau y est recouverte de pétales de fleurs et quand vous vous immergez dans l'eau, celle-ci a une température parfaite. Vous vous lavez et rester dans le bain jusqu'à ce que votre peau commence à flétrir, puis vous sortez de la pièce habillé dans des vêtements propres que vous ont laissé les elfes.`],
+[`Dans le couloir, un des elfes qui vous a été assigné vous attend. Il vous guide jusqu'à votre chambre où le repas vous a été apporté. Une fois repu, vous vous écroulez dans un lit au matelas ni trop dur, ni trop mou, et dormez d'un sommeil sans rêves.`],
+[`Vous vous réveillez dans une forme olympienne et trouvez dans votre chambre un petit-déjeuner qui vous a été servi. Après cette collation, vous sortez vous balader dans les couloirs et tombez sur la bibliothèque. Elle est gigantesque et s'étend sur plusieurs niveaux.`],
+[`En vous promenant entre les rayons, vous tombez sur une personne en train de lire un épais grimoire, assis dans un sofa. C'est un elfe aux cheveux longs, raides et blancs. Vous remarquez que contrairement aux autres elfes, il ne semble plus avoir une apparence aussi juvénile.`],
+[`Vous entendant arriver, l'elfe lève les yeux de son livre.`],
+[`"Bonjour. Si je ne me trompe pas, vous êtes le fameux Porteur d'Épée." vous dit-il.`],
+[`Vous lui renvoyez la salutation, et confirmez son affirmation. Il se lève et vous propose de l'accompagner dans sa marche pour discuter.`],
+[`"Avant de commencer cette discussion qui va changer votre vie, et celle de toute cette planète, permettez-moi de me présenter : je suis Iluzhem, l'un des fondateurs de Fordété, et accessoirement l'un des créateurs de l'Épée que vous avez à la ceinture."`],
+[`Plusieurs éléments de cette phrase vous laisse coi, et Iluzhem continue :`],
+[`"Toutes les questions que vous vous posez devraient obtenir une réponse incessamment, et à l'issue de notre discussion, ce sera à moi de vous posez une question, à laquelle je vous laisserai un peu de temps pour y répondre. Avant cela, j'aimerais savoir, pensez-vous connaître ce qu'est le Cycle de l'Épée ?`],
+			],
+			[
+[`Oui, je connais l'histoire`],
+[`Non, mais j'en ai peut-être entendu parler`],
+			],
+			[	// index 2
+[0],
+[1],
+			],
+
+		],	// Fin C20 >0
+		[	// C20 >1 : De dormir (Elfes-Nains)
+			[
+[`Les elfes vous répondent qu'ils vont préparer votre chambre, mais qu'en attendant un bain vous ferait le plus grand bien.`],
+[`Effectivement, toutes vos péripéties ont laissé sur vous une trace olfactive un peu musquée. Vous les suivez donc jusqu'à la salle des bains. Oui, au pluriel, car elle est énorme et ce n'est pas une simple baignoire qui s'y trouve, mais bien plusieurs bains, qui avec leur taille pourraient presque être considérés comme des piscines.`],
+[`Vous vous installez dans l'une d'elles, l'eau y est recouverte de pétales de fleurs et quand vous vous immergez dans l'eau, celle-ci a une température parfaite. Vous vous lavez et rester dans le bain jusqu'à ce que votre peau commence à flétrir, puis vous sortez de la pièce habillé dans des vêtements propres que vous ont laissé les elfes.`],
+[`Dans le couloir, un des elfes qui vous a été assigné vous attend. Il vous guide jusqu'à votre chambre où vous vous écroulez dans un lit au matelas ni trop dur, ni trop mou, et dormez d'un sommeil sans rêves.`],
+[`Vous vous réveillez dans une forme olympienne, bien que vous soyez affamé. Un petit-déjeuner vous a été servi dans votre chambre. Après cette collation, vous sortez vous balader dans les couloirs et tombez sur la bibliothèque. Elle est gigantesque et s'étend sur plusieurs niveaux.`],
+[`En vous promenant entre les rayons, vous tombez sur une personne en train de lire un épais grimoire, assis dans un sofa. C'est un elfe aux cheveux longs, raides et blancs. Vous remarquez que contrairement aux autres elfes, il ne semble plus avoir une apparence aussi juvénile.`],
+[`Vous entendant arriver, l'elfe lève les yeux de son livre.`],
+[`"Bonjour. Si je ne me trompe pas, vous êtes le fameux Porteur d'Épée." vous dit-il.`],
+[`Vous lui renvoyez la salutation, et confirmez son affirmation. Il se lève et vous propose de l'accompagner dans sa marche pour discuter.`],
+[`"Avant de commencer cette discussion qui va changer votre vie, et celle de toute cette planète, permettez-moi de me présenter : je suis Iluzhem, l'un des fondateurs de Fordété, et accessoirement l'un des créateurs de l'Épée que vous avez à la ceinture."`],
+[`Plusieurs éléments de cette phrase vous laisse coi, et Iluzhem continue :`],
+[`"Toutes les questions que vous vous posez devraient obtenir une réponse incessamment, et à l'issue de notre discussion, ce sera à moi de vous posez une question, à laquelle je vous laisserai un peu de temps pour y répondre. Avant cela, j'aimerais savoir, pensez-vous connaître ce qu'est le Cycle de l'Épée ?`],
+			],
+			[
+[`Oui, je connais l'histoire`],
+[`Non, mais j'en ai peut-être entendu parler`],
+			],
+			[	// index 2
+[0],
+[1],
+			],
+
+		],	// Fin C20 >1
+		[	// C20 >2 : De manger (Elfes)
+			[
+[`Les elfes vous répondent qu'ils vont prévenir la cuisine, mais qu'en attendant un bain vous ferait le plus grand bien.`],
+[`Effectivement, toutes vos péripéties ont laissé sur vous une trace olfactive un peu musquée. Vous les suivez donc jusqu'à la salle des bains. Oui, au pluriel, car elle est énorme et ce n'est pas une simple baignoire qui s'y trouve, mais bien plusieurs bains, qui avec leur taille pourraient presque être considérés comme des piscines.`],
+[`Vous vous installez dans l'une d'elles, l'eau y est recouverte de pétales de fleurs et quand vous vous immergez dans l'eau, celle-ci a une température parfaite. Vous vous lavez et rester dans le bain jusqu'à ce que votre peau commence à flétrir, puis vous sortez de la pièce habillé dans des vêtements propres que vous ont laissé les elfes.`],
+[`Dans le couloir, un des elfes qui vous a été assigné vous attend. Il vous guide jusqu'à votre chambre où le repas vous a été apporté. Une fois repu, vous vous écroulez dans un lit au matelas ni trop dur, ni trop mou, et dormez d'un sommeil sans rêves.`],
+[`Vous vous réveillez dans une forme olympienne et trouvez dans votre chambre un petit-déjeuner qui vous a été servi. Après cette collation, vous sortez vous balader dans les couloirs et tombez sur la bibliothèque. Elle est gigantesque et s'étend sur plusieurs niveaux.`],
+[`En vous promenant entre les rayons, vous tombez sur une personne en train de lire un épais grimoire, assis dans un sofa. C'est un elfe aux cheveux longs, raides et blancs. Vous remarquez que contrairement aux autres elfes, il ne semble plus avoir une apparence aussi juvénile.`],
+[`Vous entendant arriver, l'elfe lève les yeux de son livre.`],
+[`"Bonjour. Si je ne me trompe pas, vous êtes le fameux Porteur d'Épée." vous dit-il.`],
+[`Vous lui renvoyez la salutation, et confirmez son affirmation. Il se lève et vous propose de l'accompagner dans sa marche pour discuter.`],
+[`"Avant de commencer cette discussion qui va changer votre vie, et celle de toute cette planète, permettez-moi de me présenter : je suis Iluzhem, l'un des fondateurs de Fordété, et accessoirement l'un des créateurs de l'Épée que vous avez à la ceinture."`],
+[`Plusieurs éléments de cette phrase vous laisse coi, et Iluzhem continue :`],
+[`"Toutes les questions que vous vous posez devraient obtenir une réponse incessamment, et à l'issue de notre discussion, ce sera à moi de vous posez une question, à laquelle je vous laisserai un peu de temps pour y répondre. Avant cela, j'aimerais savoir, pensez-vous connaître ce qu'est le Cycle de l'Épée ?`],
+			],
+			[
+[`Oui, je connais l'histoire`],
+[`Non, mais j'en ai peut-être entendu parler`],
+			],
+			[	// index 2
+[2],
+[3],
+			],
+
+		],	// Fin C20 >2
+		[	// C20 >3 : De dormir (Elfes)
+			[
+[`Les elfes vous répondent qu'ils vont préparer votre chambre, mais qu'en attendant un bain vous ferait le plus grand bien.`],
+[`Effectivement, toutes vos péripéties ont laissé sur vous une trace olfactive un peu musquée. Vous les suivez donc jusqu'à la salle des bains. Oui, au pluriel, car elle est énorme et ce n'est pas une simple baignoire qui s'y trouve, mais bien plusieurs bains, qui avec leur taille pourraient presque être considérés comme des piscines.`],
+[`Vous vous installez dans l'une d'elles, l'eau y est recouverte de pétales de fleurs et quand vous vous immergez dans l'eau, celle-ci a une température parfaite. Vous vous lavez et rester dans le bain jusqu'à ce que votre peau commence à flétrir, puis vous sortez de la pièce habillé dans des vêtements propres que vous ont laissé les elfes.`],
+[`Dans le couloir, un des elfes qui vous a été assigné vous attend. Il vous guide jusqu'à votre chambre où vous vous écroulez dans un lit au matelas ni trop dur, ni trop mou, et dormez d'un sommeil sans rêves.`],
+[`Vous vous réveillez dans une forme olympienne, bien que vous soyez affamé. Un petit-déjeuner vous a été servi dans votre chambre. Après cette collation, vous sortez vous balader dans les couloirs et tombez sur la bibliothèque. Elle est gigantesque et s'étend sur plusieurs niveaux.`],
+[`En vous promenant entre les rayons, vous tombez sur une personne en train de lire un épais grimoire, assis dans un sofa. C'est un elfe aux cheveux longs, raides et blancs. Vous remarquez que contrairement aux autres elfes, il ne semble plus avoir une apparence aussi juvénile.`],
+[`Vous entendant arriver, l'elfe lève les yeux de son livre.`],
+[`"Bonjour. Si je ne me trompe pas, vous êtes le fameux Porteur d'Épée." vous dit-il.`],
+[`Vous lui renvoyez la salutation, et confirmez son affirmation. Il se lève et vous propose de l'accompagner dans sa marche pour discuter.`],
+[`"Avant de commencer cette discussion qui va changer votre vie, et celle de toute cette planète, permettez-moi de me présenter : je suis Iluzhem, l'un des fondateurs de Fordété, et accessoirement l'un des créateurs de l'Épée que vous avez à la ceinture."`],
+[`Plusieurs éléments de cette phrase vous laisse coi, et Iluzhem continue :`],
+[`"Toutes les questions que vous vous posez devraient obtenir une réponse incessamment, et à l'issue de notre discussion, ce sera à moi de vous posez une question, à laquelle je vous laisserai un peu de temps pour y répondre. Avant cela, j'aimerais savoir, pensez-vous connaître ce qu'est le Cycle de l'Épée ?`],
+			],
+			[
+[`Oui, je connais l'histoire`],
+[`Non, mais j'en ai peut-être entendu parler`],
+			],
+			[	// index 2
+[2],
+[3],
+			],
+
+		],	// Fin C20 >3
+		[	// C20 >4 : De manger (Nains)
+			[
+[`Les elfes vous répondent qu'ils vont prévenir la cuisine, mais qu'en attendant un bain vous ferait le plus grand bien.`],
+[`Effectivement, toutes vos péripéties ont laissé sur vous une trace olfactive un peu musquée. Vous les suivez donc jusqu'à la salle des bains. Oui, au pluriel, car elle est énorme et ce n'est pas une simple baignoire qui s'y trouve, mais bien plusieurs bains, qui avec leur taille pourraient presque être considérés comme des piscines.`],
+[`Vous vous installez dans l'une d'elles, l'eau y est recouverte de pétales de fleurs et quand vous vous immergez dans l'eau, celle-ci a une température parfaite. Vous vous lavez et rester dans le bain jusqu'à ce que votre peau commence à flétrir, puis vous sortez de la pièce habillé dans des vêtements propres que vous ont laissé les elfes.`],
+[`Dans le couloir, un des elfes qui vous a été assigné vous attend. Il vous guide jusqu'à votre chambre où le repas vous a été apporté. Une fois repu, vous vous écroulez dans un lit au matelas ni trop dur, ni trop mou, et dormez d'un sommeil sans rêves.`],
+[`Vous vous réveillez dans une forme olympienne et trouvez dans votre chambre un petit-déjeuner qui vous a été servi. Après cette collation, vous sortez vous balader dans les couloirs et tombez sur la bibliothèque. Elle est gigantesque et s'étend sur plusieurs niveaux.`],
+[`En vous promenant entre les rayons, vous tombez sur une personne en train de lire un épais grimoire, assis dans un sofa. C'est un elfe aux cheveux longs, raides et blancs. Vous remarquez que contrairement aux autres elfes, il ne semble plus avoir une apparence aussi juvénile.`],
+[`Vous entendant arriver, l'elfe lève les yeux de son livre.`],
+[`"Bonjour. Si je ne me trompe pas, vous êtes le fameux Porteur d'Épée." vous dit-il.`],
+[`Vous lui renvoyez la salutation, et confirmez son affirmation. Il se lève et vous propose de l'accompagner dans sa marche pour discuter.`],
+[`"Avant de commencer cette discussion qui va changer votre vie, et celle de toute cette planète, permettez-moi de me présenter : je suis Iluzhem, l'un des fondateurs de Fordété, et accessoirement l'un des créateurs de l'Épée que vous avez à la ceinture."`],
+[`Plusieurs éléments de cette phrase vous laisse coi, et Iluzhem continue :`],
+[`"Toutes les questions que vous vous posez devraient obtenir une réponse incessamment, et à l'issue de notre discussion, ce sera à moi de vous posez une question, à laquelle je vous laisserai un peu de temps pour y répondre. Avant cela, j'aimerais savoir, pensez-vous connaître ce qu'est le Cycle de l'Épée ?`],
+			],
+			[
+[`Oui, je connais l'histoire`],
+[`Non, mais j'en ai peut-être entendu parler`],
+			],
+			[	// index 2
+[4],
+[5],
+			],
+
+		],	// Fin C20 >4
+		[	// C20 >5 : De dormir (Nains)
+			[
+[`Les elfes vous répondent qu'ils vont préparer votre chambre, mais qu'en attendant un bain vous ferait le plus grand bien.`],
+[`Effectivement, toutes vos péripéties ont laissé sur vous une trace olfactive un peu musquée. Vous les suivez donc jusqu'à la salle des bains. Oui, au pluriel, car elle est énorme et ce n'est pas une simple baignoire qui s'y trouve, mais bien plusieurs bains, qui avec leur taille pourraient presque être considérés comme des piscines.`],
+[`Vous vous installez dans l'une d'elles, l'eau y est recouverte de pétales de fleurs et quand vous vous immergez dans l'eau, celle-ci a une température parfaite. Vous vous lavez et rester dans le bain jusqu'à ce que votre peau commence à flétrir, puis vous sortez de la pièce habillé dans des vêtements propres que vous ont laissé les elfes.`],
+[`Dans le couloir, un des elfes qui vous a été assigné vous attend. Il vous guide jusqu'à votre chambre où vous vous écroulez dans un lit au matelas ni trop dur, ni trop mou, et dormez d'un sommeil sans rêves.`],
+[`Vous vous réveillez dans une forme olympienne, bien que vous soyez affamé. Un petit-déjeuner vous a été servi dans votre chambre. Après cette collation, vous sortez vous balader dans les couloirs et tombez sur la bibliothèque. Elle est gigantesque et s'étend sur plusieurs niveaux.`],
+[`En vous promenant entre les rayons, vous tombez sur une personne en train de lire un épais grimoire, assis dans un sofa. C'est un elfe aux cheveux longs, raides et blancs. Vous remarquez que contrairement aux autres elfes, il ne semble plus avoir une apparence aussi juvénile.`],
+[`Vous entendant arriver, l'elfe lève les yeux de son livre.`],
+[`"Bonjour. Si je ne me trompe pas, vous êtes le fameux Porteur d'Épée." vous dit-il.`],
+[`Vous lui renvoyez la salutation, et confirmez son affirmation. Il se lève et vous propose de l'accompagner dans sa marche pour discuter.`],
+[`"Avant de commencer cette discussion qui va changer votre vie, et celle de toute cette planète, permettez-moi de me présenter : je suis Iluzhem, l'un des fondateurs de Fordété, et accessoirement l'un des créateurs de l'Épée que vous avez à la ceinture."`],
+[`Plusieurs éléments de cette phrase vous laisse coi, et Iluzhem continue :`],
+[`"Toutes les questions que vous vous posez devraient obtenir une réponse incessamment, et à l'issue de notre discussion, ce sera à moi de vous posez une question, à laquelle je vous laisserai un peu de temps pour y répondre. Avant cela, j'aimerais savoir, pensez-vous connaître ce qu'est le Cycle de l'Épée ?`],
+			],
+			[
+[`Oui, je connais l'histoire`],
+[`Non, mais j'en ai peut-être entendu parler`],
+			],
+			[	// index 2
+[4],
+[5],
+			],
+
+		],	// Fin C20 >5
+		[	// C20 >6 : De manger (Dragaki)
+			[
+[`Les serviteurs vous disent qu'un repas va vous être préparé, mais qu'il vous faut avant tout ça prendre un bain, car vous ne pouvez pas vous présenter au Roi-Sorcier dans cet état.`],
+[`Effectivement, toutes vos péripéties ont laissé sur vous une trace olfactive un peu musquée. Vous les suivez donc jusqu'à la salle de bain. Une fois plongé dans la baignoire pleine d'eau et de mousse, un repas vous est apporté et vous dégustez votre poularde rôtie bien installé dans votre bain.`],
+[`Quand l'eau est refroidie et la poularde finie, vous revêtez les habits propres qu'on vous a laissé, et rejoignez le serviteur qui vous attend dans le couloir. Il vous mène jusqu'à votre chambre, vous vous allongez dans ce lit agréable et dormez d'un sommeil sans rêves.`],
+[`Au matin, vous vous réveillez en pleine forme. Après avoir pris une petite collation grâce au petit-déjeuner servi dans votre chambre, vous allez vous balader dans le château. Vos pas vous mènent à travers un dédale de couloirs et votre chemin s'arrête quand vous arrivez à un balcon. D'ici, vous voyez toute la cité et la mer s'étalant à perte de vue.`],
+[`Vous entendez à peine l'homme de haute stature qui vous rejoint. En le regardant, vous ne pouvez vous tromper : il s'agit du Roi-Sorcier.`],
+[`"Bonjour, Porteur d'Épée. Oui, je suis bien celui que l'on nomme le “Roi-Sorcier”, bien que d'où je viens, on m'appelle Maurice Jacquier. Je suis en effet du même monde que vous et j'ai été, moi aussi, un Porteur d'Épée. Mais avant de tout vous révéler, je dois vous demander : savez-vous ce qu'est le Cycle de l'Épée ?`],
+			],
+			[
+[`Oui, je connais l'histoire`],
+[`Non, mais j'en ai peut-être entendu parler`],
+			],
+			[	// index 2
+[8],
+[9],
+			],
+
+		],	// Fin C20 >6
+		[	// C20 >7 : De dormir (Dragaki)
+			[
+[`Les serviteurs vous disent qu'ils vont préparer votre chambre, mais qu'il vous faut avant tout ça prendre un bain, car vous ne pouvez pas vous présenter au Roi-Sorcier dans cet état.`],
+[`Effectivement, toutes vos péripéties ont laissé sur vous une trace olfactive un peu musquée. Vous les suivez donc jusqu'à la salle de bain. Une fois plongé dans la baignoire pleine d'eau et de mousse, vous avez enfin l'impression de pouvoir vous relaxer.`],
+[`Quand l'eau est refroidie, vous revêtez les habits propres qu'on vous a laissé, et rejoignez le serviteur qui vous attend dans le couloir. Il vous mène jusqu'à votre chambre, vous vous allongez dans ce lit agréable et dormez d'un sommeil sans rêves.`],
+[`Au matin, vous vous réveillez en pleine forme, bien qu'affamé. Heureusement, on vous a apporté un petit-déjeuner dans votre chambre. Après cette collation, vous allez vous balader dans le château. Vos pas vous mènent à travers un dédale de couloirs et votre chemin s'arrête quand vous arrivez à un balcon. D'ici, vous voyez toute la cité et la mer s'étalant à perte de vue.`],
+[`Vous entendez à peine l'homme de haute stature qui vous rejoint. En le regardant, vous ne pouvez vous tromper : il s'agit du Roi-Sorcier.`],
+[`"Bonjour, Porteur d'Épée. Oui, je suis bien celui que l'on nomme le “Roi-Sorcier”, bien que d'où je viens, on m'appelle Maurice Jacquier. Je suis en effet du même monde que vous et j'ai été, moi aussi, un Porteur d'Épée. Mais avant de tout vous révéler, je dois vous demander : savez-vous ce qu'est le Cycle de l'Épée ?`],
+			],
+			[
+[`Oui, je connais l'histoire`],
+[`Non, mais j'en ai peut-être entendu parler`],
+			],
+			[	// index 2
+[8],
+[9],
+			],
+
+		],	// Fin C20 >7
+		[	// C20 >8 : De manger (Désert)
+			[
+[`Les elfes vous répondent qu'ils vont prévenir la cuisine, mais qu'en attendant un bain vous ferait le plus grand bien.`],
+[`Effectivement, toutes vos péripéties ont laissé sur vous une trace olfactive un peu musquée. Vous les suivez donc jusqu'à la salle des bains. Oui, au pluriel, car elle est énorme et ce n'est pas une simple baignoire qui s'y trouve, mais bien plusieurs bains, qui avec leur taille pourraient presque être considérés comme des piscines.`],
+[`Vous vous installez dans l'une d'elles, l'eau y est recouverte de pétales de fleurs et quand vous vous immergez dans l'eau, celle-ci a une température parfaite. Vous vous lavez et rester dans le bain jusqu'à ce que votre peau commence à flétrir, puis vous sortez de la pièce habillé dans des vêtements propres que vous ont laissé les elfes.`],
+[`Dans le couloir, un des elfes qui vous a été assigné vous attend. Il vous guide jusqu'à votre chambre où le repas vous a été apporté. Une fois repu, vous vous écroulez dans un lit au matelas ni trop dur, ni trop mou, et dormez d'un sommeil sans rêves.`],
+[`Vous vous réveillez dans une forme olympienne et trouvez dans votre chambre un petit-déjeuner qui vous a été servi. Après cette collation, vous sortez vous balader dans les couloirs et tombez sur la bibliothèque. Elle est gigantesque et s'étend sur plusieurs niveaux.`],
+[`En vous promenant entre les rayons, vous tombez sur une personne en train de lire un épais grimoire, assis dans un sofa. C'est un elfe aux cheveux longs, raides et blancs. Vous remarquez que contrairement aux autres elfes, il ne semble plus avoir une apparence aussi juvénile.`],
+[`Vous entendant arriver, l'elfe lève les yeux de son livre.`],
+[`"Bonjour. Si je ne me trompe pas, vous êtes le fameux Porteur d'Épée." vous dit-il.`],
+[`Vous lui renvoyez la salutation, et confirmez son affirmation. Il se lève et vous propose de l'accompagner dans sa marche pour discuter.`],
+[`"Avant de commencer cette discussion qui va changer votre vie, et celle de toute cette planète, permettez-moi de me présenter : je suis Iluzhem, l'un des fondateurs de Fordété, et accessoirement l'un des créateurs de l'Épée que vous avez à la ceinture."`],
+[`Plusieurs éléments de cette phrase vous laisse coi, et Iluzhem continue :`],
+[`"Toutes les questions que vous vous posez devraient obtenir une réponse incessamment, et à l'issue de notre discussion, ce sera à moi de vous posez une question, à laquelle je vous laisserai un peu de temps pour y répondre. Avant cela, j'aimerais savoir, pensez-vous connaître ce qu'est le Cycle de l'Épée ?`],
+			],
+			[
+[`Oui, je connais l'histoire`],
+[`Non, mais j'en ai peut-être entendu parler`],
+			],
+			[	// index 2
+[6],
+[7],
+			],
+
+		],	// Fin C20 >8
+		[	// C20 >9 : De dormir (Désert)
+			[
+[`Les elfes vous répondent qu'ils vont préparer votre chambre, mais qu'en attendant un bain vous ferait le plus grand bien.`],
+[`Effectivement, toutes vos péripéties ont laissé sur vous une trace olfactive un peu musquée. Vous les suivez donc jusqu'à la salle des bains. Oui, au pluriel, car elle est énorme et ce n'est pas une simple baignoire qui s'y trouve, mais bien plusieurs bains, qui avec leur taille pourraient presque être considérés comme des piscines.`],
+[`Vous vous installez dans l'une d'elles, l'eau y est recouverte de pétales de fleurs et quand vous vous immergez dans l'eau, celle-ci a une température parfaite. Vous vous lavez et rester dans le bain jusqu'à ce que votre peau commence à flétrir, puis vous sortez de la pièce habillé dans des vêtements propres que vous ont laissé les elfes.`],
+[`Dans le couloir, un des elfes qui vous a été assigné vous attend. Il vous guide jusqu'à votre chambre où vous vous écroulez dans un lit au matelas ni trop dur, ni trop mou, et dormez d'un sommeil sans rêves.`],
+[`Vous vous réveillez dans une forme olympienne, bien que vous soyez affamé. Un petit-déjeuner vous a été servi dans votre chambre. Après cette collation, vous sortez vous balader dans les couloirs et tombez sur la bibliothèque. Elle est gigantesque et s'étend sur plusieurs niveaux.`],
+[`En vous promenant entre les rayons, vous tombez sur une personne en train de lire un épais grimoire, assis dans un sofa. C'est un elfe aux cheveux longs, raides et blancs. Vous remarquez que contrairement aux autres elfes, il ne semble plus avoir une apparence aussi juvénile.`],
+[`Vous entendant arriver, l'elfe lève les yeux de son livre.`],
+[`"Bonjour. Si je ne me trompe pas, vous êtes le fameux Porteur d'Épée." vous dit-il.`],
+[`Vous lui renvoyez la salutation, et confirmez son affirmation. Il se lève et vous propose de l'accompagner dans sa marche pour discuter.`],
+[`"Avant de commencer cette discussion qui va changer votre vie, et celle de toute cette planète, permettez-moi de me présenter : je suis Iluzhem, l'un des fondateurs de Fordété, et accessoirement l'un des créateurs de l'Épée que vous avez à la ceinture."`],
+[`Plusieurs éléments de cette phrase vous laisse coi, et Iluzhem continue :`],
+[`"Toutes les questions que vous vous posez devraient obtenir une réponse incessamment, et à l'issue de notre discussion, ce sera à moi de vous posez une question, à laquelle je vous laisserai un peu de temps pour y répondre. Avant cela, j'aimerais savoir, pensez-vous connaître ce qu'est le Cycle de l'Épée ?`],
+			],
+			[
+[`Oui, je connais l'histoire`],
+[`Non, mais j'en ai peut-être entendu parler`],
+			],
+			[	// index 2
+[6],
+[7],
+			],
+
+		],	// Fin C20 >9
+		[	// C20 >10 : De manger (île)
+			[
+[`Les serviteurs vous disent qu'un repas va vous être préparé, mais qu'il vous faut avant tout ça prendre un bain, car vous ne pouvez pas vous présenter au Roi-Sorcier dans cet état.`],
+[`Effectivement, toutes vos péripéties ont laissé sur vous une trace olfactive un peu musquée. Vous les suivez donc jusqu'à la salle de bain. Une fois plongé dans la baignoire pleine d'eau et de mousse, un repas vous est apporté et vous dégustez votre poularde rôtie bien installé dans votre bain.`],
+[`Quand l'eau est refroidie et la poularde finie, vous revêtez les habits propres qu'on vous a laissé, et rejoignez le serviteur qui vous attend dans le couloir. Il vous mène jusqu'à votre chambre, vous vous allongez dans ce lit agréable et dormez d'un sommeil sans rêves.`],
+[`Au matin, vous vous réveillez en pleine forme. Après avoir pris une petite collation grâce au petit-déjeuner servi dans votre chambre, vous allez vous balader dans le château. Vos pas vous mènent à travers un dédale de couloirs et votre chemin s'arrête quand vous arrivez à un balcon. D'ici, vous voyez toute la cité et la mer s'étalant à perte de vue.`],
+[`Vous entendez à peine l'homme de haute stature qui vous rejoint. En le regardant, vous ne pouvez vous tromper : il s'agit du Roi-Sorcier.`],
+[`"Bonjour, Porteur d'Épée. Oui, je suis bien celui que l'on nomme le “Roi-Sorcier”, bien que d'où je viens, on m'appelle Maurice Jacquier. Je suis en effet du même monde que vous et j'ai été, moi aussi, un Porteur d'Épée. Mais avant de tout vous révéler, je dois vous demander : savez-vous ce qu'est le Cycle de l'Épée ?`],
+			],
+			[
+[`Oui, je connais l'histoire`],
+[`Non, mais j'en ai peut-être entendu parler`],
+			],
+			[	// index 2
+[10],
+[11],
+			],
+
+		],	// Fin C20 >10
+		[	// C20 >11 : De dormir (île)
+			[
+[`Les serviteurs vous disent qu'ils vont préparer votre chambre, mais qu'il vous faut avant tout ça prendre un bain, car vous ne pouvez pas vous présenter au Roi-Sorcier dans cet état.`],
+[`Effectivement, toutes vos péripéties ont laissé sur vous une trace olfactive un peu musquée. Vous les suivez donc jusqu'à la salle de bain. Une fois plongé dans la baignoire pleine d'eau et de mousse, vous avez enfin l'impression de pouvoir vous relaxer.`],
+[`Quand l'eau est refroidie, vous revêtez les habits propres qu'on vous a laissé, et rejoignez le serviteur qui vous attend dans le couloir. Il vous mène jusqu'à votre chambre, vous vous allongez dans ce lit agréable et dormez d'un sommeil sans rêves.`],
+[`Au matin, vous vous réveillez en pleine forme, bien qu'affamé. Heureusement, on vous a apporté un petit-déjeuner dans votre chambre. Après cette collation, vous allez vous balader dans le château. Vos pas vous mènent à travers un dédale de couloirs et votre chemin s'arrête quand vous arrivez à un balcon. D'ici, vous voyez toute la cité et la mer s'étalant à perte de vue.`],
+[`Vous entendez à peine l'homme de haute stature qui vous rejoint. En le regardant, vous ne pouvez vous tromper : il s'agit du Roi-Sorcier.`],
+[`"Bonjour, Porteur d'Épée. Oui, je suis bien celui que l'on nomme le “Roi-Sorcier”, bien que d'où je viens, on m'appelle Maurice Jacquier. Je suis en effet du même monde que vous et j'ai été, moi aussi, un Porteur d'Épée. Mais avant de tout vous révéler, je dois vous demander : savez-vous ce qu'est le Cycle de l'Épée ?`],
+			],
+			[
+[`Oui, je connais l'histoire`],
+[`Non, mais j'en ai peut-être entendu parler`],
+			],
+			[	// index 2
+[10],
+[11],
+			],
+
+		],	// Fin C20 >11
+		[	// C20 >12 : De manger (Labyrinthe)
+			[
+[`Les serviteurs vous disent qu'un repas va vous être préparé, mais qu'il vous faut avant tout ça prendre un bain, car vous ne pouvez pas vous présenter au Roi-Sorcier dans cet état.`],
+[`Effectivement, toutes vos péripéties ont laissé sur vous une trace olfactive un peu musquée. Vous les suivez donc jusqu'à la salle de bain. Une fois plongé dans la baignoire pleine d'eau et de mousse, un repas vous est apporté et vous dégustez votre poularde rôtie bien installé dans votre bain.`],
+[`Quand l'eau est refroidie et la poularde finie, vous revêtez les habits propres qu'on vous a laissé, et rejoignez le serviteur qui vous attend dans le couloir. Il vous mène jusqu'à votre chambre, vous vous allongez dans ce lit agréable et dormez d'un sommeil sans rêves.`],
+[`Au matin, vous vous réveillez en pleine forme. Après avoir pris une petite collation grâce au petit-déjeuner servi dans votre chambre, vous allez vous balader dans le château. Vos pas vous mènent à travers un dédale de couloirs et votre chemin s'arrête quand vous arrivez à un balcon. D'ici, vous voyez toute la cité et la mer s'étalant à perte de vue.`],
+[`Vous entendez à peine l'homme de haute stature qui vous rejoint. En le regardant, vous ne pouvez vous tromper : il s'agit du Roi-Sorcier.`],
+[`"Bonjour, Porteur d'Épée. Oui, je suis bien celui que l'on nomme le “Roi-Sorcier”, bien que d'où je viens, on m'appelle Maurice Jacquier. Je suis en effet du même monde que vous et j'ai été, moi aussi, un Porteur d'Épée. Mais avant de tout vous révéler, je dois vous demander : savez-vous ce qu'est le Cycle de l'Épée ?`],
+			],
+			[
+[`Oui, je connais l'histoire`],
+[`Non, mais j'en ai peut-être entendu parler`],
+			],
+			[	// index 2
+[12],
+[13],
+			],
+
+		],	// Fin C20 >12
+		[	// C20 >13 : De dormir (Labyrinthe)
+			[
+[`Les serviteurs vous disent qu'ils vont préparer votre chambre, mais qu'il vous faut avant tout ça prendre un bain, car vous ne pouvez pas vous présenter au Roi-Sorcier dans cet état.`],
+[`Effectivement, toutes vos péripéties ont laissé sur vous une trace olfactive un peu musquée. Vous les suivez donc jusqu'à la salle de bain. Une fois plongé dans la baignoire pleine d'eau et de mousse, vous avez enfin l'impression de pouvoir vous relaxer.`],
+[`Quand l'eau est refroidie, vous revêtez les habits propres qu'on vous a laissé, et rejoignez le serviteur qui vous attend dans le couloir. Il vous mène jusqu'à votre chambre, vous vous allongez dans ce lit agréable et dormez d'un sommeil sans rêves.`],
+[`Au matin, vous vous réveillez en pleine forme, bien qu'affamé. Heureusement, on vous a apporté un petit-déjeuner dans votre chambre. Après cette collation, vous allez vous balader dans le château. Vos pas vous mènent à travers un dédale de couloirs et votre chemin s'arrête quand vous arrivez à un balcon. D'ici, vous voyez toute la cité et la mer s'étalant à perte de vue.`],
+[`Vous entendez à peine l'homme de haute stature qui vous rejoint. En le regardant, vous ne pouvez vous tromper : il s'agit du Roi-Sorcier.`],
+[`"Bonjour, Porteur d'Épée. Oui, je suis bien celui que l'on nomme le “Roi-Sorcier”, bien que d'où je viens, on m'appelle Maurice Jacquier. Je suis en effet du même monde que vous et j'ai été, moi aussi, un Porteur d'Épée. Mais avant de tout vous révéler, je dois vous demander : savez-vous ce qu'est le Cycle de l'Épée ?`],
+			],
+			[
+[`Oui, je connais l'histoire`],
+[`Non, mais j'en ai peut-être entendu parler`],
+			],
+			[	// index 2
+[12],
+[13],
+			],
+
+		],	// Fin C20 >13
+
+	],	// Fin Chapitre 20
+	[	// Chapitre 21
+		[	// C21 >0 : Oui, je connais l'histoire (Elfes-Nains)
+			[
+[`"Ah, peut-être avez-vous eu certaines informations en discutant avec Galijal ou Lagorad, et vous pensez maintenant savoir de quoi il s'agit ? Ou peut-être que d'une quelconque manière, vous connaissez effectivement déjà l'histoire ?" vous dit Iluzhem en vous souriant.`],
+[`"Néanmoins, laissez-moi reprendre les évènements depuis leur commencement, afin d'être sûr que vous ayez toutes les informations au moment de faire votre ultime choix." continue t-il.`],
+[`"Il y a cela de nombreux Cycles de l'Épée, à une époque où les Hommes ne peuplaient pas encore ce monde, nous avons découvert qu'un cataclysme allait détruire notre planète. Je faisais à ce moment parti du groupe qui fonda plus tard Fordété, un groupe de curieux qui étudiait notre monde par le biais des sciences et des arts de la magie.
+Un astronome parmi nous découvrit que notre soleil allait entrer dans un cycle explosif, et qu'une violente tempête solaire risquait prochainement de nous toucher. Les vents solaires seraient si puissants qu'ils éjecteraient tout l'air de notre planète, nous laissant à la merci du vide spatial.
+Des recherches furent entreprises pour tenter de remédier à cela. Nous avons rapidement vu que notre science était trop limitée pour nous y aider, et nous nous sommes donc tourné vers la magie.
+Mes frères nains, maîtres de la forge, ont confectionné une machine qui, à l'aide de runes et d'une multitude d'enchantements, pouvait théoriquement créer un bouclier autour de la planète. Mais malheureusement, elle demandait une quantité astronomique d'énergie pour fonctionner.
+Nous avons donc prié les dieux, afin qu'au moins l'un d'eux nous vienne en aide. Finalement, Mikha-Ïddou accepta, malgré le sacrifice que cela allait lui demander." Iluzhem fait une pause, ému, puis récite son mantra en fermant les yeux :`],
+[`"Alüriy aj Mikha-Ïddou." Puis, en vous regardant, il vous explique :`],
+[`"Cela signifie : “Loué soit Mikha-Ïddou”, une phrase que l'on récite en l'honneur de ce dieu, et pour garder en mémoire son sacrifice.
+En effet, même la puissance d'un dieu ne peut alimenter le bouclier que plusieurs heures tout au plus, protégeant la planète au plus fort de la tempête, mais après cela, le risque qu'il ne reste plus rien de lui était trop grand. 
+Nous étions face a deux problèmes : d'une part, nous voulions pouvoir sauver Mikha-Ïddou, et nous avons donc créé la plus grandiose œuvre elfe et naine : l'Épée que vous détenez. À la suite d'un rituel complexe, nous avons fait de l'Épée une ancre à laquelle Mikha-Ïddou est relié. Mais en faisant cela, son sacrifice a été de perdre sa liberté, car il ne vit à présent qu'à travers l'Épée.
+Notre deuxième problème fut résolu par le premier, car nous pensions, et ça s'est révélé exact plus d'une fois, que même si nous arrivions à empêcher la tempête solaire de nous détruire une fois, il était possible que ce phénomène soit cyclique et que l'on doive réitérer cet exploit de multiples fois dans le futur. Grâce au fait d'être protégé dans l'épée, Mikha-Ïddou peut se recharger entre chaque cataclysme. C'est donc son deuxième sacrifice, il est à présent enfermé dans ce cycle, le “Cycle de l'Épée”. Le but de son existence n'est plus que de se reposer des siècles durant, pour au final à chaque fois frôler la mort et nous sauver."`],
+[`Iluzhem vous laisse dans le silence avec ce flot d'informations, et finalement une question vous vient en tête :`],
+[`"Pardonnez-moi mais, qu'est-ce que je viens faire dans toute cette histoire ? Pourquoi l'Épée se trouvait dans mon monde et m'a transporté ici ?"`],
+[`"Vous êtes perspicace." vous répond Iluzhem. "Il me reste en effet une partie du Cycle de l'Épée à vous expliquer.
+À la fin d'un cycle, après que l'Épée ait déchargé toute son énergie, ou presque, dans la machine pour créer un bouclier, elle disparaît. La première fois, nous ne savions pas où elle était partie, mais quand elle est revenue, au moment où nous avions besoin d'elle, elle avait ramené avec elle un Homme. Le premier Porteur d'Épée, mais également le premier des Hommes à fouler notre monde.
+En effet, pour se ressourcer, l'Épée a besoin de se retrouver dans un monde dénué de magie, mais de ce fait, ce monde ne lui permet pas d'être autonome et ce n'est que par l'action d'une personne qu'elle peut revenir ici.
+Vous n'êtes donc pas le premier, loin de là, et suivant votre décision, vous ne serez pas le dernier non plus."`],
+[`"Attendez un peu." lui dites-vous. "Vous avez dit qu'il n'y avait pas d'humains ici avant, et que c'est l'Épée qui les avait amené. Mais aujourd'hui il y en a plein. Est-ce que ça signifie que je ne pourrais pas rentrer chez moi ?"`],
+[`"Nous arrivons effectivement à la partie concernant le dilemme du Porteur d'Épée. Vous avez peut-être remarqué que l'Épée est liée à vous : on ne peut vous la retirer sans votre consentement. C'est pourquoi c'est à vous que revient le choix ultime d'activer ou non la machine. Car, en activant la machine, vous permettrez de sauver cette planète, mais en même temps vous serez obligé de rester ici, l'Épée repartant seule.
+Vous avez encore la liberté de ne pas aller au bout de la Mission, et d'utiliser les pouvoirs de l'Épée pour retourner chez vous. Sachez seulement qu'en faisant ça, c'est cette planète entière, et tous ses habitants, que vous sacrifierez."`],
+[`Vous êtes encore sous le choc quand Iluzhem reprend la parole :`],
+[`"Je sais que cela fait beaucoup, mais la tempête solaire est prévue prochainement, il me faudra donc bientôt votre réponse. Pour vous aider à prendre la bonne décision, vous pouvez discuter avec Galijal, ou Lagorad. En tout cas, cela a beaucoup aidé vos prédécesseurs."`],
+			],
+			[
+[`Parler avec Galijal`],
+[`Parler avec Lagorad`],
+			],
+			[	// index 2
+[0],
+[1],
+			],
+
+		],	// Fin C21 >0
+		[	// C21 >1 : Non, mais j'en ai peut-être entendu parler (Elfes-Nains)
+			[
+[`Oui, vous avez peut-être entendu des Disciples de Mikha-Ïddou mentionner le Cycles, mais je vais maintenant vous conter les évènements depuis leur commencement, afin d'être sûr que vous ayez toutes les informations au moment de faire votre ultime choix." vous dit Iluzhem.`],
+
+			],
+			[
+[` ?`],
+[` ?`],
+			],
+			[	// index 2
+[0],
+[1],
+			],
+
+		],	// Fin C21 >1
+		[	// C21 >2 : Oui, je connais l'histoire (Elfes)
+			[
+[`"
+`],
+			],
+			[
+[` ?`],
+[` ?`],
+			],
+			[	// index 2
+[0],
+[1],
+			],
+
+		],	// Fin C21 >2
+		[	// C21 >3 : Non, mais j'en ai peut-être entendu parler (Elfes)
+			[
+[`"
+`],
+			],
+			[
+[` ?`],
+[` ?`],
+			],
+			[	// index 2
+[0],
+[1],
+			],
+
+		],	// Fin C21 >3
+		[	// C21 >4 : Oui, je connais l'histoire (Nains)
+			[
+[`"
+`],
+			],
+			[
+[` ?`],
+[` ?`],
+			],
+			[	// index 2
+[0],
+[1],
+			],
+
+		],	// Fin C21 >4
+		[	// C21 >5 : Non, mais j'en ai peut-être entendu parler (Nains)
+			[
+[`"
+`],
+			],
+			[
+[` ?`],
+[` ?`],
+			],
+			[	// index 2
+[0],
+[1],
+			],
+
+		],	// Fin C21 >5
+		[	// C21 >6 : Oui, je connais l'histoire (Désert)
+			[
+[`"
+`],
+			],
+			[
+[` ?`],
+[` ?`],
+			],
+			[	// index 2
+[0],
+[1],
+			],
+
+		],	// Fin C21 >6
+		[	// C21 >7 : Non, mais j'en ai peut-être entendu parler (Désert)
+			[
+[`"
+`],
+			],
+			[
+[` ?`],
+[` ?`],
+			],
+			[	// index 2
+[0],
+[1],
+			],
+
+		],	// Fin C21 >7
+		[	// C21 >8 : Oui, je connais l'histoire (Dragaki)
+			[
+[`"
+`],
+			],
+			[
+[` ?`],
+[` ?`],
+			],
+			[	// index 2
+[0],
+[1],
+			],
+
+		],	// Fin C21 >8
+		[	// C21 >9 : Non, mais j'en ai peut-être entendu parler (Dragaki)
+			[
+[`"
+`],
+			],
+			[
+[` ?`],
+[` ?`],
+			],
+			[	// index 2
+[0],
+[1],
+			],
+
+		],	// Fin C21 >9
+		[	// C21 >10 : Oui, je connais l'histoire (île)
+			[
+[`"
+`],
+			],
+			[
+[` ?`],
+[` ?`],
+			],
+			[	// index 2
+[0],
+[1],
+			],
+
+		],	// Fin C21 >10
+		[	// C21 >11 : Non, mais j'en ai peut-être entendu parler (île)
+			[
+[`"
+`],
+			],
+			[
+[` ?`],
+[` ?`],
+			],
+			[	// index 2
+[0],
+[1],
+			],
+
+		],	// Fin C21 >11
+		[	// C21 >12 : Oui, je connais l'histoire (Labyrinthe)
+			[
+[`"
+`],
+			],
+			[
+[` ?`],
+[` ?`],
+			],
+			[	// index 2
+[0],
+[1],
+			],
+
+		],	// Fin C21 >12
+		[	// C21 >13 : Non, mais j'en ai peut-être entendu parler (Labyrinthe)
+			[
+[`"
+`],
+			],
+			[
+[` ?`],
+[` ?`],
+			],
+			[	// index 2
+[0],
+[1],
+			],
+
+		],	// Fin C21 >13
+
+	],	// Fin Chapitre 21
+
+	[	// Chapitre 22
+		[	// C22 >0 : Parler avec Galijal (Galijal)
+			[
+[`
+(Iluzhem vous laisse, et vous vous asseyez dans un fauteuil, avant de vous prendre la tête dans les mains.
+Au bout d'un moment, Galijal arrive, et s'assoit face à vous.
+"Je sais que ce qui vous est demandé n'est pas juste." finit-il par dire. "Je sais que le choix que l'on vous fait porter sur les épaules n'est pas juste. Mais c'est malheureusement nécessaire."
+"Je sais ce que moralement je devrais faire, mais..." commencez-vous à répondre, sans avoir la force de finir votre phrase.
+"Mais vous pensez à vos amis." finit pour vous Galijal, et vous hochez la tête.
+"J'ai accompagné nombre de Porteurs d'Épée avant vous, et pour aucun d'entre eux la décision ne fut aisée. Laissez-moi juste vous posez la question différemment : si vous choisissez de rentrer chez vous, pourrez-vous vivre en sachant ce que cela aura induit ?"
+À ce moment, un elfe arrive en courant et dit :
+"On vous demande d'urgence dans la salle de la machine, le catclysme.."
+Galijal se tourne vers vous et vous demande :
+"Porteur d'Épée, êtes-vous prêt à prendre la décision la plus importante de votre existence ?"
+`],
+			],
+			[
+[`Oui`],
+[`Non`],
+			],
+			[	// index 2
+[0],
+[1],
+			],
+
+		],	// Fin C22 >0
+
+	],	// Fin Chapitre 22
+
+	[	// Chapitre 23
+		[	// C23 >0 : Oui (Galijal)
+			[
+[`
+(Vous hochez la tête et vous levez :
+"Oui, je pense avoir pris ma décision, même s'il est encore trop tôt pour le dire."
+Vous suivez Galijal qui vous mène à travers les couloirs du palis jusqu'à la cours intérieur. Il y a un immense dôme à l'intérieur duquel se trouve la fameuse machine également en forme de demi-sphère. En tendant son vrombissement, et en voyant ses vibrations, les runes illuminées et les arcs électriques, vous vous dites que la machine est déjà allumée.
+"Nous n'attendons plus que vous, Porteur d'Épée." vous dit Iluzhem. "Le temps presse, et il va falloir que vous preniez votre ultime décision. Vous pouvez à présent sortir l'Épée du fourreau et décider : allez-vous l'insérer dans la machine, nous sauvant tous encore une fois du cataclysme à venir, mais demeurant dans ce monde avec nous pour le restant de vos jours ; ou allez-vous nous abandonner à notre sort, en vous téléportant dans votre monde ?"
+Vous dégainez l'Épée pour la seconde fois depuis qu'elle vous a téléportée depuis le grenier de la Maison de la Sorcière. Cela vous paraît tellement lointain.
+Vous levez l'Épée au dessus de votre tête, prêt à faire votre ultime choix.
+`],
+			],
+			[
+[`Insérer l'Épée dans la machine`],
+[`Vous téléporter dans votre monde`],
+			],
+			[	// index 2
+[0],
+[1],
+			],
+
+		],	// Fin C23 >0
+
+	],	// Fin Chapitre 23
 ]	// Fin  textU4
 
 
