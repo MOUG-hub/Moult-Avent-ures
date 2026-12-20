@@ -179,30 +179,58 @@ function chapitres() {
         }
     }
 
-    // On crée un seul bouton "Valider", après tous les Chapitres
+    
+    // On crée un bloc pour le bouton "Valider" et "Save"
     let divButtonFin = document.createElement("div")
     divButtonFin.classList.add("blocButton")
 
-    let buttonValider = document.createElement("button")
-    buttonValider.id = "valider"
-    buttonValider.classList.add("button")
-    buttonValider.disabled = true
 
-    divButtonFin.appendChild(buttonValider)
-    divGlobale.appendChild(divButtonFin)
+    if (cheminNb < 24) {
+        // On crée un seul bouton "Valider", après tous les Chapitres
+        let buttonValider = document.createElement("button")
+        buttonValider.id = "valider"
+        buttonValider.classList.add("button")
+        buttonValider.disabled = true
 
-    // On regarde si la Date est ok pour Valider
-    if (NbChapitreCree < ecartEnJours){
-        buttonValider.innerText = "Valider"
-        buttonValider.style.backgroundColor = "#008a39"
+        divButtonFin.appendChild(buttonValider)
+        divGlobale.appendChild(divButtonFin)
+
+        // On regarde si la Date est ok pour Valider
+        if (NbChapitreCree < ecartEnJours){
+            buttonValider.innerText = "Valider"
+            buttonValider.style.backgroundColor = "#008a39"
+        } else {
+            const targetTime = dateCible + (NbChapitreCree * 86400000)
+
+            timerFunc(targetTime,buttonValider)
+            const timer = setInterval(() => {
+                timerFunc(targetTime,buttonValider)       
+
+                }, 1000);
+        }
     } else {
-        const targetTime = dateCible + (NbChapitreCree * 86400000)
+        // Après le Chapitre 24
+        let divTextFin = document.createElement("div")
+        // divTextFin.classList.add("blocButton")
 
-        timerFunc(targetTime,buttonValider)
-        const timer = setInterval(() => {
-            timerFunc(targetTime,buttonValider)       
+        trait = document.createElement("hr")
+        trait.classList.add('traitHorizontal')
+        divTextFin.appendChild(trait)
 
-            }, 1000);
+        let codeFin = document.createElement("p")
+        codeFin.classList.add("center")
+        codeFin.textContent = story[24]
+        divTextFin.appendChild(codeFin)
+
+        let textFin = document.createElement("p")
+        textFin.classList.add("italique")
+        
+        textFin.textContent = `Cette Aventure est maintenant terminée (pour l'instant..), et nous espérons qu'elle vous aura plu.
+N'hésitez pas à la sauvegarder et/ou à l'imprimer en .pdf si vous le souhaitez, que ce soit pour garder un souvenir ou pour la partager avec vos amis.
+Pensez également à retenter une nouvelle Aventure, pour voir dans quelles nouvelles histoires vous mèneront de nouveaux choix.`
+
+        divTextFin.appendChild(textFin)
+        divGlobale.appendChild(divTextFin)
     }
 
 
