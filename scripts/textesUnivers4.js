@@ -5818,53 +5818,90 @@ Car oui, une fois formé, un Porteur d'Épée peut utiliser l'immense pouvoir de
 	[	// Chapitre 24
 		[	// C24 >0 : Insérer l'Épée dans la machine
 			[
-[`"
-`],
+[`L'Épée s'illumine et des éclairs commencent à en sortir.`],
+[`Vous empoignez bien fort l'Épée et, dans un cri, vous l'insérez dans la fente de la machine. Les éclairs de la machine s'intensifient et vous font reculer. Vous sentez également des ondes vous traverser au rythme de battements.`],
+[`Vous sortez du dôme pour rejoindre les spectateurs observant le ciel. Le soleil vous semble plus gros et lumineux qu'il y a quelques minutes, puis le ciel s'embrase.`],
+[`Pendant plusieurs heures, le bouclier créé par la machine et alimenté par l'Épée protège la planète et tous ses habitants, vous y compris. Vous êtes hypnotisé par le spectacle, qui vous fait un peu penser à une aurore boréale enflammée, ou comme si vous étiez à l'intérieur d'un feu de cheminée.`],
+[`Finalement, aussi brutalement qu'elle a commencé, la tempête solaire s'arrête.`],
+[`Vos yeux se dirigent vers la machine, et se remplissent de larmes. L'Épée a bien disparu.`],
+[`Iluzhem s'approche de vous et vous pose une main réconfortante sur l'épaule :`],
+[`"Jamais nous ne pourrons vous remercier assez pour votre sacrifice. Soyez assuré que nous ne vous laisserons pas tomber, et que nous ferons en sorte que vous trouviez votre place dans notre monde."`],
+[`Vous le regardez, puis regardez tous les gens heureux et soulagés autour de vous, et vous ressentez leurs joies qui se mêlent à votre tristesse : celle de plus jamais revoir votre famille et vos amis.`],
+[`Pourtant, au fond de vous, vous savez qu'ils seraient fiers de vous. Vous prenez une grande inspiration, serein et fier d'avoir fait le bon choix.`],
 			],
 			[
-
+[`0`],
+[`0`],
 			],
 			[	// index 2
-
+[0],
+[0],
 			],
 
 		],	// Fin C24 >0
-		[	// C24 >1 : Insérer l'Épée dans la machine
+		[	// C24 >1 :  Vous téléporter dans votre monde
 			[
-[`"
-`],
+[`L'Épée s'illumine et des éclairs commencent à en sortir.`],
+[`Vous tendez le bras, la pointe dirigée vers le ciel, et pensez très fort à votre monde, votre famille et amis.`],
+[`L'Épée se met à vibrer et un puissant éclair vient la frapper dans une lumière éblouissante.`],
+[`Quand vous rouvrez les yeux, vous êtes de retour dans le grenier.`],
+[`Vos jambes commencent à flageoler et, très vite, ne peuvent plus vous supporter. Vous tombez à genoux, en sanglots.`],
+[`À votre joie d'être de retour se mêle un effroi qui vous saisit le cœur. La réalisation de ce que vous venez de faire, le prix que vous venez de payer pour rentrer chez vous : l'annihilation totale de toute la vie sur cette planète.`],
+[`Vous ne savez pas quand vous aurez la force de vous relever pour aller retrouver votre famille et vos amis, mais vous savez que le choix que vous venez de faire pour les rejoindre sera un fardeau à porter pour le reste de votre vie.`],
 			],
 			[
-
+[`0`],
+[`0`],
 			],
 			[	// index 2
-
+[0],
+[0],
 			],
 
 		],	// Fin C24 >1
 		[	// C24 >2 : Accepter de prêter l'Épée
 			[
-[`"
-`],
+[`Vous compatissez avec Maurice. Vous n'imaginez pas la souffrance d'être prisonnier d'un monde qui n'est pas le sien. Seul, loin de sa famille et de ses amis.`],
+[`Vous décidez donc de lui confier l'Épée, afin de le délivrer, et d'empêcher par la même occasion de vivre ce qu'il a vécu.`],
+[`Vous tendez l'Épée, toujours dans son fourreau, et Maurice s'en saisit avidement, avant de l'approcher de son visage.`],
+[`Vous comprenez que ça doit faire vraiment longtemps qu'il attend ça. Puis, il se met à lui chuchoter des choses, dans une langue que vous ne comprenez pas, et à caresser le fourreau. Finalement, il dégaine l'Épée qui se met à briller.`],
+[`Vous remarquez également à ce moment là que le ciel a changé de couleur, il est rougeâtre. Le soleil paraît également plus gros et plus lumineux, comme s'il s'apprêtait à exploser.`],
+[`"Est-ce le cataclysme ?" demandez-vous.`],
+[`"Oui." vous répond Maurice. "Et je suis désolé pour vous, il n'y a malheureusement pas de fin heureuse pour le Porteur d'Épée."`],
+[`Vous ne comprenez pas pourquoi il vous dit ça, et alors que vous voulez lui demander des explications, un éclair vient s'abattre sur l'Épée. Une lumière aveuglante vous éblouit, et l'onde de choc vous éjecte contre le mur.`],
+[`Vous reprenez vos esprits et voyez que Maurice a disparu. Serait-il parti sans vous ? Non, ce n'est pas possible ?`],
+[`Vous n'avez pas vraiment le temps d'être en colère, ni contre lui, ni contre vous-même, car vous êtes submergé par un autre problème : le ciel qui s'embrase et les radiations que vous sentez brûler tout votre corps.`],
+[`Alors que la fin approche, et qu'une larme coule le long de votre joue, vous vous dites qu'il ne sert à rien de regretter les choix qui vous ont amenés ici, mais qu'il vous faut plutôt chérir les souvenirs des moments passés avec vos amis et votre famille.`],
 			],
 			[
-
+[`0`],
+[`0`],
 			],
 			[	// index 2
-
+[0],
+[0],
 			],
 
 		],	// Fin C24 >2
 		[	// C24 >3 : Refuser de prêter l'Épée
 			[
-[`"
-`],
+[`Vous ne savez pas exactement pourquoi, mais le Roi-Sorcier ne vous inspire pas confiance. Peut-être est-ce le fait qu'il paraisse avide de pouvoir, ou que, pour satisfaire ses propres désirs, il ait décidé de modifier un Cycle ancestral censé sauver l'entièreté de cette planète.`],
+[`Toujours est-il que vous décidez de ne pas lui confier l'Épée, ce que le Roi-Sorcier ne prend pas très bien. Son visage change d'expression, son allure calme et posée laisse place à une colère noire.`], 
+[`"Comment osez-vous ?" vous crie-t-il d'une voix grave. "Je suis le Roi-Sorcier, et de gré ou de force, je m'emparerai de l'Épée."`],
+[`Sur ces mots, il commence à léviter alors que vous reculez contre le mur en serrant l'Épée contre votre torse, paniqué. Il s'approche et tend la main pour s'emparer de l'Épée. Une sorte de champ de force semble protéger l'Épée, et vous sentez une bataille de volontés entre les deux.`],
+[`À ce moment-là, vous remarquez aussi que le ciel a changé de couleur, il est rougeâtre. Le soleil paraît également plus gros et plus lumineux, comme s'il s'apprêtait à exploser. Vous vous dites que c'est sûrement le fameux cataclysme, celui qui va détruire ce monde, celui que vous auriez dû empêcher avec l'Épée si le Roi-Sorcier n'avait pas interféré.`],
+[`Maintenant que tout semble fini pour ce monde, et pour vous également, vous savez que tout ce que vous pouvez faire, c'est empêcher le Roi-Sorcier de s'échapper.`],
+[`Aidant l'Épée comme vous le pouvez, vous résistez de toutes vos forces à l'emprise du Roi-Sorcier, même quand le ciel s'embrase et que vous commencez à sentir les radiations brûler tout votre corps.`],
+[`Finalement, dans un dernier effort, l'Épée crée une énorme onde de choc qui envoie le Roi-Sorcier par-dessus la rambarde du balcon. Vous l'entendez crier longtemps dans sa chute, pendant que vous vous écroulez vous-même, à bout de force.`],
+[`Alors que la fin approche, et qu'une larme coule le long de votre joue, vous vous dites qu'il ne sert à rien de regretter les choix qui vous ont amenés ici, mais qu'il vous faut plutôt chérir les souvenirs des moments passés avec vos amis et votre famille.`],
 			],
 			[
-
+[`0`],
+[`0`],
 			],
 			[	// index 2
-
+[0],
+[0],
 			],
 
 		],	// Fin C24 >3
