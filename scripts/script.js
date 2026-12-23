@@ -93,6 +93,12 @@ function chapitres() {
             let formChoix = document.createElement("form")
             divGlobale.appendChild(formChoix)
 
+            if (cheminNb < 24) {    
+
+            } else {
+                formChoix.style.display = "none"
+            }
+
             let choixChapitreSuivant = story[i][choixChapitre][1]
             // console.log("choixChapitreSuivant: ",choixChapitreSuivant)
 
@@ -123,6 +129,7 @@ function chapitres() {
                     input.value = story[i][choixChapitre][2][j]    // la plupart du temps
                 }
 
+
                 // Si ce n'est pas le dernier Chapitre à charger
                 if ((i+1) != cheminNb) { // Entoure les choix faits des Chapitres précédents
                     if (input.value == chemin[i+1]) {
@@ -134,8 +141,12 @@ function chapitres() {
                         input.disabled = true
 
                     // console.log("input préc: ",input)
+                    console.log("i+1 = ", i+1)
+                    console.log("cheminNb = ", cheminNb)
 
                 } else { // Si c'est le dernier chapitre à charger
+                    console.log("i+1 = ", i+1)
+                    console.log("cheminNb = ", cheminNb)
                     divTitreChapitre.id = "chapitre" // pour que la page "glisse" au dernier Chapitre
                 }
                 
@@ -185,30 +196,35 @@ function chapitres() {
     divButtonFin.classList.add("blocButton")
 
 
-    if (cheminNb < 24) {
-        // On crée un seul bouton "Valider", après tous les Chapitres
-        let buttonValider = document.createElement("button")
-        buttonValider.id = "valider"
-        buttonValider.classList.add("button")
-        buttonValider.disabled = true
+    
+    // On crée un seul bouton "Valider", après tous les Chapitres
+    let buttonValider = document.createElement("button")
+    buttonValider.id = "valider"
+    buttonValider.classList.add("button")
+    buttonValider.disabled = true
 
-        divButtonFin.appendChild(buttonValider)
-        divGlobale.appendChild(divButtonFin)
+    divButtonFin.appendChild(buttonValider)
+    divGlobale.appendChild(divButtonFin)
 
-        // On regarde si la Date est ok pour Valider
-        if (NbChapitreCree < ecartEnJours){
-            buttonValider.innerText = "Valider"
-            buttonValider.style.backgroundColor = "#008a39"
-        } else {
-            const targetTime = dateCible + (NbChapitreCree * 86400000)
-
-            timerFunc(targetTime,buttonValider)
-            const timer = setInterval(() => {
-                timerFunc(targetTime,buttonValider)       
-
-                }, 1000);
-        }
+    // On regarde si la Date est ok pour Valider
+    if (NbChapitreCree < ecartEnJours){
+        buttonValider.innerText = "Valider"
+        buttonValider.style.backgroundColor = "#008a39"
     } else {
+        const targetTime = dateCible + (NbChapitreCree * 86400000)
+
+        timerFunc(targetTime,buttonValider)
+        const timer = setInterval(() => {
+            timerFunc(targetTime,buttonValider)       
+
+            }, 1000);
+    }
+
+    if (cheminNb < 24) {    
+
+    } else {
+        buttonValider.style.display = "none"
+
         // Après le Chapitre 24
         let divTextFin = document.createElement("div")
         // divTextFin.classList.add("blocButton")
