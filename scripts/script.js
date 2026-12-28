@@ -93,9 +93,7 @@ function chapitres() {
             let formChoix = document.createElement("form")
             divGlobale.appendChild(formChoix)
 
-            if (cheminNb < 24) {    
-
-            } else {
+            if (i > 22) {
                 formChoix.style.display = "none"
             }
 
