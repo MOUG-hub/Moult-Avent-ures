@@ -1532,8 +1532,8 @@ Il lève la tête et sourit en voyant le cavalier, puis lui fait signe de se rap
 [`Aller dans les grottes`],
 			],
 			[
-[0],
 [2],
+[3],
 			],
 
 		],	// Fin C10 >2
@@ -1561,8 +1561,8 @@ Vous marchez plusieurs heures, avant que vous arriviez au lieu de rendez-vous et
 [`Aller dans les grottes`],
 			],
 			[
-[0],
 [2],
+[3],
 			],
 
 		],	// Fin C10 >3
@@ -1734,7 +1734,7 @@ Vous marchez plusieurs heures, avant que vous arriviez au lieu de rendez-vous et
 		],	// Fin C11 >4
 		[	// C11 >5 :  Fuir les pirates
 			[
-[`Foramir informe sans plus attendre le timonier de votre décision, et celui-ci informe le Mmaître d'équipage de la manœuvre à venir.`],
+[`Foramir informe sans plus attendre le timonier de votre décision, et celui-ci informe le Maître d'équipage de la manœuvre à venir.`],
 [`Après quelques secondes, Foramir revient vers vous pour vous dire :`],
 [`"On m'a informé qu'il était possible de choisir entre deux manœuvres de fuite : une où l'on prend le vent le plus efficacement possible pour garder notre vitesse, au risque de croiser la trajectoire du navire pirate ; une autre où l'on s'écarte le plus possible des pirates, mais avec un vent moins favorable. Que préférez-vous, Porteur d'Épée ?"`],
 			],
