@@ -227,14 +227,19 @@ function chapitres() {
         let divTextFin = document.createElement("div")
         // divTextFin.classList.add("blocButton")
 
-        trait = document.createElement("hr")
-        trait.classList.add('traitHorizontal')
-        divTextFin.appendChild(trait)
+        let motFin = document.createElement("p")
+        motFin.classList.add("motFin")
+        motFin.textContent = "FIN"
+        divTextFin.appendChild(motFin)
 
         let codeFin = document.createElement("p")
         codeFin.classList.add("center")
         codeFin.textContent = story[24]
         divTextFin.appendChild(codeFin)
+
+        trait = document.createElement("hr")
+        trait.classList.add('traitHorizontal')
+        divTextFin.appendChild(trait)
 
         let textFin = document.createElement("p")
         textFin.classList.add("italique")
